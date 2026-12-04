@@ -1,0 +1,11 @@
+{
+  "name": "FitTrack",
+  "short_name": "FitTrack",
+  "description": "Tracker de cambio físico: nutrición, rutina, progreso y análisis IA",
+  "start_url": "./#/inicio",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121417",
+  "theme_color": "#121417",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

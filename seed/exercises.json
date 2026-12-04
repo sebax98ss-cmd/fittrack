@@ -1,0 +1,474 @@
+[
+ {
+  "id": "press_banca",
+  "nombre": "Press de banca con barra",
+  "grupo": "pecho",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro",
+   "muneca"
+  ]
+ },
+ {
+  "id": "press_inclinado_mancuernas",
+  "nombre": "Press inclinado con mancuernas",
+  "grupo": "pecho",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ]
+ },
+ {
+  "id": "press_pecho_maquina",
+  "nombre": "Press de pecho en máquina",
+  "grupo": "pecho",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "flexiones",
+  "nombre": "Flexiones de pecho",
+  "grupo": "pecho",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "muneca"
+  ]
+ },
+ {
+  "id": "aperturas_polea",
+  "nombre": "Aperturas en polea",
+  "grupo": "pecho",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ]
+ },
+ {
+  "id": "pec_deck",
+  "nombre": "Pec deck (contractora)",
+  "grupo": "pecho",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "dominadas",
+  "nombre": "Dominadas",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro",
+   "codo"
+  ]
+ },
+ {
+  "id": "jalon_pecho",
+  "nombre": "Jalón al pecho",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "remo_barra",
+  "nombre": "Remo con barra",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "espalda_baja"
+  ]
+ },
+ {
+  "id": "remo_mancuerna",
+  "nombre": "Remo con mancuerna a una mano",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "remo_polea",
+  "nombre": "Remo sentado en polea",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "remo_pecho_apoyado",
+  "nombre": "Remo en máquina con pecho apoyado",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "pullover_polea",
+  "nombre": "Pullover en polea alta",
+  "grupo": "espalda",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ]
+ },
+ {
+  "id": "press_militar",
+  "nombre": "Press militar con barra",
+  "grupo": "hombros",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro",
+   "espalda_baja",
+   "cuello"
+  ]
+ },
+ {
+  "id": "press_hombro_mancuernas",
+  "nombre": "Press de hombro con mancuernas sentado",
+  "grupo": "hombros",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ]
+ },
+ {
+  "id": "press_hombro_maquina",
+  "nombre": "Press de hombro en máquina",
+  "grupo": "hombros",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "elevaciones_laterales",
+  "nombre": "Elevaciones laterales con mancuernas",
+  "grupo": "hombros",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "elevaciones_laterales_polea",
+  "nombre": "Elevaciones laterales en polea",
+  "grupo": "hombros",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "face_pull",
+  "nombre": "Face pull",
+  "grupo": "hombros",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "pajaros",
+  "nombre": "Pájaros (deltoide posterior)",
+  "grupo": "hombros",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "curl_barra",
+  "nombre": "Curl con barra",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "muneca",
+   "codo"
+  ]
+ },
+ {
+  "id": "curl_mancuernas",
+  "nombre": "Curl con mancuernas",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "curl_martillo",
+  "nombre": "Curl martillo",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "curl_polea",
+  "nombre": "Curl en polea",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "fondos",
+  "nombre": "Fondos en paralelas",
+  "grupo": "triceps",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro",
+   "codo"
+  ]
+ },
+ {
+  "id": "press_cerrado",
+  "nombre": "Press de banca agarre cerrado",
+  "grupo": "triceps",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "muneca",
+   "codo"
+  ]
+ },
+ {
+  "id": "extension_polea",
+  "nombre": "Extensión de tríceps en polea",
+  "grupo": "triceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "press_frances",
+  "nombre": "Press francés",
+  "grupo": "triceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "codo"
+  ]
+ },
+ {
+  "id": "extension_overhead",
+  "nombre": "Extensión de tríceps sobre la cabeza",
+  "grupo": "triceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro",
+   "codo"
+  ]
+ },
+ {
+  "id": "sentadilla",
+  "nombre": "Sentadilla con barra",
+  "grupo": "cuadriceps",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "rodilla",
+   "espalda_baja",
+   "cadera"
+  ]
+ },
+ {
+  "id": "sentadilla_goblet",
+  "nombre": "Sentadilla goblet",
+  "grupo": "cuadriceps",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "rodilla"
+  ]
+ },
+ {
+  "id": "prensa",
+  "nombre": "Prensa de piernas (rango controlado)",
+  "grupo": "cuadriceps",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": []
+ },
+ {
+  "id": "hack_squat",
+  "nombre": "Sentadilla hack",
+  "grupo": "cuadriceps",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "rodilla"
+  ]
+ },
+ {
+  "id": "zancadas",
+  "nombre": "Zancadas",
+  "grupo": "cuadriceps",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "rodilla",
+   "tobillo"
+  ]
+ },
+ {
+  "id": "bulgara",
+  "nombre": "Sentadilla búlgara",
+  "grupo": "cuadriceps",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "rodilla",
+   "tobillo"
+  ]
+ },
+ {
+  "id": "extension_cuadriceps",
+  "nombre": "Extensión de cuádriceps",
+  "grupo": "cuadriceps",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": [
+   "rodilla"
+  ]
+ },
+ {
+  "id": "peso_muerto_rumano",
+  "nombre": "Peso muerto rumano",
+  "grupo": "isquiotibiales",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "espalda_baja"
+  ]
+ },
+ {
+  "id": "peso_muerto",
+  "nombre": "Peso muerto convencional",
+  "grupo": "isquiotibiales",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "espalda_baja",
+   "cadera"
+  ]
+ },
+ {
+  "id": "curl_femoral_tumbado",
+  "nombre": "Curl femoral tumbado",
+  "grupo": "isquiotibiales",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": []
+ },
+ {
+  "id": "curl_femoral_sentado",
+  "nombre": "Curl femoral sentado",
+  "grupo": "isquiotibiales",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": []
+ },
+ {
+  "id": "hip_thrust",
+  "nombre": "Hip thrust",
+  "grupo": "gluteos",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": []
+ },
+ {
+  "id": "puente_gluteo",
+  "nombre": "Puente de glúteo",
+  "grupo": "gluteos",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": []
+ },
+ {
+  "id": "patada_gluteo",
+  "nombre": "Patada de glúteo en polea",
+  "grupo": "gluteos",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": []
+ },
+ {
+  "id": "abduccion",
+  "nombre": "Abducción de cadera en máquina",
+  "grupo": "gluteos",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": []
+ },
+ {
+  "id": "talones_pie",
+  "nombre": "Elevación de talones de pie",
+  "grupo": "pantorrillas",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": [
+   "tobillo"
+  ]
+ },
+ {
+  "id": "talones_sentado",
+  "nombre": "Elevación de talones sentado",
+  "grupo": "pantorrillas",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": []
+ },
+ {
+  "id": "plancha",
+  "nombre": "Plancha",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "crunch_polea",
+  "nombre": "Crunch en polea",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "pallof",
+  "nombre": "Pallof press",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": []
+ },
+ {
+  "id": "elevacion_piernas",
+  "nombre": "Elevación de piernas colgado",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ]
+ },
+ {
+  "id": "rueda_abdominal",
+  "nombre": "Rueda abdominal",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "espalda_baja",
+   "hombro"
+  ]
+ }
+]

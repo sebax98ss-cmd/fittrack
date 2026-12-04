@@ -1,0 +1,64 @@
+:root { --accent: #2fd38a; --accent-dark: #22a86c; --bottom-nav-h: 62px; }
+body { background: #121417; -webkit-tap-highlight-color: transparent; }
+.card { background: #1a1d21; border-color: #2a2e34; }
+.text-accent { color: var(--accent) !important; }
+.bg-accent { background-color: var(--accent) !important; color: #0b0d0f; }
+.border-accent { border-color: var(--accent) !important; }
+.btn-accent { background: var(--accent); color: #0b0d0f; font-weight: 600; border: none; }
+.btn-accent:hover, .btn-accent:focus, .btn-accent:disabled { background: var(--accent-dark); color: #0b0d0f; }
+.nav-pills .nav-link.active { background: var(--accent); color: #0b0d0f; }
+.nav-tabs .nav-link.active { border-bottom-color: var(--accent); color: var(--accent); }
+.navbar .nav-link.active { color: var(--accent) !important; }
+.section-title { font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; color: #9aa4ad; margin-bottom: .9rem; }
+.stat-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; color: #8b949e; }
+.stat-value { font-size: 1.55rem; font-weight: 700; line-height: 1.2; }
+.min-w-0 { min-width: 0; }
+.table { --bs-table-bg: transparent; }
+
+/* Listas compactas (comidas, ejercicios) en vez de tablas: se leen bien en móvil */
+.meal-row, .ex-row { display: flex; align-items: center; gap: .6rem; padding: .5rem 0; border-top: 1px solid #2a2e34; }
+.meal-row:first-of-type, .ex-row:first-of-type { border-top: none; }
+
+.chip-group { display: flex; flex-wrap: wrap; gap: .4rem; }
+.chart-box { position: relative; height: 230px; }
+.thumb { width: 78px; height: 100px; object-fit: cover; border-radius: .4rem; border: 1px solid #333; cursor: zoom-in; background: #111; }
+.photo-frame { min-height: 200px; background: #111; border-radius: .5rem; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.photo-frame img { max-height: 70vh; width: 100%; object-fit: contain; }
+.set-label { width: 2.4rem; justify-content: center; }
+.analysis h4, .analysis h5 { color: var(--accent); margin-top: 1rem; font-size: 1.05rem; }
+.analysis ul, .analysis ol { padding-left: 1.2rem; }
+
+/* Pestañas desplazables horizontalmente en pantallas pequeñas */
+.nav-scroll { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+.nav-scroll::-webkit-scrollbar { display: none; }
+.nav-scroll .nav-link { white-space: nowrap; }
+@media (max-width: 575.98px) { .nav-scroll .nav-link { padding: .45rem .65rem; font-size: .92rem; } }
+
+/* ---------- Navegación inferior (móvil) ---------- */
+.bottom-nav {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 1030;
+  display: flex; height: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+  background: #181b1f; border-top: 1px solid #2a2e34;
+}
+.bottom-nav a {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: #8b949e; text-decoration: none; font-size: .68rem; gap: 2px;
+}
+.bottom-nav a i { font-size: 1.25rem; }
+.bottom-nav a.active { color: var(--accent); }
+body.with-bottom-nav main { padding-bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 1rem) !important; }
+@media (min-width: 992px) { body.with-bottom-nav main { padding-bottom: 2rem !important; } }
+
+@media (max-width: 575.98px) {
+  h2 { font-size: 1.4rem; }
+  .stat-value { font-size: 1.2rem; }
+  .card-body { padding: .9rem; }
+  .chart-box { height: 200px; }
+  .w-sm-100 { width: 100%; }
+  /* Botón de guardar sesión siempre visible sobre la barra inferior */
+  .sticky-save { position: sticky; bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + .5rem); z-index: 5; box-shadow: 0 4px 16px rgba(0,0,0,.5); }
+}
+@media (min-width: 768px) { .w-md-auto { width: auto !important; } }
+/* Evita el zoom automático de iOS al enfocar inputs (requiere ≥16px) */
+@media (max-width: 991.98px) { .form-control, .form-select { font-size: 16px; } }

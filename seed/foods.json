@@ -1,0 +1,972 @@
+[
+ {
+  "id": "arroz_blanco",
+  "nombre": "Arroz blanco cocido",
+  "kcal": 130,
+  "proteina": 2.7,
+  "carbos": 28.2,
+  "grasa": 0.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "arroz_integral",
+  "nombre": "Arroz integral cocido",
+  "kcal": 123,
+  "proteina": 2.7,
+  "carbos": 25.6,
+  "grasa": 1.0,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "arepa_maiz",
+  "nombre": "Arepa de maíz blanca",
+  "kcal": 200,
+  "proteina": 4.5,
+  "carbos": 42,
+  "grasa": 2.5,
+  "porcion_g": 80,
+  "porcion_desc": "1 arepa mediana"
+ },
+ {
+  "id": "arepa_queso",
+  "nombre": "Arepa con queso",
+  "kcal": 270,
+  "proteina": 8,
+  "carbos": 35,
+  "grasa": 11,
+  "porcion_g": 100,
+  "porcion_desc": "1 arepa"
+ },
+ {
+  "id": "arepa_huevo",
+  "nombre": "Arepa de huevo",
+  "kcal": 280,
+  "proteina": 8,
+  "carbos": 26,
+  "grasa": 16,
+  "porcion_g": 150,
+  "porcion_desc": "1 arepa"
+ },
+ {
+  "id": "pan_blanco",
+  "nombre": "Pan blanco",
+  "kcal": 265,
+  "proteina": 9,
+  "carbos": 49,
+  "grasa": 3.2,
+  "porcion_g": 30,
+  "porcion_desc": "1 tajada"
+ },
+ {
+  "id": "pan_integral",
+  "nombre": "Pan integral",
+  "kcal": 247,
+  "proteina": 13,
+  "carbos": 41,
+  "grasa": 3.4,
+  "porcion_g": 30,
+  "porcion_desc": "1 tajada"
+ },
+ {
+  "id": "avena_hojuelas",
+  "nombre": "Avena en hojuelas (cruda)",
+  "kcal": 389,
+  "proteina": 16.9,
+  "carbos": 66.3,
+  "grasa": 6.9,
+  "porcion_g": 40,
+  "porcion_desc": "4 cucharadas"
+ },
+ {
+  "id": "pasta",
+  "nombre": "Pasta cocida",
+  "kcal": 158,
+  "proteina": 5.8,
+  "carbos": 30.9,
+  "grasa": 0.9,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "quinoa",
+  "nombre": "Quinua cocida",
+  "kcal": 120,
+  "proteina": 4.4,
+  "carbos": 21.3,
+  "grasa": 1.9,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "papa",
+  "nombre": "Papa cocida",
+  "kcal": 87,
+  "proteina": 1.9,
+  "carbos": 20.1,
+  "grasa": 0.1,
+  "porcion_g": 150,
+  "porcion_desc": "1 papa mediana"
+ },
+ {
+  "id": "papa_criolla",
+  "nombre": "Papa criolla cocida",
+  "kcal": 97,
+  "proteina": 2.2,
+  "carbos": 21,
+  "grasa": 0.2,
+  "porcion_g": 100,
+  "porcion_desc": "5 unidades"
+ },
+ {
+  "id": "papa_frita",
+  "nombre": "Papas fritas",
+  "kcal": 312,
+  "proteina": 3.4,
+  "carbos": 41,
+  "grasa": 15,
+  "porcion_g": 100,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "yuca",
+  "nombre": "Yuca cocida",
+  "kcal": 125,
+  "proteina": 1.1,
+  "carbos": 30,
+  "grasa": 0.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 trozo"
+ },
+ {
+  "id": "platano_cocido",
+  "nombre": "Plátano maduro cocido",
+  "kcal": 116,
+  "proteina": 0.8,
+  "carbos": 31,
+  "grasa": 0.2,
+  "porcion_g": 120,
+  "porcion_desc": "1/2 plátano"
+ },
+ {
+  "id": "platano_frito",
+  "nombre": "Plátano maduro frito (tajadas)",
+  "kcal": 236,
+  "proteina": 1.5,
+  "carbos": 40,
+  "grasa": 8,
+  "porcion_g": 80,
+  "porcion_desc": "3 tajadas"
+ },
+ {
+  "id": "patacon",
+  "nombre": "Patacón",
+  "kcal": 300,
+  "proteina": 1.5,
+  "carbos": 50,
+  "grasa": 12,
+  "porcion_g": 60,
+  "porcion_desc": "1 patacón"
+ },
+ {
+  "id": "batata",
+  "nombre": "Batata cocida",
+  "kcal": 76,
+  "proteina": 1.4,
+  "carbos": 17.7,
+  "grasa": 0.1,
+  "porcion_g": 150,
+  "porcion_desc": "1 mediana"
+ },
+ {
+  "id": "mazorca",
+  "nombre": "Mazorca / maíz dulce cocido",
+  "kcal": 96,
+  "proteina": 3.4,
+  "carbos": 21,
+  "grasa": 1.5,
+  "porcion_g": 100,
+  "porcion_desc": "1/2 mazorca"
+ },
+ {
+  "id": "tortilla_maiz",
+  "nombre": "Tortilla de maíz",
+  "kcal": 218,
+  "proteina": 5.7,
+  "carbos": 44.6,
+  "grasa": 2.9,
+  "porcion_g": 30,
+  "porcion_desc": "1 tortilla"
+ },
+ {
+  "id": "tortilla_trigo",
+  "nombre": "Tortilla de trigo",
+  "kcal": 310,
+  "proteina": 8,
+  "carbos": 50,
+  "grasa": 8,
+  "porcion_g": 45,
+  "porcion_desc": "1 tortilla"
+ },
+ {
+  "id": "lentejas",
+  "nombre": "Lentejas cocidas",
+  "kcal": 116,
+  "proteina": 9,
+  "carbos": 20,
+  "grasa": 0.4,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "frijoles",
+  "nombre": "Fríjoles cocidos",
+  "kcal": 127,
+  "proteina": 8.7,
+  "carbos": 22.8,
+  "grasa": 0.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "garbanzos",
+  "nombre": "Garbanzos cocidos",
+  "kcal": 164,
+  "proteina": 8.9,
+  "carbos": 27.4,
+  "grasa": 2.6,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "huevo",
+  "nombre": "Huevo entero",
+  "kcal": 143,
+  "proteina": 12.6,
+  "carbos": 0.7,
+  "grasa": 9.5,
+  "porcion_g": 50,
+  "porcion_desc": "1 huevo"
+ },
+ {
+  "id": "clara",
+  "nombre": "Clara de huevo",
+  "kcal": 52,
+  "proteina": 10.9,
+  "carbos": 0.7,
+  "grasa": 0.2,
+  "porcion_g": 33,
+  "porcion_desc": "1 clara"
+ },
+ {
+  "id": "pechuga",
+  "nombre": "Pechuga de pollo cocida",
+  "kcal": 165,
+  "proteina": 31,
+  "carbos": 0,
+  "grasa": 3.6,
+  "porcion_g": 120,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "muslo_pollo",
+  "nombre": "Muslo de pollo sin piel cocido",
+  "kcal": 209,
+  "proteina": 26,
+  "carbos": 0,
+  "grasa": 10.9,
+  "porcion_g": 100,
+  "porcion_desc": "1 muslo"
+ },
+ {
+  "id": "res_magra",
+  "nombre": "Carne de res magra cocida",
+  "kcal": 200,
+  "proteina": 30,
+  "carbos": 0,
+  "grasa": 8,
+  "porcion_g": 120,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "carne_molida",
+  "nombre": "Carne molida 90/10 cocida",
+  "kcal": 217,
+  "proteina": 26,
+  "carbos": 0,
+  "grasa": 12,
+  "porcion_g": 120,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cerdo_lomo",
+  "nombre": "Lomo de cerdo cocido",
+  "kcal": 143,
+  "proteina": 26,
+  "carbos": 0,
+  "grasa": 3.5,
+  "porcion_g": 120,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "tilapia",
+  "nombre": "Tilapia cocida",
+  "kcal": 128,
+  "proteina": 26,
+  "carbos": 0,
+  "grasa": 2.7,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "salmon",
+  "nombre": "Salmón cocido",
+  "kcal": 206,
+  "proteina": 22,
+  "carbos": 0,
+  "grasa": 12,
+  "porcion_g": 120,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "atun_agua",
+  "nombre": "Atún en agua (escurrido)",
+  "kcal": 116,
+  "proteina": 26,
+  "carbos": 0,
+  "grasa": 0.8,
+  "porcion_g": 120,
+  "porcion_desc": "1 lata"
+ },
+ {
+  "id": "camarones",
+  "nombre": "Camarones cocidos",
+  "kcal": 99,
+  "proteina": 24,
+  "carbos": 0.2,
+  "grasa": 0.3,
+  "porcion_g": 100,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "jamon_pavo",
+  "nombre": "Jamón de pavo",
+  "kcal": 104,
+  "proteina": 17,
+  "carbos": 3,
+  "grasa": 2.5,
+  "porcion_g": 30,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "salchicha",
+  "nombre": "Salchicha",
+  "kcal": 300,
+  "proteina": 11,
+  "carbos": 3,
+  "grasa": 27,
+  "porcion_g": 50,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "chorizo",
+  "nombre": "Chorizo",
+  "kcal": 455,
+  "proteina": 24,
+  "carbos": 2,
+  "grasa": 38,
+  "porcion_g": 60,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "tocineta",
+  "nombre": "Tocineta",
+  "kcal": 541,
+  "proteina": 37,
+  "carbos": 1.4,
+  "grasa": 42,
+  "porcion_g": 15,
+  "porcion_desc": "2 tiras"
+ },
+ {
+  "id": "tofu",
+  "nombre": "Tofu",
+  "kcal": 76,
+  "proteina": 8,
+  "carbos": 1.9,
+  "grasa": 4.8,
+  "porcion_g": 100,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "queso_campesino",
+  "nombre": "Queso campesino",
+  "kcal": 250,
+  "proteina": 17,
+  "carbos": 3,
+  "grasa": 19,
+  "porcion_g": 30,
+  "porcion_desc": "1 tajada"
+ },
+ {
+  "id": "queso_mozzarella",
+  "nombre": "Queso mozzarella",
+  "kcal": 280,
+  "proteina": 28,
+  "carbos": 3.1,
+  "grasa": 17,
+  "porcion_g": 30,
+  "porcion_desc": "1 tajada"
+ },
+ {
+  "id": "queso_cottage",
+  "nombre": "Queso cottage",
+  "kcal": 98,
+  "proteina": 11,
+  "carbos": 3.4,
+  "grasa": 4.3,
+  "porcion_g": 100,
+  "porcion_desc": "1/2 taza"
+ },
+ {
+  "id": "queso_crema",
+  "nombre": "Queso crema",
+  "kcal": 342,
+  "proteina": 6,
+  "carbos": 4,
+  "grasa": 34,
+  "porcion_g": 20,
+  "porcion_desc": "1 cucharada"
+ },
+ {
+  "id": "leche_entera",
+  "nombre": "Leche entera",
+  "kcal": 61,
+  "proteina": 3.2,
+  "carbos": 4.8,
+  "grasa": 3.3,
+  "porcion_g": 240,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "leche_descremada",
+  "nombre": "Leche descremada",
+  "kcal": 34,
+  "proteina": 3.4,
+  "carbos": 5,
+  "grasa": 0.1,
+  "porcion_g": 240,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "yogur_griego",
+  "nombre": "Yogur griego natural 0 %",
+  "kcal": 59,
+  "proteina": 10.2,
+  "carbos": 3.6,
+  "grasa": 0.4,
+  "porcion_g": 170,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "kumis",
+  "nombre": "Kumis",
+  "kcal": 80,
+  "proteina": 3,
+  "carbos": 12,
+  "grasa": 2.5,
+  "porcion_g": 200,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "whey",
+  "nombre": "Proteína whey (polvo)",
+  "kcal": 400,
+  "proteina": 80,
+  "carbos": 8,
+  "grasa": 6,
+  "porcion_g": 30,
+  "porcion_desc": "1 scoop"
+ },
+ {
+  "id": "aguacate",
+  "nombre": "Aguacate",
+  "kcal": 160,
+  "proteina": 2,
+  "carbos": 8.5,
+  "grasa": 14.7,
+  "porcion_g": 50,
+  "porcion_desc": "1/4 aguacate"
+ },
+ {
+  "id": "aceite_oliva",
+  "nombre": "Aceite de oliva",
+  "kcal": 884,
+  "proteina": 0,
+  "carbos": 0,
+  "grasa": 100,
+  "porcion_g": 13,
+  "porcion_desc": "1 cucharada"
+ },
+ {
+  "id": "aceite_vegetal",
+  "nombre": "Aceite vegetal",
+  "kcal": 884,
+  "proteina": 0,
+  "carbos": 0,
+  "grasa": 100,
+  "porcion_g": 13,
+  "porcion_desc": "1 cucharada"
+ },
+ {
+  "id": "mantequilla",
+  "nombre": "Mantequilla",
+  "kcal": 717,
+  "proteina": 0.9,
+  "carbos": 0.1,
+  "grasa": 81,
+  "porcion_g": 10,
+  "porcion_desc": "1 cucharadita"
+ },
+ {
+  "id": "crema_leche",
+  "nombre": "Crema de leche",
+  "kcal": 340,
+  "proteina": 2.8,
+  "carbos": 2.7,
+  "grasa": 36,
+  "porcion_g": 15,
+  "porcion_desc": "1 cucharada"
+ },
+ {
+  "id": "mani",
+  "nombre": "Maní",
+  "kcal": 567,
+  "proteina": 25.8,
+  "carbos": 16.1,
+  "grasa": 49.2,
+  "porcion_g": 30,
+  "porcion_desc": "1 puñado"
+ },
+ {
+  "id": "mantequilla_mani",
+  "nombre": "Mantequilla de maní",
+  "kcal": 588,
+  "proteina": 25,
+  "carbos": 20,
+  "grasa": 50,
+  "porcion_g": 16,
+  "porcion_desc": "1 cucharada"
+ },
+ {
+  "id": "almendras",
+  "nombre": "Almendras",
+  "kcal": 579,
+  "proteina": 21,
+  "carbos": 21.6,
+  "grasa": 49.9,
+  "porcion_g": 28,
+  "porcion_desc": "1 puñado"
+ },
+ {
+  "id": "hummus",
+  "nombre": "Hummus",
+  "kcal": 166,
+  "proteina": 7.9,
+  "carbos": 14.3,
+  "grasa": 9.6,
+  "porcion_g": 30,
+  "porcion_desc": "2 cucharadas"
+ },
+ {
+  "id": "banano",
+  "nombre": "Banano",
+  "kcal": 89,
+  "proteina": 1.1,
+  "carbos": 22.8,
+  "grasa": 0.3,
+  "porcion_g": 120,
+  "porcion_desc": "1 mediano"
+ },
+ {
+  "id": "manzana",
+  "nombre": "Manzana",
+  "kcal": 52,
+  "proteina": 0.3,
+  "carbos": 13.8,
+  "grasa": 0.2,
+  "porcion_g": 180,
+  "porcion_desc": "1 mediana"
+ },
+ {
+  "id": "mango",
+  "nombre": "Mango",
+  "kcal": 60,
+  "proteina": 0.8,
+  "carbos": 15,
+  "grasa": 0.4,
+  "porcion_g": 200,
+  "porcion_desc": "1 mediano"
+ },
+ {
+  "id": "papaya",
+  "nombre": "Papaya",
+  "kcal": 43,
+  "proteina": 0.5,
+  "carbos": 10.8,
+  "grasa": 0.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "pina",
+  "nombre": "Piña",
+  "kcal": 50,
+  "proteina": 0.5,
+  "carbos": 13.1,
+  "grasa": 0.1,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "fresas",
+  "nombre": "Fresas",
+  "kcal": 32,
+  "proteina": 0.7,
+  "carbos": 7.7,
+  "grasa": 0.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "naranja",
+  "nombre": "Naranja",
+  "kcal": 47,
+  "proteina": 0.9,
+  "carbos": 11.8,
+  "grasa": 0.1,
+  "porcion_g": 150,
+  "porcion_desc": "1 mediana"
+ },
+ {
+  "id": "guayaba",
+  "nombre": "Guayaba",
+  "kcal": 68,
+  "proteina": 2.6,
+  "carbos": 14.3,
+  "grasa": 1,
+  "porcion_g": 100,
+  "porcion_desc": "1 mediana"
+ },
+ {
+  "id": "uvas",
+  "nombre": "Uvas",
+  "kcal": 69,
+  "proteina": 0.7,
+  "carbos": 18,
+  "grasa": 0.2,
+  "porcion_g": 100,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "brocoli",
+  "nombre": "Brócoli cocido",
+  "kcal": 35,
+  "proteina": 2.4,
+  "carbos": 7.2,
+  "grasa": 0.4,
+  "porcion_g": 100,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "espinaca",
+  "nombre": "Espinaca",
+  "kcal": 23,
+  "proteina": 2.9,
+  "carbos": 3.6,
+  "grasa": 0.4,
+  "porcion_g": 60,
+  "porcion_desc": "2 tazas crudas"
+ },
+ {
+  "id": "lechuga",
+  "nombre": "Lechuga",
+  "kcal": 15,
+  "proteina": 1.4,
+  "carbos": 2.9,
+  "grasa": 0.2,
+  "porcion_g": 50,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "tomate",
+  "nombre": "Tomate",
+  "kcal": 18,
+  "proteina": 0.9,
+  "carbos": 3.9,
+  "grasa": 0.2,
+  "porcion_g": 100,
+  "porcion_desc": "1 mediano"
+ },
+ {
+  "id": "zanahoria",
+  "nombre": "Zanahoria",
+  "kcal": 41,
+  "proteina": 0.9,
+  "carbos": 9.6,
+  "grasa": 0.2,
+  "porcion_g": 80,
+  "porcion_desc": "1 mediana"
+ },
+ {
+  "id": "cebolla",
+  "nombre": "Cebolla",
+  "kcal": 40,
+  "proteina": 1.1,
+  "carbos": 9.3,
+  "grasa": 0.1,
+  "porcion_g": 50,
+  "porcion_desc": "1/2 cebolla"
+ },
+ {
+  "id": "pepino",
+  "nombre": "Pepino",
+  "kcal": 15,
+  "proteina": 0.7,
+  "carbos": 3.6,
+  "grasa": 0.1,
+  "porcion_g": 100,
+  "porcion_desc": "1/2 pepino"
+ },
+ {
+  "id": "ahuyama",
+  "nombre": "Ahuyama cocida",
+  "kcal": 20,
+  "proteina": 0.7,
+  "carbos": 4.9,
+  "grasa": 0.1,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "habichuela",
+  "nombre": "Habichuela cocida",
+  "kcal": 35,
+  "proteina": 1.9,
+  "carbos": 7.9,
+  "grasa": 0.3,
+  "porcion_g": 100,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "champinones",
+  "nombre": "Champiñones",
+  "kcal": 22,
+  "proteina": 3.1,
+  "carbos": 3.3,
+  "grasa": 0.3,
+  "porcion_g": 100,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "galletas_soda",
+  "nombre": "Galletas de soda",
+  "kcal": 421,
+  "proteina": 9.5,
+  "carbos": 74,
+  "grasa": 9,
+  "porcion_g": 25,
+  "porcion_desc": "1 paquete"
+ },
+ {
+  "id": "granola",
+  "nombre": "Granola",
+  "kcal": 471,
+  "proteina": 10,
+  "carbos": 64,
+  "grasa": 20,
+  "porcion_g": 40,
+  "porcion_desc": "1/2 taza"
+ },
+ {
+  "id": "corn_flakes",
+  "nombre": "Cereal de maíz (corn flakes)",
+  "kcal": 357,
+  "proteina": 7.5,
+  "carbos": 84,
+  "grasa": 0.4,
+  "porcion_g": 30,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "palomitas",
+  "nombre": "Palomitas de maíz",
+  "kcal": 387,
+  "proteina": 13,
+  "carbos": 78,
+  "grasa": 4.5,
+  "porcion_g": 25,
+  "porcion_desc": "2 tazas"
+ },
+ {
+  "id": "miel",
+  "nombre": "Miel",
+  "kcal": 304,
+  "proteina": 0.3,
+  "carbos": 82,
+  "grasa": 0,
+  "porcion_g": 21,
+  "porcion_desc": "1 cucharada"
+ },
+ {
+  "id": "azucar",
+  "nombre": "Azúcar",
+  "kcal": 387,
+  "proteina": 0,
+  "carbos": 100,
+  "grasa": 0,
+  "porcion_g": 5,
+  "porcion_desc": "1 cucharadita"
+ },
+ {
+  "id": "panela",
+  "nombre": "Panela",
+  "kcal": 380,
+  "proteina": 0.4,
+  "carbos": 95,
+  "grasa": 0.1,
+  "porcion_g": 20,
+  "porcion_desc": "1 trozo"
+ },
+ {
+  "id": "chocolate_70",
+  "nombre": "Chocolate oscuro 70 %",
+  "kcal": 598,
+  "proteina": 7.8,
+  "carbos": 45.9,
+  "grasa": 42.6,
+  "porcion_g": 20,
+  "porcion_desc": "2 cuadros"
+ },
+ {
+  "id": "empanada",
+  "nombre": "Empanada frita",
+  "kcal": 280,
+  "proteina": 7,
+  "carbos": 28,
+  "grasa": 15,
+  "porcion_g": 90,
+  "porcion_desc": "1 empanada"
+ },
+ {
+  "id": "bunuelo",
+  "nombre": "Buñuelo",
+  "kcal": 330,
+  "proteina": 9,
+  "carbos": 35,
+  "grasa": 17,
+  "porcion_g": 40,
+  "porcion_desc": "1 buñuelo"
+ },
+ {
+  "id": "pandebono",
+  "nombre": "Pandebono",
+  "kcal": 330,
+  "proteina": 10,
+  "carbos": 40,
+  "grasa": 14,
+  "porcion_g": 40,
+  "porcion_desc": "1 pandebono"
+ },
+ {
+  "id": "almojabana",
+  "nombre": "Almojábana",
+  "kcal": 300,
+  "proteina": 11,
+  "carbos": 37,
+  "grasa": 12,
+  "porcion_g": 50,
+  "porcion_desc": "1 almojábana"
+ },
+ {
+  "id": "hamburguesa",
+  "nombre": "Hamburguesa (comida rápida)",
+  "kcal": 250,
+  "proteina": 13,
+  "carbos": 25,
+  "grasa": 11,
+  "porcion_g": 220,
+  "porcion_desc": "1 hamburguesa"
+ },
+ {
+  "id": "pizza",
+  "nombre": "Pizza",
+  "kcal": 266,
+  "proteina": 11,
+  "carbos": 33,
+  "grasa": 10,
+  "porcion_g": 110,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "sancocho",
+  "nombre": "Sancocho de gallina",
+  "kcal": 70,
+  "proteina": 5,
+  "carbos": 7,
+  "grasa": 2.5,
+  "porcion_g": 400,
+  "porcion_desc": "1 plato"
+ },
+ {
+  "id": "avena_bebida",
+  "nombre": "Avena en leche (bebida)",
+  "kcal": 100,
+  "proteina": 3.5,
+  "carbos": 16,
+  "grasa": 2.5,
+  "porcion_g": 250,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "jugo_naranja",
+  "nombre": "Jugo de naranja natural",
+  "kcal": 45,
+  "proteina": 0.7,
+  "carbos": 10.4,
+  "grasa": 0.2,
+  "porcion_g": 250,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "gaseosa",
+  "nombre": "Gaseosa",
+  "kcal": 42,
+  "proteina": 0,
+  "carbos": 10.6,
+  "grasa": 0,
+  "porcion_g": 350,
+  "porcion_desc": "1 lata"
+ },
+ {
+  "id": "cerveza",
+  "nombre": "Cerveza",
+  "kcal": 43,
+  "proteina": 0.5,
+  "carbos": 3.6,
+  "grasa": 0,
+  "porcion_g": 330,
+  "porcion_desc": "1 lata"
+ },
+ {
+  "id": "cafe",
+  "nombre": "Café negro",
+  "kcal": 2,
+  "proteina": 0.3,
+  "carbos": 0,
+  "grasa": 0,
+  "porcion_g": 240,
+  "porcion_desc": "1 taza"
+ }
+]
