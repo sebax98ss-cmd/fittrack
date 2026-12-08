@@ -1,12 +1,15 @@
 // Campos de perfil compartidos por registro y edición + vista previa del cálculo en vivo.
-import { $, $$, esc } from '../core/ui.js';
+import { $, $$, esc, kgToUnit, unitToKg } from '../core/ui.js';
 import { ACTIVIDAD, bmrMifflin, calcAge, EXPERIENCIA, GRUPOS, LESIONES, OBJETIVOS, SEXOS } from '../logic/calc.js';
 
 const opt = (obj, sel, labelFn = v => v) =>
   Object.entries(obj).map(([k, v]) => `<option value="${k}" ${k === sel ? 'selected' : ''}>${esc(labelFn(v))}</option>`).join('');
 
-export function profileFields(f = {}, { pesoLabel = 'Peso actual (kg)' } = {}) {
+export function profileFields(f = {}, { pesoLabel = null } = {}) {
   const les = f.lesiones || [], gp = f.grupos_prioritarios || [];
+  const unit = f.unidad_peso === 'lb' ? 'lb' : 'kg';
+  const pesoActual = f.peso_kg != null ? kgToUnit(+f.peso_kg, unit) : '';
+  const pesoDeseado = f.peso_deseado_kg != null ? kgToUnit(+f.peso_deseado_kg, unit) : '';
   const v = k => esc(f[k] ?? '');
   return `
   <h5 class="section-title"><i class="bi bi-person"></i> Datos personales</h5>
@@ -20,12 +23,17 @@ export function profileFields(f = {}, { pesoLabel = 'Peso actual (kg)' } = {}) {
       <div class="form-text" id="edad-calc"></div></div>
     <div class="col-6 col-md-3"><label class="form-label">Estatura (cm)</label>
       <input type="number" step="0.1" inputmode="decimal" name="estatura_cm" class="form-control calc-input" value="${v('estatura_cm')}" required></div>
-    <div class="col-6 col-md-3"><label class="form-label">${esc(pesoLabel)}</label>
-      <input type="number" step="0.1" inputmode="decimal" name="peso_kg" class="form-control calc-input" value="${v('peso_kg')}" required></div>
-    <div class="col-6 col-md-3"><label class="form-label">Peso deseado (kg)</label>
-      <input type="number" step="0.1" inputmode="decimal" name="peso_deseado_kg" class="form-control calc-input" value="${v('peso_deseado_kg')}" required></div>
+    <div class="col-6 col-md-3"><label class="form-label">${esc(pesoLabel || `Peso actual (${unit})`)}</label>
+      <input type="number" step="0.1" inputmode="decimal" name="peso_kg" class="form-control calc-input" value="${pesoActual}" required></div>
+    <div class="col-6 col-md-3"><label class="form-label">Peso deseado (${unit})</label>
+      <input type="number" step="0.1" inputmode="decimal" name="peso_deseado_kg" class="form-control calc-input" value="${pesoDeseado}" required></div>
     <div class="col-6 col-md-3"><label class="form-label">Semanas</label>
       <input type="number" min="2" max="104" inputmode="numeric" name="semanas_objetivo" class="form-control calc-input" value="${v('semanas_objetivo')}" required></div>
+    <div class="col-6 col-md-3"><label class="form-label">Unidad de peso</label>
+      <select name="unidad_peso" class="form-select calc-input" required>
+        <option value="kg" ${unit === 'kg' ? 'selected' : ''}>Kilogramos (kg)</option>
+        <option value="lb" ${unit === 'lb' ? 'selected' : ''}>Libras (lb)</option>
+      </select></div>
   </div>
 
   <h5 class="section-title"><i class="bi bi-bullseye"></i> Objetivo y actividad</h5>
@@ -97,8 +105,10 @@ export function mountProfileFields(form) {
     const nac = fd.get('fecha_nacimiento');
     const edad = nac ? calcAge(nac, new Date().toLocaleDateString('en-CA')) : null;
     set('edad-calc', edad !== null && edad >= 0 ? `Edad: ${edad} años` : '');
-    const sexo = fd.get('sexo'), est = +fd.get('estatura_cm'), peso = +fd.get('peso_kg');
-    const des = +fd.get('peso_deseado_kg'), sem = parseInt(fd.get('semanas_objetivo')), obj = fd.get('objetivo');
+    const unit = fd.get('unidad_peso') === 'lb' ? 'lb' : 'kg';
+    const pesoInput = +fd.get('peso_kg'), desInput = +fd.get('peso_deseado_kg');
+    const peso = unitToKg(pesoInput, unit), des = unitToKg(desInput, unit);
+    const sexo = fd.get('sexo'), est = +fd.get('estatura_cm'), sem = parseInt(fd.get('semanas_objetivo')), obj = fd.get('objetivo');
     const factor = +($('[name=nivel_actividad] option:checked', form)?.dataset.factor || 1.55);
     if (!sexo || edad === null || !est || !peso) return;
     const tmb = bmrMifflin(sexo, peso, est, edad), tdee = tmb * factor;

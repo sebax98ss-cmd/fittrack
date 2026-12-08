@@ -1,6 +1,6 @@
 // Progreso corporal: peso, medidas, bioimpedancia y fotos (comprimidas y guardadas en el repo de datos).
 import { db, newId } from '../core/db.js';
-import { $, $$, busy, compressImage, date, esc, flash, FormError, lineChart, nowIso, num, showError, text, today } from '../core/ui.js';
+import { $, $$, busy, compressImage, date, esc, flash, FormError, kgToUnit, unitToKg, lineChart, n, nowIso, num, showError, text, today } from '../core/ui.js';
 import { progressSorted } from '../logic/analytics.js';
 
 // [clave, etiqueta, unidad, min, max]
@@ -22,7 +22,8 @@ export const progressView = {
   async render({ user }) {
     const entries = await progressSorted(user.id);
     const conFotos = entries.filter(e => e.fotos?.length);
-    pState = { entries, conFotos };
+    const unit = user.profile?.unidad_peso === 'lb' ? 'lb' : 'kg';
+    pState = { entries, conFotos, unit };
     const fmt = (obj, defs) => defs.filter(([k]) => obj?.[k] != null).map(([k, l, u]) => `${l} ${obj[k]} ${u}`).join(' · ');
     return `
     <div class="d-flex justify-content-between align-items-center mb-3">
@@ -30,7 +31,7 @@ export const progressView = {
       <a href="#/progreso/nuevo" class="btn btn-accent"><i class="bi bi-plus-lg"></i> Registrar</a>
     </div>
     <div class="row g-3 mb-3">
-      <div class="col-lg-6"><div class="card"><div class="card-body"><h6>Peso (kg)</h6><div class="chart-box"><canvas id="chartPeso"></canvas></div></div></div></div>
+      <div class="col-lg-6"><div class="card"><div class="card-body"><h6>Peso (${unit})</h6><div class="chart-box"><canvas id="chartPeso"></canvas></div></div></div></div>
       <div class="col-lg-6"><div class="card"><div class="card-body"><h6>Composición y cintura</h6><div class="chart-box"><canvas id="chartComp"></canvas></div></div></div></div>
     </div>
 
@@ -38,7 +39,7 @@ export const progressView = {
       <h5 class="mb-3"><i class="bi bi-images"></i> Comparar fotos</h5>
       <div class="row g-2 mb-3">
         ${['a', 'b'].map((x, j) => `<div class="col-6 col-md-4"><select class="form-select" id="cmp-${x}">
-          ${conFotos.map((e, i) => `<option value="${i}" ${(j === 0 ? i === 0 : i === conFotos.length - 1) ? 'selected' : ''}>${e.fecha}${e.peso ? ` · ${e.peso} kg` : ''}</option>`).join('')}
+          ${conFotos.map((e, i) => `<option value="${i}" ${(j === 0 ? i === 0 : i === conFotos.length - 1) ? 'selected' : ''}>${e.fecha}${e.peso ? ` · ${n(kgToUnit(e.peso, unit), 1)} ${unit}` : ''}</option>`).join('')}
         </select></div>`).join('')}
         <div class="col-12 col-md-4"><select class="form-select" id="cmp-tipo">${Object.entries(TIPOS_FOTO).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></div>
       </div>
@@ -50,7 +51,7 @@ export const progressView = {
       ${[...entries].reverse().map(e => `
         <div class="border-bottom py-3">
           <div class="d-flex justify-content-between align-items-start gap-2">
-            <div><strong>${e.fecha}</strong>${e.peso ? ` · <span class="fs-5">${e.peso} kg</span>` : ''}
+            <div><strong>${e.fecha}</strong>${e.peso ? ` · <span class="fs-5">${n(kgToUnit(e.peso, unit), 1)} ${unit}</span>` : ''}
               ${e.notas ? `<div class="small text-secondary">${esc(e.notas)}</div>` : ''}</div>
             <button class="btn btn-sm btn-link text-danger p-0" data-del="${esc(e.id)}"><i class="bi bi-trash"></i></button>
           </div>
@@ -62,9 +63,10 @@ export const progressView = {
   },
 
   async mount(ctx) {
-    const uid = ctx.user.id, { entries, conFotos } = pState;
+    const uid = ctx.user.id, { entries, conFotos, unit } = pState;
     const labels = entries.map(e => e.fecha);
-    lineChart('chartPeso', labels, [{ label: 'Peso', data: entries.map(e => e.peso ?? null) }], 'kg');
+    const pesoChart = entries.map(e => e.peso == null ? null : Math.round(kgToUnit(e.peso, unit) * 10) / 10);
+    lineChart('chartPeso', labels, [{ label: 'Peso', data: pesoChart }], unit);
     lineChart('chartComp', labels, [
       { label: '% grasa', data: entries.map(e => e.bio?.grasa_pct ?? null), color: '#ff8787' },
       { label: 'Masa muscular (kg)', data: entries.map(e => e.bio?.masa_muscular_kg ?? null), color: '#4dabf7' },
@@ -108,7 +110,8 @@ export const progressView = {
 };
 
 export const newProgressView = {
-  render() {
+  render({ user }) {
+    const unit = user.profile?.unidad_peso === 'lb' ? 'lb' : 'kg';
     const field = (prefix, [k, l, u]) => `<div class="col-6 col-md-3"><label class="form-label small">${l} (${u})</label>
       <input type="number" step="0.1" inputmode="decimal" name="${prefix}${k}" class="form-control"></div>`;
     return `
@@ -117,7 +120,7 @@ export const newProgressView = {
     <form class="card" id="prog-form"><div class="card-body p-3 p-md-4">
       <div class="row g-2 g-md-3 mb-4">
         <div class="col-6 col-md-3"><label class="form-label">Fecha</label><input type="date" name="fecha" class="form-control" value="${today()}"></div>
-        <div class="col-6 col-md-3"><label class="form-label">Peso (kg)</label><input type="number" step="0.1" inputmode="decimal" name="peso" class="form-control"></div>
+        <div class="col-6 col-md-3"><label class="form-label">Peso (${unit})</label><input type="number" step="0.1" inputmode="decimal" name="peso" class="form-control"></div>
       </div>
       <h5 class="section-title"><i class="bi bi-rulers"></i> Medidas</h5>
       <div class="row g-2 g-md-3 mb-4">${MEDIDAS.map(m => field('m_', m)).join('')}</div>
@@ -142,7 +145,9 @@ export const newProgressView = {
         try {
           const fd = new FormData(e.target);
           const fecha = date(fd, 'fecha', 'la fecha', today());
-          const peso = num(fd, 'peso', 'el peso', { required: false, min: 30, max: 300 });
+          const unit = ctx.user.profile?.unidad_peso === 'lb' ? 'lb' : 'kg';
+          const pesoInput = num(fd, 'peso', 'el peso', { required: false, min: unit === 'lb' ? 66 : 30, max: unit === 'lb' ? 661 : 300 });
+          const peso = pesoInput === null ? null : Math.round(unitToKg(pesoInput, unit) * 10) / 10;
           const pick = (defs, prefix) => Object.fromEntries(defs
             .map(([k, l, , lo, hi]) => [k, num(fd, prefix + k, l.toLowerCase(), { required: false, min: lo, max: hi })])
             .filter(([, v]) => v !== null));

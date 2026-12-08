@@ -1,6 +1,6 @@
 // Agregaciones sobre los datos del usuario (dashboard, vistas y análisis IA).
 import { db } from '../core/db.js';
-import { addDays, diffDays, r1 } from '../core/ui.js';
+import { addDays, diffDays, kgToUnit, r1 } from '../core/ui.js';
 import { computePlan, e1rm, expectedWeight, GRUPOS, LESIONES, OBJETIVOS } from './calc.js';
 import { exerciseById } from './routines.js';
 
@@ -96,14 +96,17 @@ export async function lastPerformance(uid) {
 }
 
 /** Doble progresión: todas las series en el tope de reps -> subir peso. */
-export function progressionHint(rex, last) {
+/** Los pesos se guardan siempre en kg; `unit` solo afecta a cómo se muestra el consejo. */
+export function progressionHint(rex, last, unit = 'kg') {
   if (!last) return null;
   const lib = exerciseById(rex.ejercicio_id);
-  const inc = lib && lib.carga === 'inferior' ? 5 : 2.5;
-  const peso = last.max_peso;
-  if (last.series.length >= rex.series && last.series.every(s => s.reps >= rex.reps_max)) return `Sube a ${peso + inc} kg`;
-  if (last.series.some(s => s.reps < rex.reps_min)) return `Mantén ${peso} kg y completa el rango`;
-  return `Mantén ${peso} kg y suma 1 rep`;
+  const inferior = lib && lib.carga === 'inferior';
+  const inc = unit === 'lb' ? (inferior ? 10 : 5) : (inferior ? 5 : 2.5);
+  const peso = Math.round(kgToUnit(last.max_peso, unit) * 10) / 10;
+  const fmt = v => `${Math.round(v * 10) / 10} ${unit}`;
+  if (last.series.length >= rex.series && last.series.every(s => s.reps >= rex.reps_max)) return `Sube a ${fmt(peso + inc)}`;
+  if (last.series.some(s => s.reps < rex.reps_min)) return `Mantén ${fmt(peso)} y completa el rango`;
+  return `Mantén ${fmt(peso)} y suma 1 rep`;
 }
 
 export async function nextRoutineDay(routine, uid) {

@@ -62,3 +62,22 @@ body.with-bottom-nav main { padding-bottom: calc(var(--bottom-nav-h) + env(safe-
 @media (min-width: 768px) { .w-md-auto { width: auto !important; } }
 /* Evita el zoom automático de iOS al enfocar inputs (requiere ≥16px) */
 @media (max-width: 991.98px) { .form-control, .form-select { font-size: 16px; } }
+
+/* ---------- racha de gym ---------- */
+.streak-num { font-size: 1.6rem; font-weight: 700; line-height: 1; }
+.streak-num small { font-size: .8rem; font-weight: 400; }
+.week-cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: .35rem; }
+.week-day { display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: .4rem 0;
+  border: 1px solid rgba(255,255,255,.12); border-radius: .5rem; color: var(--bs-secondary-color); }
+.week-day .wd-letter { font-size: .7rem; text-transform: uppercase; }
+.week-day .wd-num { font-weight: 600; color: var(--bs-body-color); }
+.week-day.done { background: rgba(47,211,138,.15); border-color: var(--accent); color: var(--accent); }
+.week-day.today { outline: 2px solid var(--accent); outline-offset: 1px; }
+.week-day.future { opacity: .55; }
+.week-hist { display: flex; gap: .3rem; flex-wrap: wrap; }
+.week-hist .wh { width: 26px; height: 26px; border-radius: .35rem; display: inline-flex; align-items: center;
+  justify-content: center; font-size: .75rem; font-weight: 600; }
+.week-hist .ok { background: var(--accent); color: #0b0d0f; }
+.week-hist .miss { background: rgba(220,53,69,.25); color: #ff8a95; }
+.week-hist .empty { background: rgba(255,255,255,.06); }
+.week-hist .current { border: 2px dashed var(--accent); color: var(--accent); }

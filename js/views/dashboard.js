@@ -4,6 +4,8 @@ import { $, esc, flash, lineChart, n, nowIso, showError, today } from '../core/u
 import { analyze } from '../logic/ai.js';
 import { buildSummary, compliance, dayTotals, mealsByDate, nextRoutineDay, planFor, progressSorted, workoutsSorted } from '../logic/analytics.js';
 import { expectedWeight, OBJETIVOS } from '../logic/calc.js';
+import { gymStreak, weeklyGoal } from '../logic/streak.js';
+import { streakCard } from './streak.js';
 
 export function macroBars(totals, plan) {
   return [['Calorías', totals.kcal, plan.kcal_objetivo, 'kcal'], ['Proteína', totals.proteina, plan.proteina_g, 'g'],
@@ -37,6 +39,7 @@ export const dashboardView = {
     const last = ws.at(-1);
     const lastAn = analyses.sort((a, b) => a.fecha.localeCompare(b.fecha)).at(-1);
     const ajLabel = plan.ajuste_diario < 0 ? 'Déficit diario' : 'Superávit diario';
+    const streak = gymStreak(ws, weeklyGoal(routine, p), hoy);
 
     return `
     <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
@@ -83,6 +86,8 @@ export const dashboardView = {
     </div>
 
     <div class="row g-3">
+      <div class="col-lg-6">${streakCard(streak)}</div>
+
       <div class="col-lg-6"><div class="card h-100"><div class="card-body">
         <h5><i class="bi bi-trophy"></i> Próxima sesión</h5>
         ${routine?.dias?.length ? (() => {
@@ -94,7 +99,7 @@ export const dashboardView = {
         ${last ? `<p class="small text-secondary mt-3 mb-0">Última sesión: ${last.fecha} (${esc(last.dia_nombre)})</p>` : ''}
       </div></div></div>
 
-      <div class="col-lg-6"><div class="card h-100"><div class="card-body">
+      <div class="col-12"><div class="card h-100"><div class="card-body">
         <h5><i class="bi bi-pie-chart"></i> Tu plan</h5>
         <ul class="list-unstyled small mb-3">
           <li>Proteína <strong>${plan.proteina_g} g</strong> · Carbos <strong>${plan.carbos_g} g</strong> · Grasa <strong>${plan.grasa_g} g</strong></li>

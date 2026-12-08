@@ -1,6 +1,6 @@
 // Cálculos: edad, TMB, gasto total, déficit/superávit y macros.
 // Déficit diario = ((peso_actual − peso_deseado) × 7700 / semanas) / 7
-import { addDays, diffDays, FormError, num, text, date, csvList, today, isIsoDate } from '../core/ui.js';
+import { addDays, diffDays, FormError, num, text, date, csvList, today, isIsoDate, unitToKg } from '../core/ui.js';
 
 export const KCAL_POR_KG = 7700;
 
@@ -123,8 +123,11 @@ export function profileFromForm(fd, existing = null) {
   const edad = calcAge(p.fecha_nacimiento, today());
   if (edad < 16 || edad > 100) throw new FormError('La app está pensada para personas entre 16 y 100 años.');
   p.estatura_cm = num(fd, 'estatura_cm', 'la estatura (cm)', { min: 120, max: 230 });
-  p.peso_kg = num(fd, 'peso_kg', 'el peso (kg)', { min: 35, max: 300 });
-  p.peso_deseado_kg = num(fd, 'peso_deseado_kg', 'el peso deseado (kg)', { min: 35, max: 300 });
+  p.unidad_peso = fd.get('unidad_peso') === 'lb' ? 'lb' : 'kg';
+  const pesoInput = num(fd, 'peso_kg', `el peso (${p.unidad_peso})`, { min: p.unidad_peso === 'lb' ? 77 : 35, max: p.unidad_peso === 'lb' ? 661 : 300 });
+  const pesoDeseadoInput = num(fd, 'peso_deseado_kg', `el peso deseado (${p.unidad_peso})`, { min: p.unidad_peso === 'lb' ? 77 : 35, max: p.unidad_peso === 'lb' ? 661 : 300 });
+  p.peso_kg = Math.round(unitToKg(pesoInput, p.unidad_peso) * 10) / 10;
+  p.peso_deseado_kg = Math.round(unitToKg(pesoDeseadoInput, p.unidad_peso) * 10) / 10;
   p.objetivo = fd.get('objetivo');
   if (!(p.objetivo in OBJETIVOS)) throw new FormError('Selecciona un objetivo.');
   if (p.objetivo === 'perdida_grasa' && p.peso_deseado_kg >= p.peso_kg) throw new FormError('Para pérdida de grasa el peso deseado debe ser menor al actual.');

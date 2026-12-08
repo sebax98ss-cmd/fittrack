@@ -15,7 +15,7 @@
   "kcal": 123,
   "proteina": 2.7,
   "carbos": 25.6,
-  "grasa": 1.0,
+  "grasa": 1,
   "porcion_g": 150,
   "porcion_desc": "1 taza"
  },
@@ -26,7 +26,7 @@
   "proteina": 4.5,
   "carbos": 42,
   "grasa": 2.5,
-  "porcion_g": 80,
+  "porcion_g": 80, 
   "porcion_desc": "1 arepa mediana"
  },
  {
@@ -968,5 +968,835 @@
   "grasa": 0,
   "porcion_g": 240,
   "porcion_desc": "1 taza"
+ },
+ {
+  "id": "huevo_cocido",
+  "nombre": "Huevo cocido (duro)",
+  "kcal": 155,
+  "proteina": 12.6,
+  "carbos": 1.1,
+  "grasa": 10.6,
+  "porcion_g": 50,
+  "porcion_desc": "1 huevo"
+ },
+ {
+  "id": "huevo_tibio",
+  "nombre": "Huevo tibio",
+  "kcal": 143,
+  "proteina": 12.6,
+  "carbos": 0.7,
+  "grasa": 9.5,
+  "porcion_g": 50,
+  "porcion_desc": "1 huevo"
+ },
+ {
+  "id": "huevo_poche",
+  "nombre": "Huevo pochado",
+  "kcal": 143,
+  "proteina": 12.5,
+  "carbos": 0.7,
+  "grasa": 9.5,
+  "porcion_g": 50,
+  "porcion_desc": "1 huevo"
+ },
+ {
+  "id": "huevo_frito",
+  "nombre": "Huevo frito",
+  "kcal": 196,
+  "proteina": 13.6,
+  "carbos": 0.8,
+  "grasa": 15,
+  "porcion_g": 46,
+  "porcion_desc": "1 huevo"
+ },
+ {
+  "id": "huevo_revuelto",
+  "nombre": "Huevos revueltos (con mantequilla)",
+  "kcal": 166,
+  "proteina": 11,
+  "carbos": 1.6,
+  "grasa": 12.5,
+  "porcion_g": 110,
+  "porcion_desc": "2 huevos"
+ },
+ {
+  "id": "huevos_pericos",
+  "nombre": "Huevos pericos (tomate y cebolla)",
+  "kcal": 140,
+  "proteina": 9.5,
+  "carbos": 3.5,
+  "grasa": 10,
+  "porcion_g": 130,
+  "porcion_desc": "2 huevos"
+ },
+ {
+  "id": "huevos_jamon",
+  "nombre": "Huevos revueltos con jamón",
+  "kcal": 165,
+  "proteina": 13,
+  "carbos": 1.5,
+  "grasa": 12,
+  "porcion_g": 140,
+  "porcion_desc": "2 huevos + jamón"
+ },
+ {
+  "id": "huevos_salchicha",
+  "nombre": "Huevos revueltos con salchicha",
+  "kcal": 200,
+  "proteina": 11,
+  "carbos": 2,
+  "grasa": 16.5,
+  "porcion_g": 150,
+  "porcion_desc": "2 huevos + salchicha"
+ },
+ {
+  "id": "omelette_queso",
+  "nombre": "Omelette de queso",
+  "kcal": 185,
+  "proteina": 12.5,
+  "carbos": 1.5,
+  "grasa": 14.5,
+  "porcion_g": 140,
+  "porcion_desc": "2 huevos + queso"
+ },
+ {
+  "id": "huevo_codorniz",
+  "nombre": "Huevos de codorniz",
+  "kcal": 158,
+  "proteina": 13,
+  "carbos": 0.4,
+  "grasa": 11,
+  "porcion_g": 50,
+  "porcion_desc": "5 huevos"
+ },
+ {
+  "id": "tortilla_espanola",
+  "nombre": "Tortilla española (papa y huevo)",
+  "kcal": 160,
+  "proteina": 5.5,
+  "carbos": 13,
+  "grasa": 10,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "changua",
+  "nombre": "Changua",
+  "kcal": 60,
+  "proteina": 4,
+  "carbos": 3,
+  "grasa": 3.5,
+  "porcion_g": 300,
+  "porcion_desc": "1 plato"
+ },
+ {
+  "id": "calentado",
+  "nombre": "Calentado (arroz, fríjol y huevo)",
+  "kcal": 190,
+  "proteina": 7,
+  "carbos": 22,
+  "grasa": 8,
+  "porcion_g": 300,
+  "porcion_desc": "1 plato"
+ },
+ {
+  "id": "salchipapa",
+  "nombre": "Salchipapa",
+  "kcal": 290,
+  "proteina": 8,
+  "carbos": 25,
+  "grasa": 18,
+  "porcion_g": 350,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "salchipapa_costena",
+  "nombre": "Salchipapa costeña (queso costeño, butifarra y salsas)",
+  "kcal": 300,
+  "proteina": 9.5,
+  "carbos": 23,
+  "grasa": 19.5,
+  "porcion_g": 450,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "perro_caliente",
+  "nombre": "Perro caliente colombiano (papitas, queso y salsas)",
+  "kcal": 290,
+  "proteina": 10,
+  "carbos": 28,
+  "grasa": 16,
+  "porcion_g": 220,
+  "porcion_desc": "1 perro"
+ },
+ {
+  "id": "choripan",
+  "nombre": "Choripán",
+  "kcal": 320,
+  "proteina": 12,
+  "carbos": 27,
+  "grasa": 19,
+  "porcion_g": 180,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "arepa_choclo",
+  "nombre": "Arepa de choclo con queso",
+  "kcal": 280,
+  "proteina": 7,
+  "carbos": 38,
+  "grasa": 11,
+  "porcion_g": 150,
+  "porcion_desc": "1 arepa"
+ },
+ {
+  "id": "arepa_rellena",
+  "nombre": "Arepa rellena (carne o pollo)",
+  "kcal": 230,
+  "proteina": 10,
+  "carbos": 25,
+  "grasa": 10,
+  "porcion_g": 250,
+  "porcion_desc": "1 arepa"
+ },
+ {
+  "id": "carimanola",
+  "nombre": "Carimañola",
+  "kcal": 280,
+  "proteina": 7,
+  "carbos": 33,
+  "grasa": 13,
+  "porcion_g": 90,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "papa_rellena",
+  "nombre": "Papa rellena",
+  "kcal": 250,
+  "proteina": 7,
+  "carbos": 28,
+  "grasa": 12,
+  "porcion_g": 150,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "deditos_queso",
+  "nombre": "Dedito de queso",
+  "kcal": 330,
+  "proteina": 10,
+  "carbos": 32,
+  "grasa": 18,
+  "porcion_g": 40,
+  "porcion_desc": "1 dedito"
+ },
+ {
+  "id": "pastel_pollo",
+  "nombre": "Pastel de pollo (hojaldre)",
+  "kcal": 340,
+  "proteina": 10,
+  "carbos": 30,
+  "grasa": 20,
+  "porcion_g": 120,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "aborrajado",
+  "nombre": "Aborrajado (maduro con queso)",
+  "kcal": 300,
+  "proteina": 6,
+  "carbos": 40,
+  "grasa": 13,
+  "porcion_g": 150,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "pandeyuca",
+  "nombre": "Pandeyuca",
+  "kcal": 330,
+  "proteina": 7,
+  "carbos": 45,
+  "grasa": 14,
+  "porcion_g": 50,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "churros",
+  "nombre": "Churros",
+  "kcal": 450,
+  "proteina": 5,
+  "carbos": 50,
+  "grasa": 25,
+  "porcion_g": 60,
+  "porcion_desc": "2 churros"
+ },
+ {
+  "id": "mazorcada",
+  "nombre": "Mazorcada",
+  "kcal": 220,
+  "proteina": 9,
+  "carbos": 20,
+  "grasa": 12,
+  "porcion_g": 450,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "picada",
+  "nombre": "Picada (carnes, chorizo, papa y yuca)",
+  "kcal": 280,
+  "proteina": 15,
+  "carbos": 12,
+  "grasa": 19,
+  "porcion_g": 400,
+  "porcion_desc": "1 porción personal"
+ },
+ {
+  "id": "pollo_broaster",
+  "nombre": "Pollo broaster / frito",
+  "kcal": 290,
+  "proteina": 22,
+  "carbos": 10,
+  "grasa": 18,
+  "porcion_g": 200,
+  "porcion_desc": "2 presas"
+ },
+ {
+  "id": "chicharron",
+  "nombre": "Chicharrón carnudo",
+  "kcal": 500,
+  "proteina": 30,
+  "carbos": 0,
+  "grasa": 42,
+  "porcion_g": 80,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "morcilla",
+  "nombre": "Morcilla / rellena",
+  "kcal": 320,
+  "proteina": 14,
+  "carbos": 12,
+  "grasa": 25,
+  "porcion_g": 80,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "butifarra",
+  "nombre": "Butifarra",
+  "kcal": 300,
+  "proteina": 14,
+  "carbos": 3,
+  "grasa": 26,
+  "porcion_g": 60,
+  "porcion_desc": "3 bolitas"
+ },
+ {
+  "id": "bandeja_paisa",
+  "nombre": "Bandeja paisa",
+  "kcal": 210,
+  "proteina": 10,
+  "carbos": 18,
+  "grasa": 11,
+  "porcion_g": 800,
+  "porcion_desc": "1 bandeja"
+ },
+ {
+  "id": "lechona",
+  "nombre": "Lechona",
+  "kcal": 290,
+  "proteina": 18,
+  "carbos": 15,
+  "grasa": 18,
+  "porcion_g": 300,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "tamal",
+  "nombre": "Tamal tolimense",
+  "kcal": 180,
+  "proteina": 8,
+  "carbos": 16,
+  "grasa": 9,
+  "porcion_g": 500,
+  "porcion_desc": "1 tamal"
+ },
+ {
+  "id": "ajiaco",
+  "nombre": "Ajiaco santafereño",
+  "kcal": 90,
+  "proteina": 6,
+  "carbos": 10,
+  "grasa": 3,
+  "porcion_g": 450,
+  "porcion_desc": "1 plato"
+ },
+ {
+  "id": "mondongo",
+  "nombre": "Mondongo",
+  "kcal": 90,
+  "proteina": 7,
+  "carbos": 6,
+  "grasa": 4.5,
+  "porcion_g": 450,
+  "porcion_desc": "1 plato"
+ },
+ {
+  "id": "arroz_pollo",
+  "nombre": "Arroz con pollo",
+  "kcal": 165,
+  "proteina": 9,
+  "carbos": 20,
+  "grasa": 5,
+  "porcion_g": 300,
+  "porcion_desc": "1 plato"
+ },
+ {
+  "id": "sudado_pollo",
+  "nombre": "Sudado de pollo con papa",
+  "kcal": 110,
+  "proteina": 10,
+  "carbos": 7,
+  "grasa": 4.5,
+  "porcion_g": 350,
+  "porcion_desc": "1 plato"
+ },
+ {
+  "id": "arroz_coco",
+  "nombre": "Arroz con coco",
+  "kcal": 190,
+  "proteina": 3,
+  "carbos": 30,
+  "grasa": 6.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "mojarra_frita",
+  "nombre": "Mojarra frita",
+  "kcal": 230,
+  "proteina": 22,
+  "carbos": 4,
+  "grasa": 14,
+  "porcion_g": 250,
+  "porcion_desc": "1 mojarra"
+ },
+ {
+  "id": "chocoramo",
+  "nombre": "Chocoramo",
+  "kcal": 410,
+  "proteina": 5,
+  "carbos": 55,
+  "grasa": 19,
+  "porcion_g": 65,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "gala",
+  "nombre": "Gala (ponqué con cobertura)",
+  "kcal": 390,
+  "proteina": 5,
+  "carbos": 55,
+  "grasa": 17,
+  "porcion_g": 55,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "ponque_ramo",
+  "nombre": "Ponqué tajado",
+  "kcal": 380,
+  "proteina": 5,
+  "carbos": 52,
+  "grasa": 17,
+  "porcion_g": 60,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "papas_paquete",
+  "nombre": "Papas fritas de paquete",
+  "kcal": 536,
+  "proteina": 6,
+  "carbos": 52,
+  "grasa": 34,
+  "porcion_g": 35,
+  "porcion_desc": "1 paquete"
+ },
+ {
+  "id": "chitos",
+  "nombre": "Chitos / snack de maíz inflado",
+  "kcal": 520,
+  "proteina": 6,
+  "carbos": 57,
+  "grasa": 29,
+  "porcion_g": 30,
+  "porcion_desc": "1 paquete"
+ },
+ {
+  "id": "platanitos",
+  "nombre": "Platanitos de paquete",
+  "kcal": 520,
+  "proteina": 2.5,
+  "carbos": 60,
+  "grasa": 30,
+  "porcion_g": 35,
+  "porcion_desc": "1 paquete"
+ },
+ {
+  "id": "galletas_rellenas",
+  "nombre": "Galletas rellenas (tipo sándwich)",
+  "kcal": 480,
+  "proteina": 5,
+  "carbos": 70,
+  "grasa": 20,
+  "porcion_g": 36,
+  "porcion_desc": "1 paquete (4 galletas)"
+ },
+ {
+  "id": "galleta_wafer",
+  "nombre": "Galleta wafer",
+  "kcal": 510,
+  "proteina": 6,
+  "carbos": 63,
+  "grasa": 26,
+  "porcion_g": 25,
+  "porcion_desc": "1 paquete"
+ },
+ {
+  "id": "chocolatina",
+  "nombre": "Chocolatina de leche",
+  "kcal": 540,
+  "proteina": 6,
+  "carbos": 57,
+  "grasa": 32,
+  "porcion_g": 12,
+  "porcion_desc": "1 chocolatina pequeña"
+ },
+ {
+  "id": "chocolate_leche_barra",
+  "nombre": "Barra de chocolate con leche",
+  "kcal": 535,
+  "proteina": 7.5,
+  "carbos": 59,
+  "grasa": 30,
+  "porcion_g": 40,
+  "porcion_desc": "1 barra"
+ },
+ {
+  "id": "bombon",
+  "nombre": "Bombón / chupeta",
+  "kcal": 390,
+  "proteina": 0,
+  "carbos": 98,
+  "grasa": 0,
+  "porcion_g": 24,
+  "porcion_desc": "1 bombón"
+ },
+ {
+  "id": "gomitas",
+  "nombre": "Gomitas",
+  "kcal": 340,
+  "proteina": 6,
+  "carbos": 77,
+  "grasa": 0,
+  "porcion_g": 40,
+  "porcion_desc": "1 paquete"
+ },
+ {
+  "id": "supercoco",
+  "nombre": "Dulce de coco (tipo Supercoco)",
+  "kcal": 420,
+  "proteina": 1,
+  "carbos": 80,
+  "grasa": 11,
+  "porcion_g": 6,
+  "porcion_desc": "1 dulce"
+ },
+ {
+  "id": "caramelo_duro",
+  "nombre": "Caramelo duro",
+  "kcal": 390,
+  "proteina": 0,
+  "carbos": 98,
+  "grasa": 0,
+  "porcion_g": 5,
+  "porcion_desc": "1 caramelo"
+ },
+ {
+  "id": "mani_dulce",
+  "nombre": "Maní dulce / confitado",
+  "kcal": 500,
+  "proteina": 15,
+  "carbos": 50,
+  "grasa": 27,
+  "porcion_g": 30,
+  "porcion_desc": "1 paquete"
+ },
+ {
+  "id": "bocadillo",
+  "nombre": "Bocadillo veleño",
+  "kcal": 300,
+  "proteina": 0.3,
+  "carbos": 75,
+  "grasa": 0.1,
+  "porcion_g": 30,
+  "porcion_desc": "1 bocadillo"
+ },
+ {
+  "id": "arequipe",
+  "nombre": "Arequipe",
+  "kcal": 315,
+  "proteina": 6.8,
+  "carbos": 55,
+  "grasa": 7.5,
+  "porcion_g": 20,
+  "porcion_desc": "1 cucharada"
+ },
+ {
+  "id": "oblea",
+  "nombre": "Oblea con arequipe",
+  "kcal": 400,
+  "proteina": 6,
+  "carbos": 65,
+  "grasa": 13,
+  "porcion_g": 50,
+  "porcion_desc": "1 oblea"
+ },
+ {
+  "id": "brevas_arequipe",
+  "nombre": "Brevas con arequipe",
+  "kcal": 230,
+  "proteina": 3,
+  "carbos": 50,
+  "grasa": 3,
+  "porcion_g": 100,
+  "porcion_desc": "2 brevas"
+ },
+ {
+  "id": "natilla",
+  "nombre": "Natilla",
+  "kcal": 170,
+  "proteina": 2.5,
+  "carbos": 32,
+  "grasa": 4,
+  "porcion_g": 120,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "postre_natas",
+  "nombre": "Postre de natas",
+  "kcal": 250,
+  "proteina": 6,
+  "carbos": 32,
+  "grasa": 11,
+  "porcion_g": 120,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "arroz_leche",
+  "nombre": "Arroz con leche",
+  "kcal": 140,
+  "proteina": 3.5,
+  "carbos": 25,
+  "grasa": 3,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cocada",
+  "nombre": "Cocada",
+  "kcal": 450,
+  "proteina": 3,
+  "carbos": 60,
+  "grasa": 22,
+  "porcion_g": 30,
+  "porcion_desc": "1 cocada"
+ },
+ {
+  "id": "alfajor",
+  "nombre": "Alfajor",
+  "kcal": 420,
+  "proteina": 5,
+  "carbos": 63,
+  "grasa": 17,
+  "porcion_g": 50,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "mantecada",
+  "nombre": "Mantecada",
+  "kcal": 400,
+  "proteina": 6,
+  "carbos": 50,
+  "grasa": 20,
+  "porcion_g": 70,
+  "porcion_desc": "1 tajada"
+ },
+ {
+  "id": "torta_chocolate",
+  "nombre": "Torta de chocolate",
+  "kcal": 370,
+  "proteina": 5,
+  "carbos": 50,
+  "grasa": 17,
+  "porcion_g": 100,
+  "porcion_desc": "1 tajada"
+ },
+ {
+  "id": "tres_leches",
+  "nombre": "Torta tres leches",
+  "kcal": 290,
+  "proteina": 6,
+  "carbos": 40,
+  "grasa": 12,
+  "porcion_g": 120,
+  "porcion_desc": "1 tajada"
+ },
+ {
+  "id": "donut",
+  "nombre": "Donut glaseada",
+  "kcal": 420,
+  "proteina": 5,
+  "carbos": 50,
+  "grasa": 22,
+  "porcion_g": 60,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "helado_crema",
+  "nombre": "Helado de crema",
+  "kcal": 207,
+  "proteina": 3.5,
+  "carbos": 24,
+  "grasa": 11,
+  "porcion_g": 70,
+  "porcion_desc": "1 bola"
+ },
+ {
+  "id": "milhoja",
+  "nombre": "Milhoja",
+  "kcal": 420,
+  "proteina": 5,
+  "carbos": 45,
+  "grasa": 25,
+  "porcion_g": 100,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "merengon",
+  "nombre": "Merengón",
+  "kcal": 250,
+  "proteina": 3,
+  "carbos": 45,
+  "grasa": 7,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cholado",
+  "nombre": "Cholado",
+  "kcal": 130,
+  "proteina": 2,
+  "carbos": 28,
+  "grasa": 2,
+  "porcion_g": 350,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "chocolate_leche",
+  "nombre": "Chocolate en leche (bebida)",
+  "kcal": 90,
+  "proteina": 3.5,
+  "carbos": 11,
+  "grasa": 3.5,
+  "porcion_g": 250,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "cafe_leche",
+  "nombre": "Café con leche y azúcar",
+  "kcal": 60,
+  "proteina": 2.5,
+  "carbos": 8,
+  "grasa": 2,
+  "porcion_g": 250,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "milo_leche",
+  "nombre": "Bebida de malta y cacao en leche",
+  "kcal": 85,
+  "proteina": 3.6,
+  "carbos": 11,
+  "grasa": 3,
+  "porcion_g": 250,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "malta",
+  "nombre": "Bebida de malta",
+  "kcal": 59,
+  "proteina": 0.3,
+  "carbos": 14.5,
+  "grasa": 0,
+  "porcion_g": 330,
+  "porcion_desc": "1 botella"
+ },
+ {
+  "id": "jugo_leche",
+  "nombre": "Jugo de fruta en leche con azúcar",
+  "kcal": 80,
+  "proteina": 2.5,
+  "carbos": 13,
+  "grasa": 2,
+  "porcion_g": 300,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "jugo_agua",
+  "nombre": "Jugo de fruta en agua con azúcar",
+  "kcal": 50,
+  "proteina": 0.3,
+  "carbos": 12.5,
+  "grasa": 0.1,
+  "porcion_g": 300,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "salpicon",
+  "nombre": "Salpicón de frutas",
+  "kcal": 70,
+  "proteina": 0.5,
+  "carbos": 17,
+  "grasa": 0.1,
+  "porcion_g": 300,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "refajo",
+  "nombre": "Refajo",
+  "kcal": 45,
+  "proteina": 0.3,
+  "carbos": 7,
+  "grasa": 0,
+  "porcion_g": 330,
+  "porcion_desc": "1 vaso"
+ },
+ {
+  "id": "aguardiente",
+  "nombre": "Aguardiente",
+  "kcal": 220,
+  "proteina": 0,
+  "carbos": 6,
+  "grasa": 0,
+  "porcion_g": 30,
+  "porcion_desc": "1 trago"
+ },
+ {
+  "id": "ron",
+  "nombre": "Ron",
+  "kcal": 230,
+  "proteina": 0,
+  "carbos": 0,
+  "grasa": 0,
+  "porcion_g": 30,
+  "porcion_desc": "1 trago"
  }
 ]

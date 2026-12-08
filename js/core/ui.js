@@ -172,3 +172,8 @@ export function download(name, content, mime = 'application/json') {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
+
+// ---------- conversiones de unidades ----------
+export const KG_TO_LB = 2.2046226218;
+export const kgToUnit = (kg, unit = 'kg') => unit === 'lb' ? kg * KG_TO_LB : kg;
+export const unitToKg = (value, unit = 'kg') => unit === 'lb' ? value / KG_TO_LB : value;

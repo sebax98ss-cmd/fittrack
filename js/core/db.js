@@ -67,6 +67,12 @@ class Database {
     return it;
   }
 
+  async updateItem(uid, name, id, data) {
+    await this.backend.updateItem(uid, name, id, data);
+    this.cache.delete(`items:${uid}:${name}`);
+    return { id, ...data };
+  }
+
   async deleteItem(uid, name, id) {
     const removed = await this.backend.deleteItem(uid, name, id);
     this.cache.delete(`items:${uid}:${name}`);

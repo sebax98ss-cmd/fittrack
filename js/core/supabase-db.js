@@ -101,4 +101,9 @@ export class SupabaseBackend {
     const { error } = await supabase.storage.from('progress-photos').remove([`${uid}/${file}`]);
     if (error) throw error;
   }
+
+  async updateItem(uid, kind, id, data) {
+    const { error } = await supabase.from('fittrack_items').update({ data }).eq('user_id', uid).eq('kind', kind).eq('id', id);
+    if (error) throw error;
+  }
 }
