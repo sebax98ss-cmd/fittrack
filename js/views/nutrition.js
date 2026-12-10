@@ -1,22 +1,25 @@
 // Registro nutricional y alimentos personalizados.
 import { db, newId } from '../core/db.js';
 import { $, $$, busy, esc, flash, FormError, isIsoDate, n, nowIso, num, r1, showError, text, today } from '../core/ui.js';
-import { allFoods, compliance, dayTotals, mealsByDate, nutritionHistory, planFor } from '../logic/analytics.js';
+import { allFoods, compliance, DEFAULT_MEALS, dayTotals, MEAL_TYPES, mealsByDate, menuOptions, nutritionHistory, planFor, PREF_CATEGORIES } from '../logic/analytics.js';
 import { macroBars } from './dashboard.js';
+import { bindMenuSection, menuSection, menuSectionState } from './menuCards.js';
 
-const TIPOS = ['Desayuno', 'Media mañana', 'Almuerzo', 'Algo', 'Cena', 'Snack'];
+const TIPOS = MEAL_TYPES;
 let state = {};
 
 export const nutritionView = {
   async render({ user, params }) {
     const uid = user.id;
     const fecha = isIsoDate(params.fecha) ? params.fecha : today();
-    const [plan, byDate, foods] = await Promise.all([planFor(user, today()), mealsByDate(uid), allFoods(uid)]);
+    const [plan, byDate, foods, prefs] = await Promise.all([planFor(user, today()), mealsByDate(uid), allFoods(uid), db.getDoc(uid, 'food_prefs')]);
     const meals = byDate[fecha] || [];
     const totals = dayTotals(meals);
     const comp = compliance(totals, plan);
     const hist = await nutritionHistory(uid, plan, today(), 14);
-    state = { fecha, foods };
+    const hasPrefs = PREF_CATEGORIES.some(c => prefs?.[c.key]?.length) || prefs?.comidas?.length;
+    const menuCtx = menuSectionState({ totals, plan, foods, prefs, options: menuOptions(foods), dayMeals: meals, isToday: fecha === today() });
+    state = { fecha, foods, plan, totals, menuCtx };
     const tipoOpts = TIPOS.map(t => `<option>${t}</option>`).join('');
 
     const groups = TIPOS.map(t => [t, meals.filter(m => m.tipo_comida === t)]).filter(([, l]) => l.length);
@@ -26,6 +29,7 @@ export const nutritionView = {
       <h2 class="mb-0"><i class="bi bi-egg-fried"></i> Nutrición</h2>
       <div class="d-flex gap-2 flex-grow-1 flex-md-grow-0">
         <input type="date" id="fecha-sel" value="${fecha}" class="form-control">
+        <a class="btn btn-outline-secondary text-nowrap" href="#/gustos" title="Mis gustos"><i class="bi bi-heart"></i><span class="d-none d-sm-inline"> Mis gustos</span></a>
         <a class="btn btn-outline-secondary text-nowrap" href="#/alimentos"><i class="bi bi-journal-plus"></i><span class="d-none d-sm-inline"> Alimentos</span></a>
       </div>
     </div>
@@ -34,7 +38,7 @@ export const nutritionView = {
       <div class="d-flex justify-content-between align-items-center mb-3 gap-2">
         <h5 class="mb-0">Resumen ${fecha === today() ? 'de hoy' : 'del ' + fecha}</h5>
         ${totals.kcal > 0 ? `<span class="badge ${comp.cumple ? 'bg-success' : 'bg-warning text-dark'}">
-          ${comp.cumple ? '✓ Cumple macros' : (!comp.kcal_ok ? 'Calorías fuera de rango' : 'Falta proteína')}</span>` : ''}
+          ${comp.cumple ? '✓ Cumple rangos' : (!comp.kcal_ok ? 'Calorías fuera de rango' : 'Macro fuera de rango')}</span>` : ''}
       </div>
       <div class="row">${macroBars(totals, plan)}</div>
     </div></div>
@@ -100,6 +104,17 @@ export const nutritionView = {
       </div>
     </div>
 
+    <div class="card mb-3 suggestion-card"><div class="card-body">
+      <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+        <div><h5 class="mb-1"><i class="bi bi-basket"></i> Menús sugeridos</h5>
+          <div class="small text-secondary">Una comida a la vez, con su parte de lo que te falta hoy${hasPrefs ? ' y según tus gustos' : ''}.
+            <a href="#/gustos" class="text-accent text-nowrap"><i class="bi bi-heart"></i> ${hasPrefs ? 'Editar gustos y comidas' : 'Configurar gustos y comidas'}</a></div></div>
+        ${menuCtx ? `<span class="badge text-bg-secondary">${n(Math.max((plan.macros?.kcal_ideal || plan.kcal_objetivo) - totals.kcal, 0))} kcal restantes en el día</span>` : ''}
+      </div>
+      ${menuCtx ? menuSection(menuCtx)
+      : '<div class="text-center py-3"><i class="bi bi-check-circle-fill text-accent fs-4"></i><p class="mb-0 mt-2">Ya tienes los principales objetivos del día dentro de rango.</p></div>'}
+    </div></div>
+
     <div class="card mt-3"><div class="card-body">
       <h5 class="mb-3">Últimos 14 días</h5>
       <div class="table-responsive"><table class="table table-sm align-middle mb-2">
@@ -111,7 +126,7 @@ export const nutritionView = {
             <td class="text-end d-none d-sm-table-cell">${n(d.carbos)}</td><td class="text-end d-none d-sm-table-cell">${n(d.grasa)}</td>
             <td class="text-center">${d.cumple ? '✅' : '❌'}</td>` : '<td colspan="5" class="text-secondary text-center small">sin registro</td>'}
         </tr>`).join('')}</tbody></table></div>
-      <p class="small text-secondary mb-0">✓ = calorías dentro de ±10 % de ${n(plan.kcal_objetivo)} kcal y proteína ≥ 90 % de ${plan.proteina_g} g.</p>
+      <p class="small text-secondary mb-0">✓ = calorías y los tres macros dentro de sus rangos mínimo–máximo aceptables.</p>
     </div></div>`;
   },
 
@@ -188,6 +203,24 @@ export const nutritionView = {
       b.disabled = true;
       try { await db.deleteItem(uid, 'meals', b.dataset.del); ctx.rerender(); } catch (err) { showError(err); b.disabled = false; }
     }));
+
+    // --- menús sugeridos: elegir comida, editar alimentos/gramos y agregar el menú (tal como quedó) ---
+    if (state.menuCtx) state.menuCtx.onAdd = async (menu, tipo) => {
+        try {
+          await db.addMany(uid, 'meals', menu.items.map(item => {
+            const food = foods.find(f => f.id === item.id || f.nombre === item.nombre);
+            return {
+              fecha, tipo_comida: tipo, nombre: item.nombre,
+              gramos: item.gramos, food_id: food?.id || null,
+              kcal: item.kcal, proteina: item.proteina,
+              carbos: item.carbos, grasa: item.grasa, creado: nowIso(),
+            };
+          }));
+          flash(`Menú agregado como ${tipo}: ${menu.items.length} alimentos.`);
+          ctx.rerender();
+        } catch (err) { showError(err); }
+    };
+    bindMenuSection(state.menuCtx);
   },
 };
 
@@ -263,5 +296,96 @@ export const foodsView = {
     $$('[data-del]').forEach(b => b.addEventListener('click', async () => {
       try { await db.deleteItem(uid, 'foods_custom', b.dataset.del); ctx.rerender(); } catch (err) { showError(err); }
     }));
+  },
+};
+
+// ================= Mis gustos =================
+// Se guardan en el documento 'food_prefs': { proteina: [ids], carbohidrato: [...], verduras: [...], grasa: [...], frutas: [...] }.
+// Grupo vacío = se usan todos sus alimentos (frutas vacío = el menú no lleva fruta).
+let prefsState = null;
+const countLabel = (key, n, total) => (n ? `${n} / ${total}` : (key === 'frutas' ? 'ninguna' : 'todos'));
+
+export const prefsView = {
+  async render({ user }) {
+    const [foods, prefs] = await Promise.all([allFoods(user.id), db.getDoc(user.id, 'food_prefs', {})]);
+    const options = menuOptions(foods);
+    prefsState = { options };
+    return `
+    <a href="#/nutricion" class="small">&larr; Volver a nutrición</a>
+    <div class="my-3">
+      <h2 class="mb-1"><i class="bi bi-heart"></i> Mis gustos</h2>
+      <p class="small text-secondary mb-0">Marca lo que te gusta comer. Los menús sugeridos para completar el día usarán solo estos alimentos.
+        Si en un grupo no marcas nada, se usan todos los de ese grupo.</p>
+    </div>
+    <form id="prefs-form">
+      <div class="card mb-3 border-accent"><div class="card-body">
+        <h5 class="mb-1"><i class="bi bi-clock"></i> Mis comidas del día</h5>
+        <p class="small text-secondary mb-2">Las calorías del día se reparten entre estas comidas
+          (desayuno ≈ 25 %, almuerzo ≈ 35 %, cena ≈ 25 %, cada snack ≈ 8–10 %). Los menús sugeridos son para una comida a la vez.</p>
+        <div class="pref-chips">${MEAL_TYPES.map(t => {
+          const on = (prefs?.comidas?.length ? prefs.comidas : DEFAULT_MEALS).includes(t);
+          const id = `meal-${t.replace(/\s+/g, '-').toLowerCase()}`;
+          return `<input type="checkbox" class="btn-check" name="comidas" value="${t}" id="${id}" ${on ? 'checked' : ''} autocomplete="off">
+            <label class="btn btn-sm pref-chip" for="${id}">${t}</label>`;
+        }).join('')}</div>
+      </div></div>
+      ${PREF_CATEGORIES.map(cat => {
+        const list = options[cat.key] || [], sel = new Set(prefs?.[cat.key] || []);
+        const marked = list.filter(f => sel.has(f.id)).length;
+        return `<div class="card mb-3"><div class="card-body">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
+            <h5 class="mb-0"><i class="bi ${cat.icon}"></i> ${cat.label}
+              <span class="badge text-bg-secondary ms-1" data-count="${cat.key}">${countLabel(cat.key, marked, list.length)}</span></h5>
+            <div class="btn-group btn-group-sm">
+              <button type="button" class="btn btn-outline-light" data-all="${cat.key}">Todos</button>
+              <button type="button" class="btn btn-outline-light" data-none="${cat.key}">Ninguno</button>
+            </div>
+          </div>
+          <p class="small text-secondary mb-2">${esc(cat.hint)}</p>
+          <div class="pref-chips">${list.map(f => `
+            <input type="checkbox" class="btn-check" name="${cat.key}" value="${esc(f.id)}" id="pref-${cat.key}-${esc(f.id)}" ${sel.has(f.id) ? 'checked' : ''} autocomplete="off">
+            <label class="btn btn-sm pref-chip" for="pref-${cat.key}-${esc(f.id)}">${esc(f.nombre)}${f.custom ? ' <i class="bi bi-person" title="Alimento personalizado"></i>' : ''}</label>`).join('')}
+            ${list.length ? '' : '<span class="small text-secondary">No hay alimentos en este grupo.</span>'}
+          </div>
+        </div></div>`;
+      }).join('')}
+      <button class="btn btn-accent btn-lg w-100 sticky-save"><i class="bi bi-check2-circle"></i> Guardar mis gustos</button>
+    </form>`;
+  },
+
+  mount(ctx) {
+    const form = $('#prefs-form');
+    const { options } = prefsState;
+    const updateCount = key => {
+      $(`[data-count="${key}"]`).textContent = countLabel(key, $$(`input[name="${key}"]:checked`, form).length, (options[key] || []).length);
+    };
+    const setAll = (key, checked) => {
+      $$(`input[name="${key}"]`, form).forEach(i => { i.checked = checked; });
+      updateCount(key);
+    };
+    form.addEventListener('change', e => { if (e.target.name) updateCount(e.target.name); });
+    $$('[data-all]').forEach(b => b.addEventListener('click', () => setAll(b.dataset.all, true)));
+    $$('[data-none]').forEach(b => b.addEventListener('click', () => setAll(b.dataset.none, false)));
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      busy(form, async () => {
+        try {
+          const fd = new FormData(form);
+          const prefs = Object.fromEntries(PREF_CATEGORIES.map(c => {
+            const ids = fd.getAll(c.key).map(String);
+            // Todos marcados = sin restricción (así los alimentos que se agreguen después también entran).
+            const all = c.key !== 'frutas' && ids.length === (options[c.key] || []).length;
+            return [c.key, all ? [] : ids];
+          }));
+          prefs.comidas = fd.getAll('comidas').map(String).filter(t => MEAL_TYPES.includes(t));
+          if (!prefs.comidas.length) throw new FormError('Elige al menos una comida del día.');
+          prefs.actualizado = nowIso();
+          await db.setDoc(ctx.user.id, 'food_prefs', prefs);
+          flash('Gustos guardados. Los menús sugeridos ya los tienen en cuenta.');
+          ctx.go('/nutricion');
+        } catch (err) { showError(err); }
+      });
+    });
   },
 };

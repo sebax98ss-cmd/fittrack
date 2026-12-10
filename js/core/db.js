@@ -105,8 +105,27 @@ class Database {
   photoUrl(uid, file) { return this.backend.getFileUrl(uid, file); }
   deletePhoto(uid, file) { return this.backend.deleteFile(uid, file); }
 
+  // ---------- administración ----------
+  // El permiso real lo controla Supabase (tabla admins + RLS); esto solo decide qué mostrar.
+  async isAdmin(uid) {
+    const key = `admin:${uid}`;
+    if (!this.adminCache) this.adminCache = new Map();
+    if (!this.adminCache.has(key)) {
+      const { data, error } = await supabase.rpc('is_admin');
+      // Si aún no se ejecutó supabase/admin.sql la función no existe: se trata como no admin.
+      this.adminCache.set(key, !error && data === true);
+    }
+    return this.adminCache.get(key);
+  }
+
+  async listUsers() {
+    const { data, error } = await supabase.from('profiles').select('id,username,profile,created_at').order('created_at', { ascending: false });
+    if (error) throw error;
+    return (data || []).map(d => ({ id: d.id, username: d.username, created_at: d.created_at, profile: d.profile || {} }));
+  }
+
   async getSessionUser() { return this.backend.getSessionUser(); }
-  async signOut() { return this.backend.signOut(); }
+  async signOut() { this.adminCache?.clear(); this.cache.clear(); return this.backend.signOut(); }
 }
 
 export const db = new Database();

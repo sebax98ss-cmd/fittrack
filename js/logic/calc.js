@@ -85,12 +85,35 @@ export function computePlan(p, onIso, pesoActual = null, grasaPct = null) {
     adv.push(`El ritmo planeado (${Math.abs(ritmo).toFixed(2)} kg/semana) supera el 1 % de tu peso por semana.`);
   }
 
-  // --- macros ---
+  // --- macros: mínimo aceptable, ideal y máximo aceptable ---
   const imc = bmi(peso, est);
-  const pesoRef = imc >= 30 ? p.peso_deseado_kg : peso; // IMC alto: proteína sobre peso objetivo
-  const proteina = (p.objetivo === 'perdida_grasa' ? 2.2 : 2.0) * pesoRef;
-  const grasa = Math.max(0.8 * pesoRef, 0.20 * kcal / 9);
+  const pesoRef = imc >= 30 ? p.peso_deseado_kg : peso;
+
+  const objetivoPerdida = p.objetivo === 'perdida_grasa';
+  const proteinaIdeal = (objetivoPerdida ? 2.2 : 2.0) * pesoRef;
+  const proteinaMin = 1.6 * pesoRef;
+  const proteinaMax = (objetivoPerdida ? 2.6 : 2.2) * pesoRef;
+
+  const grasaIdeal = Math.max(0.8 * pesoRef, 0.20 * kcal / 9);
+  const grasaMin = 0.6 * pesoRef;
+  const grasaMax = Math.min(1.2 * pesoRef, 0.35 * kcal / 9);
+
+  const proteina = proteinaIdeal;
+  const grasa = Math.min(grasaIdeal, grasaMax);
   const carbos = Math.max((kcal - proteina * 4 - grasa * 9) / 4, 0);
+  const carbosMin = Math.max(1.5 * pesoRef, 0.25 * kcal / 4);
+  const carbosMax = Math.min(0.65 * kcal / 4, (kcal - proteinaMin * 4 - grasaMin * 9) / 4);
+
+  const kcalMin = Math.round(kcal * (objetivoPerdida ? 0.90 : 0.95));
+  const kcalMax = Math.round(kcal * (objetivoPerdida ? 1.05 : 1.10));
+
+  const macros = {
+    kcal_min: kcalMin, kcal_ideal: Math.round(kcal), kcal_max: kcalMax,
+    proteina_min: Math.round(proteinaMin), proteina_ideal: Math.round(proteina), proteina_max: Math.round(proteinaMax),
+    grasa_min: Math.round(grasaMin), grasa_ideal: Math.round(grasa), grasa_max: Math.round(grasaMax),
+    carbos_min: Math.round(carbosMin), carbos_ideal: Math.round(carbos),
+    carbos_max: Math.max(Math.round(carbosMin), Math.round(carbosMax)),
+  };
 
   return {
     edad, peso_usado: Math.round(peso * 10) / 10, imc: Math.round(imc * 10) / 10, metodo_tmb: metodo,
@@ -99,7 +122,7 @@ export function computePlan(p, onIso, pesoActual = null, grasaPct = null) {
     proteina_g: Math.round(proteina), grasa_g: Math.round(grasa), carbos_g: Math.round(carbos),
     ritmo_kg_semana: Math.round(ritmo * 100) / 100,
     fecha_inicio: p.fecha_inicio, fecha_objetivo: addDays(p.fecha_inicio, parseInt(p.semanas_objetivo) * 7),
-    advertencias: adv,
+    advertencias: adv, macros,
   };
 }
 

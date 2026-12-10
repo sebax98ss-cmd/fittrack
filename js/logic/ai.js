@@ -58,6 +58,10 @@ export function ruleBased(s) {
   out.push('## Resumen');
   out.push(`- Objetivo: **${perfil.objetivo}** de ${perfil.peso_inicio_plan} kg a ${perfil.peso_deseado} kg en ${perfil.semanas_objetivo} semanas.`);
   out.push(`- Meta diaria: **${plan.kcal_objetivo} kcal**, ${plan.proteina_g} g proteína, ${plan.carbos_g} g carbohidratos, ${plan.grasa_g} g grasa.`);
+  if (plan.macros) {
+    const r = plan.macros;
+    out.push(`- Rangos aceptables: calorías ${r.kcal_min}-${r.kcal_max} kcal; proteína ${r.proteina_min}-${r.proteina_max} g; carbohidratos ${r.carbos_min}-${r.carbos_max} g; grasa ${r.grasa_min}-${r.grasa_max} g.`);
+  }
   plan.advertencias.forEach(a => out.push(`- ⚠️ ${a}`));
 
   out.push('## Alimentación');
@@ -73,8 +77,9 @@ export function ruleBased(s) {
       out.push(`- Estás ${diff > 0 ? 'por encima' : 'por debajo'} de la meta calórica más de un 10 %.`);
       prio.push(`Ajusta tus porciones para acercarte a ${plan.kcal_objetivo} kcal diarias.`);
     }
-    if (nutr.promedio_proteina_g < 0.9 * plan.proteina_g) {
-      const falta = plan.proteina_g - nutr.promedio_proteina_g;
+    const proteinaMin = plan.macros?.proteina_min || 0.9 * plan.proteina_g;
+    if (nutr.promedio_proteina_g < proteinaMin) {
+      const falta = proteinaMin - nutr.promedio_proteina_g;
       out.push(`- Te faltan ~${falta} g de proteína al día. Agrega pollo, atún, huevo, yogur griego o whey.`);
       prio.push(`Sube la proteína a ${plan.proteina_g} g/día (te faltan ~${falta} g).`);
     }

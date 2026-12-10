@@ -7,6 +7,7 @@ import { exerciseById, exerciseByName, generateRoutine, isSafe, library, validat
 import { settings } from '../core/settings.js';
 import { gymStreak, weeklyGoal } from '../logic/streak.js';
 import { streakCard } from './streak.js';
+import { activitiesSorted, currentWeight, INTENSIDADES, sportKcal, SPORTS, workoutKcal } from '../logic/activity.js';
 
 // ---------- unidades de peso ----------
 // En la base de datos los pesos se guardan SIEMPRE en kg. La unidad elegida (kg/lb)
@@ -44,7 +45,7 @@ const tabs = (active, unit = 'kg') => `
     ${unitToggle(unit)}
   </div>
   <ul class="nav nav-tabs nav-scroll mb-3">
-    ${[['rutina', 'Rutina'], ['entreno', 'Registrar'], ['historial', 'Historial'], ['progresion', 'Progresión']]
+    ${[['rutina', 'Rutina'], ['entreno', 'Registrar'], ['deportes', 'Deportes'], ['historial', 'Historial'], ['progresion', 'Progresión']]
       .map(([k, l]) => `<li class="nav-item"><a class="nav-link ${k === active ? 'active' : ''}" href="#/${k}">${l}</a></li>`).join('')}
   </ul>`;
 
@@ -416,7 +417,8 @@ export const logView = {
             await db.addItem(ctx.user.id, 'workouts', session);
           }
           const total = ejercicios.reduce((a, x) => a + x.series.length, 0);
-          flash(`Sesión guardada: ${ejercicios.length} ejercicios, ${total} series. 💪`);
+          const burn = workoutKcal(session, await currentWeight(ctx.user), routine);
+          flash(`Sesión guardada: ${ejercicios.length} ejercicios, ${total} series · ≈ ${n(burn.kcal)} kcal quemadas${burn.estimado ? ` (≈ ${burn.min} min estimados)` : ''}. 💪`);
           ctx.go('/historial');
         } catch (err) { showError(err); }
       });
@@ -427,7 +429,7 @@ export const logView = {
 // ================= Historial =================
 export const historyView = {
   async render({ user }) {
-    const [all, routine] = await Promise.all([workoutsSorted(user.id), db.getDoc(user.id, 'routine')]);
+    const [all, routine, kg] = await Promise.all([workoutsSorted(user.id), db.getDoc(user.id, 'routine'), currentWeight(user)]);
     const ws = [...all].reverse();
     const unit = workoutUnit(user);
     const streak = gymStreak(all, weeklyGoal(routine, user.profile), today());
@@ -435,10 +437,12 @@ export const historyView = {
     <div class="mb-3">${streakCard(streak)}</div>
     ${ws.length ? ws.map(wk => {
       const vol = wk.ejercicios.reduce((a, e) => a + e.series.reduce((b, s) => b + (s.peso || 0) * s.reps, 0), 0);
+      const burn = workoutKcal(wk, kg, routine);
       return `<div class="card mb-2"><div class="card-body p-3">
         <div class="d-flex justify-content-between align-items-start">
           <div><h6 class="mb-0">${esc(wk.dia_nombre)}</h6>
-            <span class="small text-secondary">${wk.fecha}${wk.duracion_min ? ` · ${wk.duracion_min} min` : ''} · volumen ${w(vol, unit, 0)} ${unit}</span></div>
+            <span class="small text-secondary">${wk.fecha} · ${burn.estimado ? '≈ ' : ''}${burn.min} min · volumen ${w(vol, unit, 0)} ${unit}</span>
+            <div class="small text-warning"><i class="bi bi-fire"></i> ≈ ${n(burn.kcal)} kcal quemadas</div></div>
           <button class="btn btn-sm btn-link text-danger" data-del="${esc(wk.id)}"><i class="bi bi-trash"></i></button>
         </div>
         ${wk.ejercicios.map(e => `<div class="small mt-2"><div>${esc(e.nombre)}</div>
@@ -497,5 +501,101 @@ export const progressionView = {
       { label: '1RM estimado', data: s.map(x => fromKg(x.mejor_e1rm, unit)), color: '#4dabf7' },
     ], unit);
     barChart('volumeChart', labels, s.map(x => Math.round(kgToUnit(x.volumen, unit))), `Volumen (${unit} × reps)`);
+  },
+};
+
+// ================= Deportes =================
+// Actividades fuera del gym (fútbol, correr, natación…): tiempo + intensidad -> kcal estimadas con METs.
+let sportState = {};
+export const sportsView = {
+  async render({ user }) {
+    const [acts, kg] = await Promise.all([activitiesSorted(user.id), currentWeight(user)]);
+    sportState = { kg };
+    const recent = [...acts].reverse().slice(0, 30);
+    return `${tabs('deportes', workoutUnit(user))}
+    <div class="row g-3">
+      <div class="col-lg-5">
+        <form class="card" id="sport-form"><div class="card-body">
+          <h5 class="mb-3"><i class="bi bi-dribbble"></i> Registrar deporte</h5>
+          <label class="form-label small" for="sp-deporte">Deporte</label>
+          <select class="form-select mb-2" name="deporte" id="sp-deporte">
+            ${Object.entries(SPORTS).map(([k, s]) => `<option value="${k}">${esc(s.nombre)}</option>`).join('')}
+          </select>
+          <div class="row g-2 mb-2">
+            <div class="col-6"><label class="form-label small" for="sp-fecha">Fecha</label>
+              <input type="date" class="form-control" name="fecha" id="sp-fecha" value="${today()}"></div>
+            <div class="col-6"><label class="form-label small" for="sp-min">Tiempo de juego (min)</label>
+              <input type="number" class="form-control" name="minutos" id="sp-min" min="1" max="600" step="1" inputmode="numeric" placeholder="60"></div>
+          </div>
+          <label class="form-label small d-block">Intensidad</label>
+          <div class="btn-group w-100 mb-1" role="group" aria-label="Intensidad">
+            ${INTENSIDADES.map((it, i) => `
+              <input type="radio" class="btn-check" name="intensidad" id="sp-int-${it.key}" value="${it.key}" ${i === 1 ? 'checked' : ''} autocomplete="off">
+              <label class="btn btn-outline-light" for="sp-int-${it.key}">${it.label}</label>`).join('')}
+          </div>
+          <div class="small text-secondary mb-3" id="sp-int-hint">${INTENSIDADES[1].hint}</div>
+          <div class="alert alert-secondary py-2 small mb-3" id="sp-estimate">Ingresa el tiempo para ver las calorías estimadas.</div>
+          <input class="form-control mb-3" name="notas" maxlength="200" placeholder="Notas (opcional)">
+          <button class="btn btn-accent w-100"><i class="bi bi-check2-circle"></i> Guardar actividad</button>
+          <p class="small text-secondary mt-2 mb-0">Estimación con valores MET y tu peso actual (${n(kg, 1)} kg). Es aproximada.</p>
+        </div></form>
+      </div>
+      <div class="col-lg-7"><div class="card"><div class="card-body">
+        <h5 class="mb-3">Actividades recientes</h5>
+        ${recent.length ? recent.map(a => `
+          <div class="meal-row">
+            <i class="bi ${SPORTS[a.deporte]?.icon || 'bi-activity'} fs-5 text-accent"></i>
+            <div class="flex-grow-1 min-w-0">
+              <div>${esc(SPORTS[a.deporte]?.nombre || 'Deporte')} <span class="badge text-bg-secondary">${esc(INTENSIDADES.find(i => i.key === a.intensidad)?.label || '')}</span></div>
+              <div class="small text-secondary">${a.fecha} · ${a.minutos} min${a.notas ? ` · ${esc(a.notas)}` : ''}</div>
+            </div>
+            <div class="text-end text-nowrap"><strong class="text-warning">≈ ${n(sportKcal(a, kg))}</strong><div class="small text-secondary">kcal</div></div>
+            <button class="btn btn-sm btn-link text-danger" data-del="${esc(a.id)}" aria-label="Eliminar actividad"><i class="bi bi-trash"></i></button>
+          </div>`).join('')
+        : '<p class="text-secondary text-center py-4 mb-0">Aún no registras deportes.</p>'}
+      </div></div></div>
+    </div>`;
+  },
+
+  mount(ctx) {
+    bindUnitToggle(ctx, () => {}); // esta vista no muestra pesos de carga
+    const form = $('#sport-form'), { kg } = sportState;
+    const estimate = () => {
+      const fd = new FormData(form);
+      const a = { deporte: fd.get('deporte'), intensidad: fd.get('intensidad'), minutos: +fd.get('minutos') || 0 };
+      $('#sp-int-hint').textContent = INTENSIDADES.find(i => i.key === a.intensidad)?.hint || '';
+      $('#sp-estimate').innerHTML = a.minutos > 0
+        ? `<i class="bi bi-fire text-warning"></i> ≈ <strong>${n(sportKcal(a, kg))} kcal</strong> quemadas en ${a.minutos} min de ${esc(SPORTS[a.deporte]?.nombre || 'deporte')}`
+        : 'Ingresa el tiempo para ver las calorías estimadas.';
+    };
+    form.addEventListener('input', estimate);
+    form.addEventListener('change', estimate);
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      busy(form, async () => {
+        try {
+          const fd = new FormData(form);
+          const deporte = String(fd.get('deporte'));
+          const intensidad = String(fd.get('intensidad'));
+          if (!SPORTS[deporte]) throw new FormError('Elige un deporte.');
+          if (!INTENSIDADES.some(i => i.key === intensidad)) throw new FormError('Elige la intensidad.');
+          const item = {
+            fecha: date(fd, 'fecha', 'la fecha', today()), deporte, intensidad,
+            minutos: num(fd, 'minutos', 'el tiempo de juego', { min: 1, max: 600, int: true }),
+            notas: text(fd, 'notas', 'las notas', { required: false, max: 200 }), creado: nowIso(),
+          };
+          await db.addItem(ctx.user.id, 'activities', item);
+          flash(`${SPORTS[deporte].nombre} registrado: ≈ ${n(sportKcal(item, kg))} kcal quemadas. 🔥`);
+          ctx.rerender();
+        } catch (err) { showError(err); }
+      });
+    });
+
+    $$('[data-del]').forEach(b => b.addEventListener('click', async () => {
+      if (!confirm('¿Eliminar esta actividad?')) return;
+      try { await db.deleteItem(ctx.user.id, 'activities', b.dataset.del); flash('Actividad eliminada.', 'info'); ctx.rerender(); }
+      catch (err) { showError(err); }
+    }));
   },
 };

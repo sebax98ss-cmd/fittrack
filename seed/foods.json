@@ -26,7 +26,7 @@
   "proteina": 4.5,
   "carbos": 42,
   "grasa": 2.5,
-  "porcion_g": 80, 
+  "porcion_g": 80,
   "porcion_desc": "1 arepa mediana"
  },
  {
@@ -1798,5 +1798,1815 @@
   "grasa": 0,
   "porcion_g": 30,
   "porcion_desc": "1 trago"
+ },
+ {
+  "id": "lechuga_romana",
+  "nombre": "Lechuga romana",
+  "kcal": 17,
+  "proteina": 1.2,
+  "carbos": 3.3,
+  "grasa": 0.3,
+  "porcion_g": 50,
+  "porcion_desc": "1 taza picada"
+ },
+ {
+  "id": "lechuga_crespa",
+  "nombre": "Lechuga crespa",
+  "kcal": 15,
+  "proteina": 1.4,
+  "carbos": 2.9,
+  "grasa": 0.2,
+  "porcion_g": 40,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "lechuga_morada",
+  "nombre": "Lechuga morada",
+  "kcal": 16,
+  "proteina": 1.3,
+  "carbos": 2.3,
+  "grasa": 0.2,
+  "porcion_g": 40,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "lechuga_batavia",
+  "nombre": "Lechuga batavia",
+  "kcal": 14,
+  "proteina": 1.2,
+  "carbos": 2.5,
+  "grasa": 0.2,
+  "porcion_g": 40,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "rugula",
+  "nombre": "Rúgula",
+  "kcal": 25,
+  "proteina": 2.6,
+  "carbos": 3.7,
+  "grasa": 0.7,
+  "porcion_g": 20,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "kale",
+  "nombre": "Kale (col rizada)",
+  "kcal": 35,
+  "proteina": 2.9,
+  "carbos": 4.4,
+  "grasa": 1.5,
+  "porcion_g": 30,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "espinaca_cocida",
+  "nombre": "Espinaca cocida",
+  "kcal": 23,
+  "proteina": 3,
+  "carbos": 3.8,
+  "grasa": 0.3,
+  "porcion_g": 90,
+  "porcion_desc": "1/2 taza"
+ },
+ {
+  "id": "repollo",
+  "nombre": "Repollo",
+  "kcal": 25,
+  "proteina": 1.3,
+  "carbos": 5.8,
+  "grasa": 0.1,
+  "porcion_g": 90,
+  "porcion_desc": "1 taza picado"
+ },
+ {
+  "id": "repollo_morado",
+  "nombre": "Repollo morado",
+  "kcal": 31,
+  "proteina": 1.4,
+  "carbos": 7.4,
+  "grasa": 0.2,
+  "porcion_g": 90,
+  "porcion_desc": "1 taza picado"
+ },
+ {
+  "id": "cilantro",
+  "nombre": "Cilantro",
+  "kcal": 23,
+  "proteina": 2.1,
+  "carbos": 3.7,
+  "grasa": 0.5,
+  "porcion_g": 5,
+  "porcion_desc": "1 cucharada picado"
+ },
+ {
+  "id": "calabacin",
+  "nombre": "Calabacín (zucchini)",
+  "kcal": 17,
+  "proteina": 1.2,
+  "carbos": 3.1,
+  "grasa": 0.3,
+  "porcion_g": 120,
+  "porcion_desc": "1/2 unidad"
+ },
+ {
+  "id": "pimenton_rojo",
+  "nombre": "Pimentón rojo",
+  "kcal": 31,
+  "proteina": 1,
+  "carbos": 6,
+  "grasa": 0.3,
+  "porcion_g": 75,
+  "porcion_desc": "1/2 pimentón"
+ },
+ {
+  "id": "pimenton_verde",
+  "nombre": "Pimentón verde",
+  "kcal": 20,
+  "proteina": 0.9,
+  "carbos": 4.6,
+  "grasa": 0.2,
+  "porcion_g": 75,
+  "porcion_desc": "1/2 pimentón"
+ },
+ {
+  "id": "pimenton_amarillo",
+  "nombre": "Pimentón amarillo",
+  "kcal": 27,
+  "proteina": 1,
+  "carbos": 6.3,
+  "grasa": 0.2,
+  "porcion_g": 75,
+  "porcion_desc": "1/2 pimentón"
+ },
+ {
+  "id": "coliflor",
+  "nombre": "Coliflor",
+  "kcal": 25,
+  "proteina": 1.9,
+  "carbos": 5,
+  "grasa": 0.3,
+  "porcion_g": 100,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "brocoli_crudo",
+  "nombre": "Brócoli crudo",
+  "kcal": 34,
+  "proteina": 2.8,
+  "carbos": 6.6,
+  "grasa": 0.4,
+  "porcion_g": 90,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "tomate_cherry",
+  "nombre": "Tomate cherry",
+  "kcal": 18,
+  "proteina": 0.9,
+  "carbos": 3.9,
+  "grasa": 0.2,
+  "porcion_g": 100,
+  "porcion_desc": "8 tomates"
+ },
+ {
+  "id": "cebolla_morada",
+  "nombre": "Cebolla morada",
+  "kcal": 40,
+  "proteina": 1.1,
+  "carbos": 9.3,
+  "grasa": 0.1,
+  "porcion_g": 40,
+  "porcion_desc": "1/4 cebolla"
+ },
+ {
+  "id": "cebolla_larga",
+  "nombre": "Cebolla larga",
+  "kcal": 32,
+  "proteina": 1.8,
+  "carbos": 7.3,
+  "grasa": 0.2,
+  "porcion_g": 25,
+  "porcion_desc": "2 tallos"
+ },
+ {
+  "id": "apio",
+  "nombre": "Apio",
+  "kcal": 16,
+  "proteina": 0.7,
+  "carbos": 3,
+  "grasa": 0.2,
+  "porcion_g": 40,
+  "porcion_desc": "1 tallo"
+ },
+ {
+  "id": "remolacha",
+  "nombre": "Remolacha cocida",
+  "kcal": 44,
+  "proteina": 1.7,
+  "carbos": 10,
+  "grasa": 0.2,
+  "porcion_g": 85,
+  "porcion_desc": "1/2 taza"
+ },
+ {
+  "id": "berenjena",
+  "nombre": "Berenjena cocida",
+  "kcal": 35,
+  "proteina": 0.8,
+  "carbos": 8.7,
+  "grasa": 0.2,
+  "porcion_g": 100,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "esparragos",
+  "nombre": "Espárragos",
+  "kcal": 20,
+  "proteina": 2.2,
+  "carbos": 3.9,
+  "grasa": 0.1,
+  "porcion_g": 90,
+  "porcion_desc": "6 espárragos"
+ },
+ {
+  "id": "arveja",
+  "nombre": "Arveja verde cocida",
+  "kcal": 84,
+  "proteina": 5.4,
+  "carbos": 15.6,
+  "grasa": 0.2,
+  "porcion_g": 80,
+  "porcion_desc": "1/2 taza"
+ },
+ {
+  "id": "ajo",
+  "nombre": "Ajo",
+  "kcal": 149,
+  "proteina": 6.4,
+  "carbos": 33,
+  "grasa": 0.5,
+  "porcion_g": 3,
+  "porcion_desc": "1 diente"
+ },
+ {
+  "id": "ensalada_verde",
+  "nombre": "Ensalada verde (lechuga, tomate, pepino y cebolla)",
+  "kcal": 18,
+  "proteina": 1,
+  "carbos": 3.6,
+  "grasa": 0.2,
+  "porcion_g": 150,
+  "porcion_desc": "1 plato"
+ },
+ {
+  "id": "ensalada_repollo",
+  "nombre": "Ensalada de repollo y zanahoria (sin mayonesa)",
+  "kcal": 28,
+  "proteina": 1.2,
+  "carbos": 6.2,
+  "grasa": 0.2,
+  "porcion_g": 120,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "ensalada_rugula",
+  "nombre": "Ensalada de rúgula y tomate cherry",
+  "kcal": 22,
+  "proteina": 1.6,
+  "carbos": 3.8,
+  "grasa": 0.4,
+  "porcion_g": 100,
+  "porcion_desc": "1 plato"
+ },
+ {
+  "id": "ensalada_mixta",
+  "nombre": "Ensalada mixta (lechugas, pimentón, zanahoria y tomate)",
+  "kcal": 22,
+  "proteina": 1.1,
+  "carbos": 4.6,
+  "grasa": 0.2,
+  "porcion_g": 150,
+  "porcion_desc": "1 plato"
+ },
+ {
+  "id": "pico_gallo",
+  "nombre": "Pico de gallo",
+  "kcal": 22,
+  "proteina": 0.9,
+  "carbos": 4.8,
+  "grasa": 0.2,
+  "porcion_g": 60,
+  "porcion_desc": "1/4 taza"
+ },
+ {
+  "id": "verduras_vapor",
+  "nombre": "Verduras al vapor (brócoli, zanahoria, habichuela y coliflor)",
+  "kcal": 30,
+  "proteina": 2,
+  "carbos": 6,
+  "grasa": 0.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "verduras_salteadas",
+  "nombre": "Verduras salteadas (con poco aceite)",
+  "kcal": 60,
+  "proteina": 2,
+  "carbos": 7,
+  "grasa": 3,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "vegetales_asados",
+  "nombre": "Vegetales asados (calabacín, pimentón, berenjena y cebolla)",
+  "kcal": 45,
+  "proteina": 1.2,
+  "carbos": 7,
+  "grasa": 1.8,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "nueces",
+  "nombre": "Nueces",
+  "kcal": 654,
+  "proteina": 15.2,
+  "carbos": 13.7,
+  "grasa": 65.2,
+  "porcion_g": 30,
+  "porcion_desc": "1 puñado"
+ },
+ {
+  "id": "maranon",
+  "nombre": "Marañón",
+  "kcal": 553,
+  "proteina": 18.2,
+  "carbos": 30.2,
+  "grasa": 43.9,
+  "porcion_g": 30,
+  "porcion_desc": "1 puñado"
+ },
+ {
+  "id": "pistachos",
+  "nombre": "Pistachos",
+  "kcal": 560,
+  "proteina": 20.2,
+  "carbos": 27.2,
+  "grasa": 45.3,
+  "porcion_g": 30,
+  "porcion_desc": "1 puñado"
+ },
+ {
+  "id": "macadamia",
+  "nombre": "Nueces de macadamia",
+  "kcal": 718,
+  "proteina": 7.9,
+  "carbos": 13.8,
+  "grasa": 75.8,
+  "porcion_g": 30,
+  "porcion_desc": "1 puñado"
+ },
+ {
+  "id": "avellanas",
+  "nombre": "Avellanas",
+  "kcal": 628,
+  "proteina": 15,
+  "carbos": 16.7,
+  "grasa": 60.8,
+  "porcion_g": 30,
+  "porcion_desc": "1 puñado"
+ },
+ {
+  "id": "semillas_chia",
+  "nombre": "Semillas de chía",
+  "kcal": 486,
+  "proteina": 16.5,
+  "carbos": 42.1,
+  "grasa": 30.7,
+  "porcion_g": 12,
+  "porcion_desc": "1 cucharada"
+ },
+ {
+  "id": "linaza",
+  "nombre": "Linaza",
+  "kcal": 534,
+  "proteina": 18.3,
+  "carbos": 28.9,
+  "grasa": 42.2,
+  "porcion_g": 10,
+  "porcion_desc": "1 cucharada"
+ },
+ {
+  "id": "semillas_girasol",
+  "nombre": "Semillas de girasol",
+  "kcal": 584,
+  "proteina": 20.8,
+  "carbos": 20,
+  "grasa": 51.5,
+  "porcion_g": 15,
+  "porcion_desc": "1 cucharada"
+ },
+ {
+  "id": "mantequilla_almendras",
+  "nombre": "Mantequilla de almendras",
+  "kcal": 614,
+  "proteina": 21,
+  "carbos": 18.8,
+  "grasa": 55.5,
+  "porcion_g": 16,
+  "porcion_desc": "1 cucharada"
+ },
+ {
+  "id": "pera",
+  "nombre": "Pera",
+  "kcal": 57,
+  "proteina": 0.4,
+  "carbos": 15.2,
+  "grasa": 0.1,
+  "porcion_g": 170,
+  "porcion_desc": "1 mediana"
+ },
+ {
+  "id": "sandia",
+  "nombre": "Sandía",
+  "kcal": 30,
+  "proteina": 0.6,
+  "carbos": 7.6,
+  "grasa": 0.2,
+  "porcion_g": 150,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "melon",
+  "nombre": "Melón",
+  "kcal": 34,
+  "proteina": 0.8,
+  "carbos": 8.2,
+  "grasa": 0.2,
+  "porcion_g": 160,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "kiwi",
+  "nombre": "Kiwi",
+  "kcal": 61,
+  "proteina": 1.1,
+  "carbos": 14.7,
+  "grasa": 0.5,
+  "porcion_g": 75,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "mora",
+  "nombre": "Mora",
+  "kcal": 43,
+  "proteina": 1.4,
+  "carbos": 9.6,
+  "grasa": 0.5,
+  "porcion_g": 100,
+  "porcion_desc": "1 taza"
+ },
+ {
+  "id": "arandanos",
+  "nombre": "Arándanos",
+  "kcal": 57,
+  "proteina": 0.7,
+  "carbos": 14.5,
+  "grasa": 0.3,
+  "porcion_g": 75,
+  "porcion_desc": "1/2 taza"
+ },
+ {
+  "id": "durazno",
+  "nombre": "Durazno",
+  "kcal": 39,
+  "proteina": 0.9,
+  "carbos": 9.5,
+  "grasa": 0.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "mandarina",
+  "nombre": "Mandarina",
+  "kcal": 53,
+  "proteina": 0.8,
+  "carbos": 13.3,
+  "grasa": 0.3,
+  "porcion_g": 90,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "granadilla",
+  "nombre": "Granadilla",
+  "kcal": 97,
+  "proteina": 2.2,
+  "carbos": 23.4,
+  "grasa": 0.7,
+  "porcion_g": 85,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "maracuya",
+  "nombre": "Maracuyá (pulpa)",
+  "kcal": 97,
+  "proteina": 2.2,
+  "carbos": 23.4,
+  "grasa": 0.7,
+  "porcion_g": 50,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "lulo",
+  "nombre": "Lulo",
+  "kcal": 25,
+  "proteina": 0.7,
+  "carbos": 5.9,
+  "grasa": 0.2,
+  "porcion_g": 80,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "uchuvas",
+  "nombre": "Uchuvas",
+  "kcal": 53,
+  "proteina": 1.9,
+  "carbos": 11.2,
+  "grasa": 0.7,
+  "porcion_g": 70,
+  "porcion_desc": "1/2 taza"
+ },
+ {
+  "id": "banano_bocadillo",
+  "nombre": "Banano bocadillo",
+  "kcal": 89,
+  "proteina": 1.1,
+  "carbos": 22.8,
+  "grasa": 0.3,
+  "porcion_g": 40,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "jamon_zenu_cerdo",
+  "nombre": "Jamón de cerdo Zenú (sanduchero)",
+  "kcal": 110,
+  "proteina": 14,
+  "carbos": 4,
+  "grasa": 4,
+  "porcion_g": 30,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "jamon_zenu_ahumado",
+  "nombre": "Jamón ahumado Zenú",
+  "kcal": 120,
+  "proteina": 15,
+  "carbos": 3,
+  "grasa": 5.5,
+  "porcion_g": 30,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "jamon_zenu_pollo",
+  "nombre": "Jamón de pollo Zenú",
+  "kcal": 105,
+  "proteina": 13,
+  "carbos": 4,
+  "grasa": 4,
+  "porcion_g": 30,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "jamon_zenu_pavo",
+  "nombre": "Jamón de pavo Zenú",
+  "kcal": 100,
+  "proteina": 15,
+  "carbos": 3,
+  "grasa": 3,
+  "porcion_g": 30,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "pietran_jamon_pavo",
+  "nombre": "Jamón de pavo Pietrán",
+  "kcal": 90,
+  "proteina": 17,
+  "carbos": 2,
+  "grasa": 1.5,
+  "porcion_g": 30,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "pietran_jamon_cerdo",
+  "nombre": "Jamón de cerdo Pietrán",
+  "kcal": 95,
+  "proteina": 17,
+  "carbos": 2,
+  "grasa": 2,
+  "porcion_g": 30,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "pietran_pechuga_pavo",
+  "nombre": "Pechuga de pavo Pietrán",
+  "kcal": 85,
+  "proteina": 18,
+  "carbos": 1.5,
+  "grasa": 1,
+  "porcion_g": 30,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "pietran_jamon_pollo",
+  "nombre": "Jamón de pollo Pietrán",
+  "kcal": 90,
+  "proteina": 16,
+  "carbos": 2.5,
+  "grasa": 1.8,
+  "porcion_g": 30,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "pietran_salchicha",
+  "nombre": "Salchicha Pietrán (pavo, baja en grasa)",
+  "kcal": 150,
+  "proteina": 13,
+  "carbos": 4,
+  "grasa": 9,
+  "porcion_g": 45,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "salchicha_zenu",
+  "nombre": "Salchicha Zenú tipo Frankfurt",
+  "kcal": 260,
+  "proteina": 11,
+  "carbos": 5,
+  "grasa": 22,
+  "porcion_g": 30,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "salchicha_ranchera",
+  "nombre": "Salchicha ranchera",
+  "kcal": 290,
+  "proteina": 11,
+  "carbos": 6,
+  "grasa": 25,
+  "porcion_g": 60,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "salchicha_pollo",
+  "nombre": "Salchicha de pollo",
+  "kcal": 220,
+  "proteina": 12,
+  "carbos": 5,
+  "grasa": 17,
+  "porcion_g": 40,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "salchichon",
+  "nombre": "Salchichón cervecero",
+  "kcal": 310,
+  "proteina": 14,
+  "carbos": 4,
+  "grasa": 27,
+  "porcion_g": 30,
+  "porcion_desc": "3 tajadas"
+ },
+ {
+  "id": "mortadela",
+  "nombre": "Mortadela",
+  "kcal": 260,
+  "proteina": 12,
+  "carbos": 5,
+  "grasa": 21,
+  "porcion_g": 30,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "mortadela_pollo",
+  "nombre": "Mortadela de pollo",
+  "kcal": 220,
+  "proteina": 12,
+  "carbos": 5,
+  "grasa": 17,
+  "porcion_g": 30,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "salami",
+  "nombre": "Salami",
+  "kcal": 380,
+  "proteina": 22,
+  "carbos": 1.5,
+  "grasa": 32,
+  "porcion_g": 25,
+  "porcion_desc": "5 tajadas"
+ },
+ {
+  "id": "pepperoni",
+  "nombre": "Pepperoni",
+  "kcal": 500,
+  "proteina": 20,
+  "carbos": 1,
+  "grasa": 45,
+  "porcion_g": 20,
+  "porcion_desc": "10 rodajas"
+ },
+ {
+  "id": "chorizo_santarrosano",
+  "nombre": "Chorizo santarrosano",
+  "kcal": 380,
+  "proteina": 16,
+  "carbos": 2,
+  "grasa": 34,
+  "porcion_g": 70,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "chorizo_pollo",
+  "nombre": "Chorizo de pollo",
+  "kcal": 230,
+  "proteina": 15,
+  "carbos": 3,
+  "grasa": 18,
+  "porcion_g": 60,
+  "porcion_desc": "1 unidad"
+ },
+ {
+  "id": "longaniza",
+  "nombre": "Longaniza",
+  "kcal": 330,
+  "proteina": 15,
+  "carbos": 2,
+  "grasa": 29,
+  "porcion_g": 80,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "jamon_serrano",
+  "nombre": "Jamón serrano",
+  "kcal": 240,
+  "proteina": 30,
+  "carbos": 0.5,
+  "grasa": 13,
+  "porcion_g": 30,
+  "porcion_desc": "3 lonchas"
+ },
+ {
+  "id": "tocineta_pavo",
+  "nombre": "Tocineta de pavo",
+  "kcal": 230,
+  "proteina": 20,
+  "carbos": 2,
+  "grasa": 15,
+  "porcion_g": 20,
+  "porcion_desc": "2 tiras"
+ },
+ {
+  "id": "queso_cerdo",
+  "nombre": "Queso de cerdo",
+  "kcal": 220,
+  "proteina": 15,
+  "carbos": 1,
+  "grasa": 17,
+  "porcion_g": 40,
+  "porcion_desc": "2 tajadas"
+ },
+ {
+  "id": "pollo_pechuga_cruda",
+  "nombre": "Pechuga de pollo sin piel (cruda)",
+  "kcal": 120,
+  "proteina": 22.5,
+  "carbos": 0,
+  "grasa": 2.6,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "pollo_pechuga_piel_cruda",
+  "nombre": "Pechuga de pollo con piel (cruda)",
+  "kcal": 172,
+  "proteina": 20.9,
+  "carbos": 0,
+  "grasa": 9.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "pollo_muslo_crudo",
+  "nombre": "Muslo/contramuslo de pollo sin piel (crudo)",
+  "kcal": 121,
+  "proteina": 19.7,
+  "carbos": 0,
+  "grasa": 4.1,
+  "porcion_g": 100,
+  "porcion_desc": "1 unidad sin hueso"
+ },
+ {
+  "id": "pollo_muslo_piel_crudo",
+  "nombre": "Muslo/contramuslo de pollo con piel (crudo)",
+  "kcal": 221,
+  "proteina": 15.5,
+  "carbos": 0,
+  "grasa": 17.3,
+  "porcion_g": 100,
+  "porcion_desc": "1 unidad sin hueso"
+ },
+ {
+  "id": "pollo_pernil_crudo",
+  "nombre": "Pernil de pollo con piel (crudo)",
+  "kcal": 187,
+  "proteina": 17,
+  "carbos": 0,
+  "grasa": 13,
+  "porcion_g": 180,
+  "porcion_desc": "1 pernil sin hueso"
+ },
+ {
+  "id": "pollo_alas_crudas",
+  "nombre": "Alas de pollo con piel (crudas)",
+  "kcal": 203,
+  "proteina": 17.5,
+  "carbos": 0,
+  "grasa": 14.1,
+  "porcion_g": 90,
+  "porcion_desc": "3 alitas sin hueso"
+ },
+ {
+  "id": "pollo_entero_crudo",
+  "nombre": "Pollo entero con piel (crudo)",
+  "kcal": 215,
+  "proteina": 18.6,
+  "carbos": 0,
+  "grasa": 15.1,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción sin hueso"
+ },
+ {
+  "id": "pollo_higado_crudo",
+  "nombre": "Hígado de pollo (crudo)",
+  "kcal": 119,
+  "proteina": 16.9,
+  "carbos": 0.7,
+  "grasa": 4.8,
+  "porcion_g": 100,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "pollo_molleja_cruda",
+  "nombre": "Mollejas de pollo (crudas)",
+  "kcal": 94,
+  "proteina": 17.7,
+  "carbos": 0,
+  "grasa": 2.1,
+  "porcion_g": 100,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "pollo_corazon_crudo",
+  "nombre": "Corazones de pollo (crudos)",
+  "kcal": 153,
+  "proteina": 15.6,
+  "carbos": 0.7,
+  "grasa": 9.3,
+  "porcion_g": 100,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "res_lomo_fino_crudo",
+  "nombre": "Lomo fino / solomillo de res (crudo)",
+  "kcal": 143,
+  "proteina": 21,
+  "carbos": 0,
+  "grasa": 6.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "res_lomo_ancho_crudo",
+  "nombre": "Lomo ancho / ribeye (crudo)",
+  "kcal": 230,
+  "proteina": 19,
+  "carbos": 0,
+  "grasa": 17,
+  "porcion_g": 200,
+  "porcion_desc": "1 bistec"
+ },
+ {
+  "id": "res_punta_anca_cruda",
+  "nombre": "Punta de anca / picanha (cruda)",
+  "kcal": 210,
+  "proteina": 19,
+  "carbos": 0,
+  "grasa": 15,
+  "porcion_g": 200,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "res_sobrebarriga_cruda",
+  "nombre": "Sobrebarriga / falda (cruda)",
+  "kcal": 190,
+  "proteina": 19,
+  "carbos": 0,
+  "grasa": 12.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "res_bola_cruda",
+  "nombre": "Bola / posta / pierna de res (cruda)",
+  "kcal": 130,
+  "proteina": 22,
+  "carbos": 0,
+  "grasa": 4.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "res_cadera_cruda",
+  "nombre": "Cadera / sirloin de res (cruda)",
+  "kcal": 140,
+  "proteina": 21.5,
+  "carbos": 0,
+  "grasa": 5.8,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "res_murillo_crudo",
+  "nombre": "Murillo / morrillo de res (crudo)",
+  "kcal": 140,
+  "proteina": 21,
+  "carbos": 0,
+  "grasa": 6,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "res_costilla_cruda",
+  "nombre": "Costilla de res (cruda, sin hueso)",
+  "kcal": 290,
+  "proteina": 16,
+  "carbos": 0,
+  "grasa": 25,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "res_molida_90_cruda",
+  "nombre": "Carne molida 90/10 (cruda)",
+  "kcal": 176,
+  "proteina": 20,
+  "carbos": 0,
+  "grasa": 10,
+  "porcion_g": 125,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "res_molida_80_cruda",
+  "nombre": "Carne molida 80/20 (cruda)",
+  "kcal": 254,
+  "proteina": 17.2,
+  "carbos": 0,
+  "grasa": 20,
+  "porcion_g": 125,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "res_higado_crudo",
+  "nombre": "Hígado de res (crudo)",
+  "kcal": 135,
+  "proteina": 20.4,
+  "carbos": 3.9,
+  "grasa": 3.6,
+  "porcion_g": 120,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "res_lengua_cruda",
+  "nombre": "Lengua de res (cruda)",
+  "kcal": 224,
+  "proteina": 14.9,
+  "carbos": 3.7,
+  "grasa": 16.1,
+  "porcion_g": 100,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cerdo_lomo_crudo",
+  "nombre": "Lomo de cerdo (crudo)",
+  "kcal": 143,
+  "proteina": 21,
+  "carbos": 0,
+  "grasa": 6,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cerdo_solomito_crudo",
+  "nombre": "Solomito de cerdo (crudo)",
+  "kcal": 120,
+  "proteina": 21,
+  "carbos": 0,
+  "grasa": 3.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cerdo_chuleta_cruda",
+  "nombre": "Chuleta de cerdo (cruda, sin hueso)",
+  "kcal": 198,
+  "proteina": 19.6,
+  "carbos": 0,
+  "grasa": 12.8,
+  "porcion_g": 150,
+  "porcion_desc": "1 chuleta"
+ },
+ {
+  "id": "cerdo_pierna_cruda",
+  "nombre": "Pierna de cerdo (cruda)",
+  "kcal": 180,
+  "proteina": 20,
+  "carbos": 0,
+  "grasa": 11,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cerdo_bondiola_cruda",
+  "nombre": "Bondiola / cabeza de lomo (cruda)",
+  "kcal": 220,
+  "proteina": 17,
+  "carbos": 0,
+  "grasa": 16.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cerdo_costilla_cruda",
+  "nombre": "Costilla de cerdo (cruda, sin hueso)",
+  "kcal": 277,
+  "proteina": 16,
+  "carbos": 0,
+  "grasa": 23.4,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cerdo_tocino_crudo",
+  "nombre": "Tocino / panceta (cruda)",
+  "kcal": 518,
+  "proteina": 9.3,
+  "carbos": 0,
+  "grasa": 53,
+  "porcion_g": 30,
+  "porcion_desc": "1 tajada gruesa"
+ },
+ {
+  "id": "tilapia_cruda",
+  "nombre": "Tilapia / mojarra filete (crudo)",
+  "kcal": 96,
+  "proteina": 20,
+  "carbos": 0,
+  "grasa": 1.7,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "salmon_crudo",
+  "nombre": "Salmón (crudo)",
+  "kcal": 208,
+  "proteina": 20,
+  "carbos": 0,
+  "grasa": 13.4,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "atun_fresco_crudo",
+  "nombre": "Atún fresco (crudo)",
+  "kcal": 109,
+  "proteina": 24.4,
+  "carbos": 0,
+  "grasa": 0.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "trucha_cruda",
+  "nombre": "Trucha (cruda)",
+  "kcal": 141,
+  "proteina": 20,
+  "carbos": 0,
+  "grasa": 6.2,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "bagre_crudo",
+  "nombre": "Bagre (crudo)",
+  "kcal": 95,
+  "proteina": 16.4,
+  "carbos": 0,
+  "grasa": 2.8,
+  "porcion_g": 150,
+  "porcion_desc": "1 posta"
+ },
+ {
+  "id": "robalo_crudo",
+  "nombre": "Róbalo (crudo)",
+  "kcal": 97,
+  "proteina": 18.4,
+  "carbos": 0,
+  "grasa": 2,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "merluza_cruda",
+  "nombre": "Merluza (cruda)",
+  "kcal": 82,
+  "proteina": 18,
+  "carbos": 0,
+  "grasa": 0.9,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "basa_cruda",
+  "nombre": "Basa / panga (cruda)",
+  "kcal": 90,
+  "proteina": 15,
+  "carbos": 0,
+  "grasa": 3.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "camaron_crudo",
+  "nombre": "Camarón (crudo, pelado)",
+  "kcal": 85,
+  "proteina": 20,
+  "carbos": 0,
+  "grasa": 0.5,
+  "porcion_g": 120,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "calamar_crudo",
+  "nombre": "Calamar (crudo)",
+  "kcal": 92,
+  "proteina": 15.6,
+  "carbos": 3.1,
+  "grasa": 1.4,
+  "porcion_g": 120,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "pulpo_crudo",
+  "nombre": "Pulpo (crudo)",
+  "kcal": 82,
+  "proteina": 14.9,
+  "carbos": 2.2,
+  "grasa": 1,
+  "porcion_g": 120,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "mejillones_crudos",
+  "nombre": "Mejillones (crudos, sin concha)",
+  "kcal": 86,
+  "proteina": 11.9,
+  "carbos": 3.7,
+  "grasa": 2.2,
+  "porcion_g": 100,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "jaiba_cruda",
+  "nombre": "Jaiba / cangrejo (carne cruda)",
+  "kcal": 87,
+  "proteina": 18,
+  "carbos": 0,
+  "grasa": 1.1,
+  "porcion_g": 100,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "atun_aceite",
+  "nombre": "Atún en aceite (escurrido)",
+  "kcal": 198,
+  "proteina": 29,
+  "carbos": 0,
+  "grasa": 8.2,
+  "porcion_g": 80,
+  "porcion_desc": "1 lata escurrida"
+ },
+ {
+  "id": "sardinas_lata",
+  "nombre": "Sardinas en lata (escurridas)",
+  "kcal": 208,
+  "proteina": 24.6,
+  "carbos": 0,
+  "grasa": 11.5,
+  "porcion_g": 85,
+  "porcion_desc": "1 lata pequeña"
+ },
+ {
+  "id": "pavo_pechuga_cruda",
+  "nombre": "Pechuga de pavo (cruda)",
+  "kcal": 114,
+  "proteina": 23.7,
+  "carbos": 0,
+  "grasa": 1.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "pavo_molido_crudo",
+  "nombre": "Pavo molido (crudo)",
+  "kcal": 148,
+  "proteina": 17.5,
+  "carbos": 0,
+  "grasa": 8.3,
+  "porcion_g": 125,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "conejo_crudo",
+  "nombre": "Conejo (crudo)",
+  "kcal": 136,
+  "proteina": 20,
+  "carbos": 0,
+  "grasa": 5.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cordero_crudo",
+  "nombre": "Pierna de cordero (cruda)",
+  "kcal": 157,
+  "proteina": 20.6,
+  "carbos": 0,
+  "grasa": 7.7,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cabro_crudo",
+  "nombre": "Cabro / chivo (crudo)",
+  "kcal": 109,
+  "proteina": 20.6,
+  "carbos": 0,
+  "grasa": 2.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "tempeh",
+  "nombre": "Tempeh",
+  "kcal": 192,
+  "proteina": 20,
+  "carbos": 7.6,
+  "grasa": 10.8,
+  "porcion_g": 100,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "seitan",
+  "nombre": "Seitán",
+  "kcal": 150,
+  "proteina": 25,
+  "carbos": 6,
+  "grasa": 2,
+  "porcion_g": 100,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "proteina_vegetal",
+  "nombre": "Proteína vegetal en polvo (arveja/arroz)",
+  "kcal": 380,
+  "proteina": 75,
+  "carbos": 10,
+  "grasa": 6,
+  "porcion_g": 30,
+  "porcion_desc": "1 scoop"
+ },
+ {
+  "id": "caseina",
+  "nombre": "Caseína en polvo",
+  "kcal": 360,
+  "proteina": 80,
+  "carbos": 6,
+  "grasa": 2,
+  "porcion_g": 30,
+  "porcion_desc": "1 scoop"
+ },
+ {
+  "id": "pechuga_plancha",
+  "nombre": "Pechuga de pollo a la plancha",
+  "kcal": 170,
+  "proteina": 30,
+  "carbos": 0,
+  "grasa": 5.2,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "pechuga_desmechada",
+  "nombre": "Pollo desmechado (pechuga)",
+  "kcal": 165,
+  "proteina": 30,
+  "carbos": 0.5,
+  "grasa": 4.5,
+  "porcion_g": 100,
+  "porcion_desc": "1/2 taza"
+ },
+ {
+  "id": "pollo_asado",
+  "nombre": "Pollo asado con piel",
+  "kcal": 239,
+  "proteina": 27,
+  "carbos": 0,
+  "grasa": 13.6,
+  "porcion_g": 200,
+  "porcion_desc": "1/4 de pollo sin hueso"
+ },
+ {
+  "id": "pollo_asado_sin_piel",
+  "nombre": "Pollo asado sin piel",
+  "kcal": 190,
+  "proteina": 29,
+  "carbos": 0,
+  "grasa": 7.4,
+  "porcion_g": 200,
+  "porcion_desc": "1/4 de pollo sin hueso"
+ },
+ {
+  "id": "muslo_asado_piel",
+  "nombre": "Muslo de pollo asado con piel",
+  "kcal": 229,
+  "proteina": 24,
+  "carbos": 0,
+  "grasa": 14.5,
+  "porcion_g": 100,
+  "porcion_desc": "1 muslo sin hueso"
+ },
+ {
+  "id": "pechuga_apanada",
+  "nombre": "Pechuga apanada / milanesa de pollo",
+  "kcal": 260,
+  "proteina": 24,
+  "carbos": 12,
+  "grasa": 13,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "alitas_bbq",
+  "nombre": "Alitas de pollo BBQ",
+  "kcal": 260,
+  "proteina": 20,
+  "carbos": 8,
+  "grasa": 16.5,
+  "porcion_g": 150,
+  "porcion_desc": "6 alitas sin hueso"
+ },
+ {
+  "id": "nuggets_pollo",
+  "nombre": "Nuggets de pollo",
+  "kcal": 296,
+  "proteina": 15,
+  "carbos": 16,
+  "grasa": 19,
+  "porcion_g": 100,
+  "porcion_desc": "6 unidades"
+ },
+ {
+  "id": "pollo_curry",
+  "nombre": "Pollo al curry",
+  "kcal": 160,
+  "proteina": 14,
+  "carbos": 5,
+  "grasa": 9.3,
+  "porcion_g": 250,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "pollo_champinones",
+  "nombre": "Pechuga en salsa de champiñones",
+  "kcal": 150,
+  "proteina": 20,
+  "carbos": 4,
+  "grasa": 6,
+  "porcion_g": 250,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "higado_pollo_encebollado",
+  "nombre": "Hígado de pollo encebollado",
+  "kcal": 190,
+  "proteina": 22,
+  "carbos": 5,
+  "grasa": 9,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "pollo_guisado",
+  "nombre": "Pollo guisado / en salsa criolla",
+  "kcal": 155,
+  "proteina": 18,
+  "carbos": 4,
+  "grasa": 7.5,
+  "porcion_g": 250,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "carne_asada",
+  "nombre": "Carne asada (punta de anca / lomo ancho)",
+  "kcal": 250,
+  "proteina": 27,
+  "carbos": 0,
+  "grasa": 15.8,
+  "porcion_g": 200,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "lomo_fino_asado",
+  "nombre": "Lomo fino asado / a la plancha",
+  "kcal": 190,
+  "proteina": 28,
+  "carbos": 0,
+  "grasa": 8.6,
+  "porcion_g": 180,
+  "porcion_desc": "1 medallón"
+ },
+ {
+  "id": "churrasco",
+  "nombre": "Churrasco",
+  "kcal": 260,
+  "proteina": 26,
+  "carbos": 0,
+  "grasa": 17.4,
+  "porcion_g": 250,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "bistec_encebollado",
+  "nombre": "Bistec encebollado / a la criolla",
+  "kcal": 200,
+  "proteina": 24,
+  "carbos": 3,
+  "grasa": 10,
+  "porcion_g": 180,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "bistec_caballo",
+  "nombre": "Bistec a caballo (con huevo)",
+  "kcal": 220,
+  "proteina": 20,
+  "carbos": 2,
+  "grasa": 14.5,
+  "porcion_g": 250,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "carne_desmechada",
+  "nombre": "Carne desmechada / ropa vieja",
+  "kcal": 180,
+  "proteina": 22,
+  "carbos": 4,
+  "grasa": 8.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "sobrebarriga_salsa",
+  "nombre": "Sobrebarriga en salsa",
+  "kcal": 230,
+  "proteina": 24,
+  "carbos": 3,
+  "grasa": 13.6,
+  "porcion_g": 200,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "posta_cartagenera",
+  "nombre": "Posta negra cartagenera",
+  "kcal": 230,
+  "proteina": 20,
+  "carbos": 12,
+  "grasa": 11.3,
+  "porcion_g": 200,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "albondigas",
+  "nombre": "Albóndigas en salsa",
+  "kcal": 200,
+  "proteina": 14,
+  "carbos": 8,
+  "grasa": 12.4,
+  "porcion_g": 200,
+  "porcion_desc": "4 unidades con salsa"
+ },
+ {
+  "id": "hamburguesa_casera",
+  "nombre": "Carne de hamburguesa casera (plancha)",
+  "kcal": 250,
+  "proteina": 25,
+  "carbos": 1,
+  "grasa": 16,
+  "porcion_g": 120,
+  "porcion_desc": "1 carne"
+ },
+ {
+  "id": "carne_molida_guisada",
+  "nombre": "Carne molida guisada (con hogao)",
+  "kcal": 200,
+  "proteina": 20,
+  "carbos": 3,
+  "grasa": 12,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "lengua_salsa",
+  "nombre": "Lengua en salsa",
+  "kcal": 230,
+  "proteina": 16,
+  "carbos": 3,
+  "grasa": 17.2,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "higado_res_encebollado",
+  "nombre": "Hígado de res encebollado",
+  "kcal": 175,
+  "proteina": 24,
+  "carbos": 6,
+  "grasa": 6.1,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "costilla_res_asada",
+  "nombre": "Costilla de res asada / en salsa",
+  "kcal": 290,
+  "proteina": 24,
+  "carbos": 1,
+  "grasa": 21,
+  "porcion_g": 200,
+  "porcion_desc": "1 porción sin hueso"
+ },
+ {
+  "id": "carne_sudada",
+  "nombre": "Carne sudada (sin papa)",
+  "kcal": 160,
+  "proteina": 20,
+  "carbos": 3,
+  "grasa": 7.5,
+  "porcion_g": 200,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "chuleta_plancha",
+  "nombre": "Chuleta de cerdo a la plancha",
+  "kcal": 230,
+  "proteina": 26,
+  "carbos": 0,
+  "grasa": 14,
+  "porcion_g": 150,
+  "porcion_desc": "1 chuleta"
+ },
+ {
+  "id": "chuleta_valluna",
+  "nombre": "Chuleta valluna (apanada)",
+  "kcal": 290,
+  "proteina": 22,
+  "carbos": 11,
+  "grasa": 17.3,
+  "porcion_g": 180,
+  "porcion_desc": "1 chuleta"
+ },
+ {
+  "id": "lomo_cerdo_horno",
+  "nombre": "Lomo de cerdo al horno",
+  "kcal": 165,
+  "proteina": 27,
+  "carbos": 0,
+  "grasa": 6.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "costilla_cerdo_bbq",
+  "nombre": "Costillas de cerdo BBQ",
+  "kcal": 290,
+  "proteina": 22,
+  "carbos": 8,
+  "grasa": 18.9,
+  "porcion_g": 200,
+  "porcion_desc": "1 porción sin hueso"
+ },
+ {
+  "id": "cerdo_desmechado",
+  "nombre": "Cerdo desmechado (pulled pork)",
+  "kcal": 200,
+  "proteina": 22,
+  "carbos": 4,
+  "grasa": 10.5,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cerdo_salsa_agridulce",
+  "nombre": "Cerdo en salsa agridulce",
+  "kcal": 210,
+  "proteina": 14,
+  "carbos": 18,
+  "grasa": 9,
+  "porcion_g": 250,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "trucha_plancha",
+  "nombre": "Trucha a la plancha / al ajillo",
+  "kcal": 190,
+  "proteina": 24,
+  "carbos": 0.5,
+  "grasa": 10.2,
+  "porcion_g": 200,
+  "porcion_desc": "1 trucha mediana"
+ },
+ {
+  "id": "atun_plancha",
+  "nombre": "Atún fresco a la plancha",
+  "kcal": 184,
+  "proteina": 30,
+  "carbos": 0,
+  "grasa": 6.9,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "robalo_plancha",
+  "nombre": "Róbalo a la plancha",
+  "kcal": 135,
+  "proteina": 24,
+  "carbos": 0,
+  "grasa": 4.4,
+  "porcion_g": 180,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "salmon_horno",
+  "nombre": "Salmón al horno con limón",
+  "kcal": 215,
+  "proteina": 22,
+  "carbos": 0.5,
+  "grasa": 13.8,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "pescado_apanado",
+  "nombre": "Filete de pescado apanado frito",
+  "kcal": 230,
+  "proteina": 18,
+  "carbos": 12,
+  "grasa": 12.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 filete"
+ },
+ {
+  "id": "pescado_sudado",
+  "nombre": "Pescado sudado / en salsa",
+  "kcal": 120,
+  "proteina": 18,
+  "carbos": 3,
+  "grasa": 4,
+  "porcion_g": 250,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "bagre_salsa",
+  "nombre": "Bagre en salsa",
+  "kcal": 150,
+  "proteina": 16,
+  "carbos": 4,
+  "grasa": 7.7,
+  "porcion_g": 250,
+  "porcion_desc": "1 posta con salsa"
+ },
+ {
+  "id": "camarones_ajillo",
+  "nombre": "Camarones al ajillo",
+  "kcal": 180,
+  "proteina": 22,
+  "carbos": 2,
+  "grasa": 9.3,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "ceviche_camaron",
+  "nombre": "Ceviche de camarón",
+  "kcal": 90,
+  "proteina": 14,
+  "carbos": 5,
+  "grasa": 1.5,
+  "porcion_g": 200,
+  "porcion_desc": "1 copa"
+ },
+ {
+  "id": "ceviche_pescado",
+  "nombre": "Ceviche de pescado",
+  "kcal": 100,
+  "proteina": 16,
+  "carbos": 4,
+  "grasa": 2.2,
+  "porcion_g": 200,
+  "porcion_desc": "1 copa"
+ },
+ {
+  "id": "cazuela_mariscos",
+  "nombre": "Cazuela de mariscos",
+  "kcal": 130,
+  "proteina": 11,
+  "carbos": 5,
+  "grasa": 7.3,
+  "porcion_g": 350,
+  "porcion_desc": "1 plato"
+ },
+ {
+  "id": "calamares_apanados",
+  "nombre": "Calamares apanados fritos",
+  "kcal": 250,
+  "proteina": 15,
+  "carbos": 16,
+  "grasa": 14,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "pavo_asado",
+  "nombre": "Pechuga de pavo asada",
+  "kcal": 150,
+  "proteina": 29,
+  "carbos": 0,
+  "grasa": 3.6,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "conejo_guisado",
+  "nombre": "Conejo guisado",
+  "kcal": 175,
+  "proteina": 26,
+  "carbos": 2,
+  "grasa": 7,
+  "porcion_g": 200,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cordero_asado",
+  "nombre": "Cordero asado",
+  "kcal": 260,
+  "proteina": 25,
+  "carbos": 0,
+  "grasa": 17.8,
+  "porcion_g": 150,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "cabro_asado",
+  "nombre": "Cabro / chivo asado",
+  "kcal": 143,
+  "proteina": 27,
+  "carbos": 0,
+  "grasa": 3,
+  "porcion_g": 200,
+  "porcion_desc": "1 porción"
+ },
+ {
+  "id": "tofu_salteado",
+  "nombre": "Tofu salteado con verduras",
+  "kcal": 130,
+  "proteina": 11,
+  "carbos": 6,
+  "grasa": 7,
+  "porcion_g": 200,
+  "porcion_desc": "1 porción"
  }
 ]

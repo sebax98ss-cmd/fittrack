@@ -6,6 +6,7 @@ import { $, $$, flash, renderFlashes, showError } from './core/ui.js';
 import { loadFoods } from './logic/analytics.js';
 import { loadLibrary } from './logic/routines.js';
 
+import * as admin from './views/admin.js';
 import * as analysis from './views/analysis.js';
 import * as auth from './views/auth.js';
 import * as connect from './views/connect.js';
@@ -15,7 +16,7 @@ import * as profile from './views/profile.js';
 import * as progress from './views/progress.js';
 import * as workouts from './views/workouts.js';
 
-// ruta -> [vista, ¿requiere sesión?, sección del menú]
+// ruta -> [vista, ¿requiere sesión?, sección del menú, ¿solo admin?]
 const ROUTES = {
   '/conectar': [connect.connectView, false],
   '/login': [auth.loginView, false],
@@ -23,16 +24,20 @@ const ROUTES = {
   '/inicio': [dashboard.dashboardView, true, 'inicio'],
   '/nutricion': [nutrition.nutritionView, true, 'nutricion'],
   '/alimentos': [nutrition.foodsView, true, 'nutricion'],
+  '/gustos': [nutrition.prefsView, true, 'nutricion'],
   '/rutina': [workouts.routineView, true, 'entreno'],
   '/rutina/editar': [workouts.editRoutineView, true, 'entreno'],
   '/entreno': [workouts.logView, true, 'entreno'],
   '/historial': [workouts.historyView, true, 'entreno'],
+  '/deportes': [workouts.sportsView, true, 'entreno'],
   '/progresion': [workouts.progressionView, true, 'entreno'],
   '/progreso': [progress.progressView, true, 'progreso'],
   '/progreso/nuevo': [progress.newProgressView, true, 'progreso'],
   '/analisis': [analysis.analysisView, true, 'analisis'],
   '/perfil': [profile.profileView, true],
   '/ajustes': [profile.settingsView, true],
+  '/admin': [admin.usersView, true, 'admin', true],
+  '/admin/usuario': [admin.userDetailView, true, 'admin', true],
 };
 
 export const go = path => { location.hash = '#' + path; };
@@ -52,7 +57,7 @@ async function render() {
   if (!isConfigured() && path !== '/conectar') return go('/conectar');
   const route = ROUTES[path];
   if (!route) return go('/inicio');
-  const [view, needsAuth, section] = route;
+  const [view, needsAuth, section, adminOnly] = route;
 
   try {
     const user = isConfigured() ? await currentUser() : null;
@@ -64,11 +69,15 @@ async function render() {
       return go('/perfil');
     }
 
+    if (user) user.isAdmin = await db.isAdmin(user.id);
+    if (adminOnly && !user?.isAdmin) { flash('No tienes acceso al módulo de administración.', 'danger'); return go('/inicio'); }
+
     // Navegación visible solo con sesión
     $('#topnav').classList.toggle('d-none', !user);
     $('#bottomnav').classList.toggle('d-none', !user);
     document.body.classList.toggle('with-bottom-nav', !!user);
     if (user) $('#nav-name').textContent = ' ' + (user.profile?.nombre || user.username || 'Usuario').split(' ')[0];
+    $$('[data-admin-link]').forEach(a => a.classList.toggle('d-none', !user?.isAdmin));
     $$('[data-sec]').forEach(a => a.classList.toggle('active', a.dataset.sec === section));
 
     const ctx = { user, params, go, rerender: render };

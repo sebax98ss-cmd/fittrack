@@ -124,10 +124,25 @@ export function mountProfileFields(form) {
     set('pv-aj-l', aj < 0 ? 'Déficit diario' : 'Superávit diario');
     set('pv-aj', `${Math.round(Math.abs(aj))} kcal`);
     set('pv-kcal', `${Math.round(kcal)} kcal`);
-    set('pv-formula', obj === 'perdida_grasa'
+
+    const perdida = obj === 'perdida_grasa';
+    const proteinaIdeal = (perdida ? 2.2 : 2.0) * peso;
+    const proteinaMin = 1.6 * peso;
+    const proteinaMax = (perdida ? 2.6 : 2.2) * peso;
+    const grasaIdeal = Math.max(0.8 * peso, 0.20 * kcal / 9);
+    const grasaMin = 0.6 * peso;
+    const grasaMax = Math.min(1.2 * peso, 0.35 * kcal / 9);
+    const carbosMin = Math.max(1.5 * peso, 0.25 * kcal / 4);
+    const carbosMax = Math.min(0.65 * kcal / 4, (kcal - proteinaMin * 4 - grasaMin * 9) / 4);
+    const kcalMin = Math.round(kcal * (perdida ? 0.90 : 0.95));
+    const kcalMax = Math.round(kcal * (perdida ? 1.05 : 1.10));
+
+    set('pv-formula', (obj === 'perdida_grasa'
       ? `((${peso} − ${des}) × 7700 / ${sem} semanas) / 7 = ${Math.round(diario)} kcal/día` +
         (lim ? ' · ⚠️ Queda por debajo de tu mínimo seguro; se limitará. Considera más semanas.' : '')
-      : 'Para aumento de músculo el superávit se limita a 150-500 kcal/día.');
+      : 'Para aumento de músculo el superávit se limita a 150-500 kcal/día.') +
+      ` · Rangos: calorías ${kcalMin}-${kcalMax} kcal; proteína ${Math.round(proteinaMin)}-${Math.round(proteinaMax)} g; ` +
+      `carbos ${Math.round(carbosMin)}-${Math.max(Math.round(carbosMin), Math.round(carbosMax))} g; grasa ${Math.round(grasaMin)}-${Math.round(grasaMax)} g.`);
   };
   $$('.calc-input', form).forEach(el => el.addEventListener('input', update));
   update();
