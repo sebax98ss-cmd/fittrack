@@ -198,3 +198,18 @@ body.with-bottom-nav main { padding-bottom: calc(var(--bottom-nav-h) + env(safe-
 .admin-table td, .admin-table th { white-space: nowrap; }
 .admin-table tbody tr { cursor: pointer; }
 .admin-tabs { scrollbar-width: thin; }
+
+/* iPhone con notch / Dynamic Island en modo app (pantalla de inicio):
+   con viewport-fit=cover + status bar translúcida el contenido empieza bajo la barra de estado,
+   así que se reserva el área segura arriba y a los lados. */
+.app-nav { padding-top: calc(.5rem + env(safe-area-inset-top)); }
+.app-nav > .container, main.container {
+  padding-left: max(.75rem, env(safe-area-inset-left));
+  padding-right: max(.75rem, env(safe-area-inset-right));
+}
+/* Sin sesión (login, registro) no hay barra superior: el margen lo pone el contenido. */
+body:not(.with-bottom-nav) main { padding-top: calc(1rem + env(safe-area-inset-top)) !important; padding-bottom: calc(1rem + env(safe-area-inset-bottom)) !important; }
+.auth-screen { min-height: calc(100vh - 3rem - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+@supports (height: 100dvh) {
+  .auth-screen { min-height: calc(100dvh - 3rem - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+}

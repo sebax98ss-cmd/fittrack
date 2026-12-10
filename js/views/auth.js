@@ -11,7 +11,7 @@ const USERNAME_RE = /^[a-zA-Z0-9_.-]{3,30}$/;
 export const loginView = {
   render() {
     return `
-    <div class="row justify-content-center"><div class="col-sm-9 col-md-6 col-lg-4">
+    <div class="row justify-content-center align-items-center auth-screen"><div class="col-sm-9 col-md-6 col-lg-4">
       <div class="text-center my-4">
         <h1 class="fw-bold"><i class="bi bi-lightning-charge-fill text-accent"></i> FitTrack</h1>
         <p class="text-secondary">Tu cambio físico, medido.</p>
