@@ -1,5 +1,6 @@
 // Módulo de administración (solo lectura): lista de usuarios y detalle de cada uno.
 // El acceso lo protege Supabase con RLS (supabase/admin.sql); el router además oculta las rutas a quien no es admin.
+import { normalize } from '../core/autocomplete.js';
 import { db } from '../core/db.js';
 import { $, $$, esc, n, today } from '../core/ui.js';
 import { ACTIVIDAD, calcAge, EXPERIENCIA, GRUPOS, LESIONES, OBJETIVOS, SEXOS } from '../logic/calc.js';
@@ -60,10 +61,10 @@ export const usersView = {
   mount() {
     const input = $('#admin-search');
     input?.addEventListener('input', () => {
-      const q = input.value.trim().toLowerCase();
+      const q = normalize(input.value);
       let visible = 0;
       $$('[data-user-row]').forEach(tr => {
-        const show = !q || tr.dataset.search.includes(q);
+        const show = !q || normalize(tr.dataset.search).includes(q);
         tr.classList.toggle('d-none', !show);
         visible += show;
       });

@@ -1,4 +1,5 @@
 // Biblioteca de ejercicios y generador de rutinas sugeridas.
+import { normalize } from '../core/autocomplete.js';
 import { GRUPOS, LESIONES } from './calc.js';
 
 let LIB = [];
@@ -8,7 +9,7 @@ export async function loadLibrary() {
 }
 export const library = () => LIB;
 export const exerciseById = id => LIB.find(e => e.id === id) || null;
-export const exerciseByName = name => LIB.find(e => e.nombre.toLowerCase() === String(name || '').trim().toLowerCase()) || null;
+export const exerciseByName = name => { const k = normalize(name); return LIB.find(e => normalize(e.nombre) === k) || null; };
 export const isSafe = (ex, lesiones) => !ex.contra.some(c => lesiones.includes(c));
 
 const C = 'compuesto', A = 'aislamiento';

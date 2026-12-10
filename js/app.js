@@ -1,5 +1,6 @@
 // Router por hash (#/ruta?x=1) y arranque de la app. Funciona en GitHub Pages sin configurar nada.
 import { currentUser, logout } from './core/auth.js';
+import { initAutocomplete } from './core/autocomplete.js';
 import { db } from './core/db.js';
 import { isConfigured } from './core/settings.js';
 import { $, $$, flash, renderFlashes, showError } from './core/ui.js';
@@ -13,6 +14,7 @@ import * as connect from './views/connect.js';
 import * as dashboard from './views/dashboard.js';
 import * as nutrition from './views/nutrition.js';
 import * as profile from './views/profile.js';
+import { initTechnique } from './views/technique.js';
 import * as progress from './views/progress.js';
 import * as workouts from './views/workouts.js';
 
@@ -98,6 +100,8 @@ async function render() {
 
 async function boot() {
   if (isConfigured()) db.init();
+  initAutocomplete();
+  initTechnique();
   await Promise.all([loadLibrary(), loadFoods()]);
 
   $('#btn-logout').addEventListener('click', () => { logout(); flash('Sesión cerrada.', 'info'); go('/login'); });

@@ -100,3 +100,7 @@ python -m http.server 8000
 ```
 
 > Los valores nutricionales son aproximados y las recomendaciones no reemplazan a un profesional de salud.
+
+## Créditos
+
+- Imágenes de ejercicios (`img/ejercicios/`): [Free Exercise DB](https://github.com/yuhonas/free-exercise-db), dominio público (Unlicense).

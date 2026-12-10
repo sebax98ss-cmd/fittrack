@@ -1,4 +1,5 @@
 // Rutina (sugerida / personalizada), registro de sesiones, historial y progresión por ejercicio.
+import { normalize } from '../core/autocomplete.js';
 import { db, newId } from '../core/db.js';
 import { $, $$, barChart, busy, date, esc, flash, FormError, kgToUnit, unitToKg, lineChart, n, nowIso, num, showError, text, today } from '../core/ui.js';
 import { exerciseHistory, exerciseKey, lastPerformance, nextRoutineDay, progressionHint, workoutsSorted } from '../logic/analytics.js';
@@ -7,6 +8,7 @@ import { exerciseById, exerciseByName, generateRoutine, isSafe, library, validat
 import { settings } from '../core/settings.js';
 import { gymStreak, weeklyGoal } from '../logic/streak.js';
 import { streakCard } from './streak.js';
+import { techBtn } from './technique.js';
 import { activitiesSorted, currentWeight, INTENSIDADES, sportKcal, SPORTS, workoutKcal } from '../logic/activity.js';
 
 // ---------- unidades de peso ----------
@@ -78,7 +80,7 @@ export const routineView = {
           ${d.ejercicios.map(e => {
             const l = last[exerciseKey(e)], hint = progressionHint(e, l, unit);
             return `<div class="ex-row">
-              <div class="flex-grow-1 min-w-0"><div>${esc(e.nombre)}</div>
+              <div class="flex-grow-1 min-w-0"><div>${esc(e.nombre)} ${techBtn(e, 'ms-1')}</div>
                 <div class="small text-secondary">${esc(GRUPOS[e.grupo] || '')} · ${e.series} × ${e.reps_min}-${e.reps_max} · desc. ${e.descanso_s} s</div></div>
               <div class="small text-end text-nowrap">${l ? `${w(l.max_peso, unit)} ${unit} × ${l.series.map(s => s.reps).join('/')}<br><span class="text-accent">${esc(hint)}</span>` : '<span class="text-secondary">—</span>'}</div>
             </div>`;
@@ -123,7 +125,7 @@ export const editRoutineView = {
   mount(ctx) {
     bindUnitToggle(ctx, () => {}); // el editor no muestra pesos: solo guarda la preferencia
     const state = structuredClone(edState.routine.dias);
-    const byName = Object.fromEntries(edState.lib.map(e => [e.nombre.toLowerCase(), e]));
+    const byName = Object.fromEntries(edState.lib.map(e => [normalize(e.nombre), e]));
     const box = $('#days');
     const blank = () => ({ ejercicio_id: '', nombre: '', grupo: '', series: 3, reps_min: 8, reps_max: 12, descanso_s: 90 });
 
@@ -135,7 +137,7 @@ export const editRoutineView = {
             <button type="button" class="btn btn-outline-danger" data-a="del-day" data-day="${di}"><i class="bi bi-trash"></i></button>
           </div>
           ${d.ejercicios.map((e, ei) => {
-            const lib = byName[(e.nombre || '').toLowerCase()];
+            const lib = byName[normalize(e.nombre)];
             return `<div class="border rounded p-2 mb-2">
               <div class="d-flex gap-1 mb-1 align-items-center">
                 ${lib && !lib.seguro ? '<span title="No recomendado por tu lesión">⚠️</span>' : ''}
@@ -146,7 +148,8 @@ export const editRoutineView = {
               <div class="row g-1 small">${[['series', 'Series'], ['reps_min', 'Reps mín'], ['reps_max', 'Reps máx'], ['descanso_s', 'Desc. s']].map(([f, l]) => `
                 <div class="col-3"><label class="text-secondary text-truncate d-block">${l}</label>
                   <input type="number" inputmode="numeric" class="form-control form-control-sm" value="${e[f]}" data-day="${di}" data-ex="${ei}" data-f="${f}"></div>`).join('')}</div>
-              <div class="small text-secondary mt-1">${lib ? esc(GRUPOS[lib.grupo]) : (e.nombre ? 'Ejercicio personalizado' : '')}</div>
+              <div class="small text-secondary mt-1">${lib ? esc(GRUPOS[lib.grupo]) : (e.nombre ? 'Ejercicio personalizado' : '')}
+                ${e.nombre ? techBtn({ ejercicio_id: lib?.id || '', nombre: e.nombre }, 'ms-2') + ' <span class="small">técnica</span>' : ''}</div>
             </div>`;
           }).join('')}
           <button type="button" class="btn btn-sm btn-outline-light" data-a="add-ex" data-day="${di}"><i class="bi bi-plus"></i> Ejercicio</button>
@@ -160,7 +163,7 @@ export const editRoutineView = {
       const ex = state[di].ejercicios[ei];
       if (f === 'nombre') {
         ex.nombre = t.value;
-        const lib = byName[t.value.trim().toLowerCase()];
+        const lib = byName[normalize(t.value)];
         ex.ejercicio_id = lib ? lib.id : '';
         ex.grupo = lib ? lib.grupo : '';
       } else ex[f] = parseInt(t.value) || 0;
@@ -235,7 +238,7 @@ export const logView = {
           <input type="hidden" name="ejercicio_id_${i}" value="${esc(e.ejercicio_id)}">
           <input type="hidden" name="nombre_${i}" value="${esc(e.nombre)}">
           <input type="hidden" name="grupo_${i}" value="${esc(e.grupo)}">
-          <div class="mb-2"><strong>${esc(e.nombre)}</strong>
+          <div class="mb-2"><strong>${esc(e.nombre)}</strong> ${techBtn(e, 'ms-1 tech-btn-lg')}
             <div class="small text-secondary">${e.series} × ${e.reps_min}-${e.reps_max} · desc. ${e.descanso_s} s</div>
             ${l ? `<div class="small">Última (${l.fecha}): <span class="last-w" data-kgs="${l.series.map(s => s.peso).join('|')}">${l.series.map(s => w(s.peso, unit)).join('/')}</span> <span class="unit-lbl">${unit}</span> × ${l.series.map(s => s.reps).join('/')} · <span class="text-accent hint" data-i="${i}">${esc(hint)}</span></div>` : ''}
           </div>
@@ -250,7 +253,7 @@ export const logView = {
           ${Object.entries(GRUPOS).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select>
         <button type="button" class="btn btn-outline-light" id="add-extra">Agregar</button>
       </div></div>
-      <datalist id="exercise-list">${library().map(e => `<option value="${esc(e.nombre)}">`).join('')}</datalist>
+      <datalist id="exercise-list">${library().map(e => `<option value="${esc(e.nombre)}">${esc(GRUPOS[e.grupo] || '')}</option>`).join('')}</datalist>
 
       <textarea name="notas" class="form-control mb-2" rows="2" maxlength="500" placeholder="Notas: energía, molestias, sensaciones…"></textarea>
       <p class="small text-secondary">El peso se precarga con la sesión anterior; llena las repeticiones. Series sin reps no se guardan.</p>
@@ -370,7 +373,7 @@ export const logView = {
           <input type="hidden" name="ejercicio_id_${i}" value="${esc(lib?.id || '')}">
           <input type="hidden" name="nombre_${i}" value="${esc(lib?.nombre || name)}">
           <input type="hidden" name="grupo_${i}" value="${esc(grupo)}">
-          <strong>${esc(lib?.nombre || name)}</strong> <span class="badge text-bg-secondary">extra</span>
+          <strong>${esc(lib?.nombre || name)}</strong> ${techBtn({ ejercicio_id: lib?.id || '', nombre: lib?.nombre || name }, 'ms-1 tech-btn-lg')} <span class="badge text-bg-secondary">extra</span>
           <div class="sets mt-2">${row(1)}${row(2)}${row(3)}</div>
           <button type="button" class="btn btn-sm btn-link px-0 add-set">+ serie</button>
         </div></div>`);
@@ -472,8 +475,8 @@ export const progressionView = {
     if (!progSel) return `${tabs('progresion', unit)}<div class="card"><div class="card-body text-center text-secondary py-5">Registra sesiones para ver tu progresión por ejercicio.</div></div>`;
     const s = progSel.sesiones, d = kgToUnit(s.at(-1).mejor_e1rm - s[0].mejor_e1rm, unit);
     return `${tabs('progresion', unit)}
-    <select class="form-select mb-3" id="ex-sel" style="max-width:420px">
-      ${ops.map(o => `<option value="${esc(o.key)}" ${o.key === progSel.key ? 'selected' : ''}>${esc(o.nombre)} (${o.sesiones.length})</option>`).join('')}
+    <select class="form-select mb-3" id="ex-sel" style="max-width:420px" data-search="Buscar ejercicio…">
+      ${ops.map(o => `<option value="${esc(o.key)}" data-hint="${o.sesiones.length} ${o.sesiones.length === 1 ? 'sesión' : 'sesiones'}" ${o.key === progSel.key ? 'selected' : ''}>${esc(o.nombre)}</option>`).join('')}
     </select>
     <div class="row g-2 g-md-3 mb-3">
       ${[['Sesiones', s.length, ''], ['Peso máx. actual', `${w(s.at(-1).max_peso, unit)} ${unit}`, ''], ['1RM estimado', `${w(s.at(-1).mejor_e1rm, unit)} ${unit}`, ''],
@@ -518,7 +521,7 @@ export const sportsView = {
         <form class="card" id="sport-form"><div class="card-body">
           <h5 class="mb-3"><i class="bi bi-dribbble"></i> Registrar deporte</h5>
           <label class="form-label small" for="sp-deporte">Deporte</label>
-          <select class="form-select mb-2" name="deporte" id="sp-deporte">
+          <select class="form-select mb-2" name="deporte" id="sp-deporte" data-search="Buscar deporte…">
             ${Object.entries(SPORTS).map(([k, s]) => `<option value="${k}">${esc(s.nombre)}</option>`).join('')}
           </select>
           <div class="row g-2 mb-2">

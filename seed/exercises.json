@@ -8,6 +8,12 @@
   "contra": [
    "hombro",
    "muneca"
+  ],
+  "img": "Barbell_Bench_Press_-_Medium_Grip",
+  "tecnica": [
+   "Escápulas juntas y hacia abajo, pies firmes en el piso.",
+   "Baja la barra controlada a la parte baja del pecho, codos a ~45° del cuerpo.",
+   "Empuja sin despegar glúteos ni hombros del banco."
   ]
  },
  {
@@ -18,6 +24,12 @@
   "carga": "superior",
   "contra": [
    "hombro"
+  ],
+  "img": "Incline_Dumbbell_Press",
+  "tecnica": [
+   "Banco a 30-45°, escápulas retraídas.",
+   "Baja las mancuernas a los lados del pecho alto, codos ligeramente adentro.",
+   "Sube juntando un poco las mancuernas sin chocarlas."
   ]
  },
  {
@@ -26,7 +38,13 @@
   "grupo": "pecho",
   "tipo": "compuesto",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Machine_Bench_Press",
+  "tecnica": [
+   "Ajusta el asiento para que los agarres queden a la altura del pecho medio.",
+   "Espalda pegada al respaldo y escápulas juntas.",
+   "Empuja sin bloquear del todo los codos y regresa lento."
+  ]
  },
  {
   "id": "flexiones",
@@ -36,6 +54,12 @@
   "carga": "superior",
   "contra": [
    "muneca"
+  ],
+  "img": "Pushups",
+  "tecnica": [
+   "Manos un poco más anchas que los hombros, cuerpo en línea recta.",
+   "Aprieta abdomen y glúteos: la cadera no se hunde ni se levanta.",
+   "Baja hasta casi tocar el piso con el pecho y empuja."
   ]
  },
  {
@@ -46,6 +70,12 @@
   "carga": "superior",
   "contra": [
    "hombro"
+  ],
+  "img": "Cable_Crossover",
+  "tecnica": [
+   "Un paso adelante, torso levemente inclinado y codos un poco flexionados.",
+   "Junta las manos frente al pecho en arco, como abrazando un árbol.",
+   "Regresa lento hasta sentir el estiramiento del pecho."
   ]
  },
  {
@@ -54,7 +84,13 @@
   "grupo": "pecho",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Butterfly",
+  "tecnica": [
+   "Agarres a la altura del pecho, espalda pegada al respaldo.",
+   "Cierra los brazos apretando el pecho, sin encoger los hombros.",
+   "Abre controlado sin pasar la línea de los hombros."
+  ]
  },
  {
   "id": "dominadas",
@@ -65,6 +101,12 @@
   "contra": [
    "hombro",
    "codo"
+  ],
+  "img": "Pullups",
+  "tecnica": [
+   "Agarre prono un poco más ancho que los hombros.",
+   "Inicia bajando las escápulas y lleva el pecho hacia la barra.",
+   "Baja completo y controlado, sin balancearte."
   ]
  },
  {
@@ -73,7 +115,13 @@
   "grupo": "espalda",
   "tipo": "compuesto",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Wide-Grip_Lat_Pulldown",
+  "tecnica": [
+   "Agarre ancho, muslos fijos bajo el soporte.",
+   "Lleva la barra a la parte alta del pecho con el torso levemente atrás.",
+   "Piensa en llevar los codos hacia los bolsillos; sube lento."
+  ]
  },
  {
   "id": "remo_barra",
@@ -83,6 +131,12 @@
   "carga": "superior",
   "contra": [
    "espalda_baja"
+  ],
+  "img": "Bent_Over_Barbell_Row",
+  "tecnica": [
+   "Bisagra de cadera a ~45°, espalda neutra y rodillas flexionadas.",
+   "Lleva la barra al ombligo juntando las escápulas.",
+   "Baja controlado sin redondear la espalda."
   ]
  },
  {
@@ -91,7 +145,13 @@
   "grupo": "espalda",
   "tipo": "compuesto",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "One-Arm_Dumbbell_Row",
+  "tecnica": [
+   "Apoya mano y rodilla en el banco, espalda plana.",
+   "Lleva la mancuerna hacia la cadera, codo pegado al cuerpo.",
+   "Estira el brazo al bajar sin girar el torso."
+  ]
  },
  {
   "id": "remo_polea",
@@ -99,7 +159,13 @@
   "grupo": "espalda",
   "tipo": "compuesto",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Seated_Cable_Rows",
+  "tecnica": [
+   "Rodillas levemente flexionadas y pecho alto.",
+   "Lleva el agarre al abdomen juntando las escápulas.",
+   "Regresa estirando los brazos sin balancear el torso."
+  ]
  },
  {
   "id": "remo_pecho_apoyado",
@@ -107,7 +173,13 @@
   "grupo": "espalda",
   "tipo": "compuesto",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Leverage_Iso_Row",
+  "tecnica": [
+   "Pecho apoyado en el soporte durante todo el movimiento.",
+   "Tira llevando los codos atrás y juntando las escápulas.",
+   "Pausa un segundo atrás y regresa lento."
+  ]
  },
  {
   "id": "pullover_polea",
@@ -117,6 +189,12 @@
   "carga": "superior",
   "contra": [
    "hombro"
+  ],
+  "img": "Straight-Arm_Pulldown",
+  "tecnica": [
+   "Brazos casi rectos, torso un poco inclinado al frente.",
+   "Lleva la barra o cuerda en arco hasta los muslos usando la espalda.",
+   "Sube controlado hasta la altura de la cabeza."
   ]
  },
  {
@@ -129,6 +207,12 @@
    "hombro",
    "espalda_baja",
    "cuello"
+  ],
+  "img": "Standing_Military_Press",
+  "tecnica": [
+   "De pie, glúteos y abdomen apretados, barra sobre la clavícula.",
+   "Empuja hacia arriba pasando la cabeza un poco atrás.",
+   "Termina con la barra sobre la cabeza, sin arquear la zona lumbar."
   ]
  },
  {
@@ -139,6 +223,12 @@
   "carga": "superior",
   "contra": [
    "hombro"
+  ],
+  "img": "Seated_Dumbbell_Press",
+  "tecnica": [
+   "Respaldo casi vertical, mancuernas a la altura de las orejas.",
+   "Empuja hacia arriba sin chocarlas.",
+   "Baja hasta que los codos queden a ~90°."
   ]
  },
  {
@@ -147,7 +237,13 @@
   "grupo": "hombros",
   "tipo": "compuesto",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Machine_Shoulder_Military_Press",
+  "tecnica": [
+   "Ajusta el asiento: agarres a la altura de los hombros.",
+   "Espalda pegada al respaldo.",
+   "Empuja sin bloquear los codos y baja controlado."
+  ]
  },
  {
   "id": "elevaciones_laterales",
@@ -155,7 +251,13 @@
   "grupo": "hombros",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Side_Lateral_Raise",
+  "tecnica": [
+   "Codos levemente flexionados, torso un poco adelante.",
+   "Sube los brazos a los lados hasta la altura de los hombros.",
+   "Baja lento; no balancees ni encojas los hombros."
+  ]
  },
  {
   "id": "elevaciones_laterales_polea",
@@ -163,7 +265,13 @@
   "grupo": "hombros",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Standing_Low-Pulley_Deltoid_Raise",
+  "tecnica": [
+   "Polea baja, toma el agarre con la mano contraria al cable.",
+   "Sube el brazo de lado hasta la altura del hombro.",
+   "Baja lento manteniendo la tensión del cable."
+  ]
  },
  {
   "id": "face_pull",
@@ -171,7 +279,13 @@
   "grupo": "hombros",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Face_Pull",
+  "tecnica": [
+   "Polea a la altura de la cara, cuerda con agarre neutro.",
+   "Tira hacia la frente separando las manos y abriendo los codos.",
+   "Aprieta la parte de atrás de los hombros y regresa lento."
+  ]
  },
  {
   "id": "pajaros",
@@ -179,7 +293,13 @@
   "grupo": "hombros",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Seated_Bent-Over_Rear_Delt_Raise",
+  "tecnica": [
+   "Torso inclinado casi paralelo al piso, espalda neutra.",
+   "Abre los brazos a los lados con codos levemente flexionados.",
+   "Lidera con los codos; no uses impulso."
+  ]
  },
  {
   "id": "curl_barra",
@@ -190,6 +310,12 @@
   "contra": [
    "muneca",
    "codo"
+  ],
+  "img": "Barbell_Curl",
+  "tecnica": [
+   "Codos pegados al cuerpo, agarre al ancho de los hombros.",
+   "Sube la barra sin mover los codos ni balancear el torso.",
+   "Baja controlado hasta estirar los brazos."
   ]
  },
  {
@@ -198,7 +324,13 @@
   "grupo": "biceps",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Dumbbell_Bicep_Curl",
+  "tecnica": [
+   "Codos fijos a los lados del cuerpo.",
+   "Sube girando las palmas hacia arriba.",
+   "Baja en 2-3 segundos sin balancearte."
+  ]
  },
  {
   "id": "curl_martillo",
@@ -206,7 +338,13 @@
   "grupo": "biceps",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Hammer_Curls",
+  "tecnica": [
+   "Agarre neutro (palmas mirándose).",
+   "Sube sin mover los codos.",
+   "Baja controlado; trabaja braquial y antebrazo."
+  ]
  },
  {
   "id": "curl_polea",
@@ -214,7 +352,13 @@
   "grupo": "biceps",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Standing_Biceps_Cable_Curl",
+  "tecnica": [
+   "Polea baja, codos pegados al cuerpo.",
+   "Sube apretando el bíceps arriba.",
+   "Baja lento manteniendo la tensión del cable."
+  ]
  },
  {
   "id": "fondos",
@@ -225,6 +369,12 @@
   "contra": [
    "hombro",
    "codo"
+  ],
+  "img": "Dips_-_Triceps_Version",
+  "tecnica": [
+   "Torso vertical para enfocar el tríceps.",
+   "Baja hasta que los codos queden a ~90°, hacia atrás.",
+   "Empuja sin encoger los hombros."
   ]
  },
  {
@@ -236,6 +386,12 @@
   "contra": [
    "muneca",
    "codo"
+  ],
+  "img": "Close-Grip_Barbell_Bench_Press",
+  "tecnica": [
+   "Manos al ancho de los hombros (no demasiado juntas).",
+   "Baja la barra a la parte baja del pecho con codos pegados.",
+   "Empuja extendiendo los codos."
   ]
  },
  {
@@ -244,7 +400,13 @@
   "grupo": "triceps",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Triceps_Pushdown",
+  "tecnica": [
+   "Codos pegados a los costados y fijos.",
+   "Empuja hacia abajo hasta estirar los brazos.",
+   "Sube solo hasta que los antebrazos queden paralelos al piso."
+  ]
  },
  {
   "id": "press_frances",
@@ -254,6 +416,12 @@
   "carga": "superior",
   "contra": [
    "codo"
+  ],
+  "img": "EZ-Bar_Skullcrusher",
+  "tecnica": [
+   "Acostado, brazos verticales sosteniendo la barra.",
+   "Flexiona solo los codos y baja la barra hacia la frente.",
+   "Extiende sin abrir los codos."
   ]
  },
  {
@@ -265,6 +433,12 @@
   "contra": [
    "hombro",
    "codo"
+  ],
+  "img": "Standing_Dumbbell_Triceps_Extension",
+  "tecnica": [
+   "Mancuerna sobre la cabeza con ambas manos.",
+   "Baja detrás de la cabeza con los codos apuntando al frente.",
+   "Extiende sin arquear la zona lumbar."
   ]
  },
  {
@@ -277,6 +451,12 @@
    "rodilla",
    "espalda_baja",
    "cadera"
+  ],
+  "img": "Barbell_Squat",
+  "tecnica": [
+   "Barra sobre los trapecios, pies al ancho de los hombros.",
+   "Baja llevando la cadera atrás y abajo, rodillas en dirección de los pies.",
+   "Pecho alto y talones apoyados; sube empujando el piso."
   ]
  },
  {
@@ -287,6 +467,12 @@
   "carga": "inferior",
   "contra": [
    "rodilla"
+  ],
+  "img": "Goblet_Squat",
+  "tecnica": [
+   "Mancuerna o pesa rusa pegada al pecho.",
+   "Baja entre las piernas con el torso erguido.",
+   "Codos por dentro de las rodillas; sube con los talones."
   ]
  },
  {
@@ -295,7 +481,13 @@
   "grupo": "cuadriceps",
   "tipo": "compuesto",
   "carga": "inferior",
-  "contra": []
+  "contra": [],
+  "img": "Leg_Press",
+  "tecnica": [
+   "Pies al ancho de los hombros en el centro de la plataforma.",
+   "Baja hasta ~90° sin que la cadera se despegue del asiento.",
+   "Empuja sin bloquear las rodillas."
+  ]
  },
  {
   "id": "hack_squat",
@@ -305,6 +497,12 @@
   "carga": "inferior",
   "contra": [
    "rodilla"
+  ],
+  "img": "Hack_Squat",
+  "tecnica": [
+   "Espalda pegada al respaldo, pies un poco adelante.",
+   "Baja controlado hasta ~90° o lo que permita tu movilidad.",
+   "Sube empujando con todo el pie."
   ]
  },
  {
@@ -316,6 +514,12 @@
   "contra": [
    "rodilla",
    "tobillo"
+  ],
+  "img": "Dumbbell_Lunges",
+  "tecnica": [
+   "Paso largo al frente, torso erguido.",
+   "Baja hasta que la rodilla de atrás casi toque el piso.",
+   "Empuja con el talón de adelante para volver."
   ]
  },
  {
@@ -327,6 +531,12 @@
   "contra": [
    "rodilla",
    "tobillo"
+  ],
+  "img": "Split_Squat_with_Dumbbells",
+  "tecnica": [
+   "Empeine de atrás apoyado en un banco.",
+   "Baja vertical; la rodilla de adelante sigue la dirección del pie.",
+   "Sube empujando con el pie de adelante."
   ]
  },
  {
@@ -337,6 +547,12 @@
   "carga": "inferior",
   "contra": [
    "rodilla"
+  ],
+  "img": "Leg_Extensions",
+  "tecnica": [
+   "Ajusta el respaldo: rodillas alineadas con el eje de la máquina.",
+   "Extiende las piernas y aprieta arriba un segundo.",
+   "Baja lento sin dejar caer el peso."
   ]
  },
  {
@@ -347,6 +563,12 @@
   "carga": "inferior",
   "contra": [
    "espalda_baja"
+  ],
+  "img": "Romanian_Deadlift",
+  "tecnica": [
+   "Rodillas levemente flexionadas y fijas.",
+   "Lleva la cadera atrás bajando la barra pegada a las piernas.",
+   "Espalda neutra; sube apretando glúteos."
   ]
  },
  {
@@ -358,6 +580,12 @@
   "contra": [
    "espalda_baja",
    "cadera"
+  ],
+  "img": "Barbell_Deadlift",
+  "tecnica": [
+   "Barra sobre la mitad del pie, espalda neutra y pecho alto.",
+   "Empuja el piso con las piernas manteniendo la barra pegada al cuerpo.",
+   "Termina de pie apretando glúteos, sin echarte hacia atrás."
   ]
  },
  {
@@ -366,7 +594,13 @@
   "grupo": "isquiotibiales",
   "tipo": "aislamiento",
   "carga": "inferior",
-  "contra": []
+  "contra": [],
+  "img": "Lying_Leg_Curls",
+  "tecnica": [
+   "Rodillas justo fuera del borde del banco.",
+   "Lleva los talones hacia los glúteos sin levantar la cadera.",
+   "Baja controlado."
+  ]
  },
  {
   "id": "curl_femoral_sentado",
@@ -374,7 +608,13 @@
   "grupo": "isquiotibiales",
   "tipo": "aislamiento",
   "carga": "inferior",
-  "contra": []
+  "contra": [],
+  "img": "Seated_Leg_Curl",
+  "tecnica": [
+   "Ajusta el rodillo sobre los tobillos y el soporte sobre los muslos.",
+   "Flexiona las rodillas llevando los talones atrás.",
+   "Regresa lento sin dejar caer el peso."
+  ]
  },
  {
   "id": "hip_thrust",
@@ -382,7 +622,13 @@
   "grupo": "gluteos",
   "tipo": "compuesto",
   "carga": "inferior",
-  "contra": []
+  "contra": [],
+  "img": "Barbell_Hip_Thrust",
+  "tecnica": [
+   "Espalda alta apoyada en el banco, barra sobre la cadera.",
+   "Empuja con los talones hasta que el torso quede paralelo al piso.",
+   "Mentón al pecho y aprieta glúteos arriba; no arquees la zona lumbar."
+  ]
  },
  {
   "id": "puente_gluteo",
@@ -390,7 +636,13 @@
   "grupo": "gluteos",
   "tipo": "compuesto",
   "carga": "inferior",
-  "contra": []
+  "contra": [],
+  "img": "Butt_Lift_Bridge",
+  "tecnica": [
+   "Acostado boca arriba, rodillas flexionadas y pies apoyados.",
+   "Sube la cadera apretando glúteos.",
+   "Pausa arriba y baja lento."
+  ]
  },
  {
   "id": "patada_gluteo",
@@ -398,7 +650,13 @@
   "grupo": "gluteos",
   "tipo": "aislamiento",
   "carga": "inferior",
-  "contra": []
+  "contra": [],
+  "img": "One-Legged_Cable_Kickback",
+  "tecnica": [
+   "Tobillera en la polea baja, sujétate de la máquina.",
+   "Lleva la pierna atrás apretando el glúteo.",
+   "No arquees la zona lumbar; regresa controlado."
+  ]
  },
  {
   "id": "abduccion",
@@ -406,7 +664,13 @@
   "grupo": "gluteos",
   "tipo": "aislamiento",
   "carga": "inferior",
-  "contra": []
+  "contra": [],
+  "img": "Thigh_Abductor",
+  "tecnica": [
+   "Espalda apoyada o torso un poco adelante para más glúteo.",
+   "Abre las piernas contra la resistencia.",
+   "Regresa lento sin dejar que choquen las placas."
+  ]
  },
  {
   "id": "talones_pie",
@@ -416,6 +680,12 @@
   "carga": "inferior",
   "contra": [
    "tobillo"
+  ],
+  "img": "Standing_Calf_Raises",
+  "tecnica": [
+   "Punta de los pies en el borde, talones libres.",
+   "Sube lo más alto posible y aprieta arriba.",
+   "Baja hasta estirar bien la pantorrilla."
   ]
  },
  {
@@ -424,7 +694,13 @@
   "grupo": "pantorrillas",
   "tipo": "aislamiento",
   "carga": "inferior",
-  "contra": []
+  "contra": [],
+  "img": "Seated_Calf_Raise",
+  "tecnica": [
+   "Rodillas bajo el soporte, punta de los pies en la plataforma.",
+   "Sube los talones al máximo.",
+   "Baja lento con estiramiento completo."
+  ]
  },
  {
   "id": "plancha",
@@ -432,7 +708,13 @@
   "grupo": "core",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Plank",
+  "tecnica": [
+   "Antebrazos bajo los hombros, cuerpo en línea recta.",
+   "Aprieta abdomen y glúteos: la cadera no se hunde.",
+   "Respira normal y mantén la posición."
+  ]
  },
  {
   "id": "crunch_polea",
@@ -440,7 +722,13 @@
   "grupo": "core",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Cable_Crunch",
+  "tecnica": [
+   "De rodillas frente a la polea alta, cuerda junto a la cabeza.",
+   "Flexiona el tronco llevando los codos hacia los muslos.",
+   "Usa el abdomen, no la cadera ni los brazos."
+  ]
  },
  {
   "id": "pallof",
@@ -448,7 +736,13 @@
   "grupo": "core",
   "tipo": "aislamiento",
   "carga": "superior",
-  "contra": []
+  "contra": [],
+  "img": "Pallof_Press",
+  "tecnica": [
+   "De lado a la polea, agarre en el pecho.",
+   "Extiende los brazos al frente sin dejar que el torso gire.",
+   "Sostén 1-2 segundos y regresa."
+  ]
  },
  {
   "id": "elevacion_piernas",
@@ -458,6 +752,12 @@
   "carga": "superior",
   "contra": [
    "hombro"
+  ],
+  "img": "Hanging_Leg_Raise",
+  "tecnica": [
+   "Colgado de la barra, hombros activos.",
+   "Sube las piernas sin balancearte.",
+   "Baja lento controlando el movimiento."
   ]
  },
  {
@@ -469,6 +769,1309 @@
   "contra": [
    "espalda_baja",
    "hombro"
+  ],
+  "img": "Ab_Roller",
+  "tecnica": [
+   "De rodillas, abdomen apretado y espalda neutra.",
+   "Rueda hacia adelante solo hasta donde controles sin arquear la zona lumbar.",
+   "Regresa usando el abdomen."
+  ]
+ },
+ {
+  "id": "curl_barra_z",
+  "nombre": "Curl con barra Z",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "muneca"
+  ],
+  "img": "EZ-Bar_Curl",
+  "tecnica": [
+   "Agarra la barra Z en las curvas, codos pegados.",
+   "Sube sin balancear el torso.",
+   "Baja controlado; la barra Z alivia muñecas."
+  ]
+ },
+ {
+  "id": "curl_inclinado",
+  "nombre": "Curl inclinado con mancuernas",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Incline_Dumbbell_Curl",
+  "tecnica": [
+   "Banco a ~45°, brazos colgando atrás del torso.",
+   "Sube sin adelantar los codos.",
+   "Baja hasta estirar bien el bíceps."
+  ]
+ },
+ {
+  "id": "curl_predicador",
+  "nombre": "Curl predicador (banco Scott)",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "codo"
+  ],
+  "img": "Preacher_Curl",
+  "tecnica": [
+   "Axilas y parte de atrás del brazo apoyadas en el banco.",
+   "Sube sin despegar los brazos del soporte.",
+   "Baja lento sin bloquear del todo el codo."
+  ]
+ },
+ {
+  "id": "curl_concentrado",
+  "nombre": "Curl concentrado",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Concentration_Curls",
+  "tecnica": [
+   "Sentado, codo apoyado en la cara interna del muslo.",
+   "Sube la mancuerna hacia el hombro.",
+   "Aprieta arriba y baja lento."
+  ]
+ },
+ {
+  "id": "curl_martillo_polea",
+  "nombre": "Curl martillo en polea con cuerda",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Cable_Hammer_Curls_-_Rope_Attachment",
+  "tecnica": [
+   "Cuerda en la polea baja, agarre neutro.",
+   "Sube con los codos fijos.",
+   "Baja controlado manteniendo la tensión."
+  ]
+ },
+ {
+  "id": "curl_bayesian",
+  "nombre": "Curl bayesiano en polea",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "tecnica": [
+   "De espaldas a la polea baja, brazo estirado hacia atrás.",
+   "Sube sin adelantar el codo; trabaja el bíceps estirado.",
+   "Baja lento hasta sentir el estiramiento."
+  ]
+ },
+ {
+  "id": "curl_spider",
+  "nombre": "Curl araña (spider curl)",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Spider_Curl",
+  "tecnica": [
+   "Pecho apoyado en un banco inclinado, brazos colgando.",
+   "Sube sin mover los codos.",
+   "Aprieta arriba y baja controlado."
+  ]
+ },
+ {
+  "id": "curl_maquina",
+  "nombre": "Curl de bíceps en máquina",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Machine_Bicep_Curl",
+  "tecnica": [
+   "Brazos apoyados en el soporte, codos alineados con el eje.",
+   "Sube apretando el bíceps.",
+   "Baja lento sin soltar la tensión."
+  ]
+ },
+ {
+  "id": "curl_inverso",
+  "nombre": "Curl inverso (agarre prono)",
+  "grupo": "biceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "muneca",
+   "codo"
+  ],
+  "img": "Reverse_Barbell_Curl",
+  "tecnica": [
+   "Agarre prono (palmas hacia abajo).",
+   "Sube con los codos fijos.",
+   "Baja controlado; trabaja antebrazo y braquial."
+  ]
+ },
+ {
+  "id": "dominadas_supinas",
+  "nombre": "Dominadas supinas (chin-ups)",
+  "grupo": "biceps",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro",
+   "codo"
+  ],
+  "img": "Chin-Up",
+  "tecnica": [
+   "Agarre supino al ancho de los hombros.",
+   "Sube llevando el pecho a la barra.",
+   "Baja completo y controlado."
+  ]
+ },
+ {
+  "id": "extension_polea_cuerda",
+  "nombre": "Extensión de tríceps en polea con cuerda",
+  "grupo": "triceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Triceps_Pushdown_-_Rope_Attachment",
+  "tecnica": [
+   "Codos pegados al cuerpo.",
+   "Empuja hacia abajo separando la cuerda al final.",
+   "Sube controlado sin mover los codos."
+  ]
+ },
+ {
+  "id": "extension_polea_unilateral",
+  "nombre": "Extensión de tríceps en polea a una mano",
+  "grupo": "triceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Cable_One_Arm_Tricep_Extension",
+  "tecnica": [
+   "Un brazo, codo fijo al costado.",
+   "Extiende completamente.",
+   "Regresa lento."
+  ]
+ },
+ {
+  "id": "extension_overhead_polea",
+  "nombre": "Extensión de tríceps sobre la cabeza en polea",
+  "grupo": "triceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Triceps_Overhead_Extension_with_Rope",
+  "tecnica": [
+   "De espaldas a la polea, cuerda detrás de la cabeza.",
+   "Extiende los brazos al frente y arriba.",
+   "Codos apuntando al frente durante todo el movimiento."
+  ]
+ },
+ {
+  "id": "patada_triceps",
+  "nombre": "Patada de tríceps con mancuerna",
+  "grupo": "triceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Tricep_Dumbbell_Kickback",
+  "tecnica": [
+   "Torso inclinado, brazo pegado al cuerpo y paralelo al piso.",
+   "Extiende el codo llevando la mancuerna atrás.",
+   "Solo se mueve el antebrazo."
+  ]
+ },
+ {
+  "id": "fondos_banco",
+  "nombre": "Fondos en banco",
+  "grupo": "triceps",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro",
+   "muneca"
+  ],
+  "img": "Bench_Dips",
+  "tecnica": [
+   "Manos en el borde del banco, cadera cerca del banco.",
+   "Baja flexionando los codos hacia atrás hasta ~90°.",
+   "Empuja sin encoger los hombros."
+  ]
+ },
+ {
+  "id": "fondos_maquina",
+  "nombre": "Fondos en máquina asistida",
+  "grupo": "triceps",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Dip_Machine",
+  "tecnica": [
+   "Ajusta el peso de asistencia: más peso = más ayuda.",
+   "Baja hasta ~90° de codo.",
+   "Empuja con el tríceps, torso vertical."
+  ]
+ },
+ {
+  "id": "press_frances_mancuernas",
+  "nombre": "Press francés con mancuernas",
+  "grupo": "triceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "codo"
+  ],
+  "img": "Lying_Dumbbell_Tricep_Extension",
+  "tecnica": [
+   "Acostado, mancuernas sobre el pecho con agarre neutro.",
+   "Flexiona solo los codos llevando las mancuernas a los lados de la cabeza.",
+   "Extiende sin abrir los codos."
+  ]
+ },
+ {
+  "id": "extension_maquina_triceps",
+  "nombre": "Extensión de tríceps en máquina",
+  "grupo": "triceps",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Machine_Triceps_Extension",
+  "tecnica": [
+   "Codos apoyados y alineados con el eje.",
+   "Extiende completamente.",
+   "Regresa controlado."
+  ]
+ },
+ {
+  "id": "flexiones_diamante",
+  "nombre": "Flexiones diamante",
+  "grupo": "triceps",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "muneca",
+   "codo"
+  ],
+  "img": "Push-Ups_-_Close_Triceps_Position",
+  "tecnica": [
+   "Manos juntas bajo el pecho (forma de diamante).",
+   "Codos pegados al cuerpo al bajar.",
+   "Cuerpo recto; empuja con el tríceps."
+  ]
+ },
+ {
+  "id": "jm_press",
+  "nombre": "JM press",
+  "grupo": "triceps",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "codo",
+   "hombro"
+  ],
+  "img": "JM_Press",
+  "tecnica": [
+   "Agarre cerrado, como un press cerrado.",
+   "Baja la barra hacia la barbilla doblando los codos al frente.",
+   "Empuja de vuelta; usa peso moderado."
+  ]
+ },
+ {
+  "id": "hip_thrust_maquina",
+  "nombre": "Hip thrust en máquina",
+  "grupo": "gluteos",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [],
+  "tecnica": [
+   "Ajusta el cinturón o almohadilla sobre la cadera.",
+   "Empuja con los talones hasta extender la cadera.",
+   "Aprieta glúteos arriba sin arquear la zona lumbar."
+  ]
+ },
+ {
+  "id": "hip_thrust_unilateral",
+  "nombre": "Hip thrust a una pierna",
+  "grupo": "gluteos",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [],
+  "img": "Single_Leg_Glute_Bridge",
+  "tecnica": [
+   "Una pierna apoyada, la otra elevada.",
+   "Sube la cadera sin que se incline hacia un lado.",
+   "Aprieta el glúteo arriba y baja lento."
+  ]
+ },
+ {
+  "id": "puente_gluteo_barra",
+  "nombre": "Puente de glúteo con barra",
+  "grupo": "gluteos",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [],
+  "img": "Barbell_Glute_Bridge",
+  "tecnica": [
+   "Acostado en el piso, barra sobre la cadera con almohadilla.",
+   "Empuja con los talones subiendo la cadera.",
+   "Aprieta glúteos arriba y baja controlado."
+  ]
+ },
+ {
+  "id": "patada_gluteo_maquina",
+  "nombre": "Patada de glúteo en máquina",
+  "grupo": "gluteos",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "tecnica": [
+   "Apoya pecho o antebrazos en la máquina.",
+   "Empuja la plataforma atrás con el talón.",
+   "No arquees la zona lumbar; regresa lento."
+  ]
+ },
+ {
+  "id": "abduccion_polea",
+  "nombre": "Abducción de cadera en polea",
+  "grupo": "gluteos",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": [
+   "cadera"
+  ],
+  "tecnica": [
+   "Tobillera en la polea baja, de lado a la máquina.",
+   "Lleva la pierna hacia afuera con el glúteo.",
+   "Torso quieto; regresa controlado."
+  ]
+ },
+ {
+  "id": "abduccion_banda",
+  "nombre": "Abducción con banda (clamshell / caminata lateral)",
+  "grupo": "gluteos",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": [],
+  "img": "Monster_Walk",
+  "tecnica": [
+   "Banda sobre las rodillas o tobillos, semisentadilla.",
+   "Da pasos laterales sin juntar los pies.",
+   "Mantén la tensión de la banda todo el tiempo."
+  ]
+ },
+ {
+  "id": "sentadilla_sumo",
+  "nombre": "Sentadilla sumo con mancuerna",
+  "grupo": "gluteos",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "rodilla",
+   "cadera"
+  ],
+  "img": "Plie_Dumbbell_Squat",
+  "tecnica": [
+   "Pies más anchos que los hombros, puntas hacia afuera.",
+   "Mancuerna colgando entre las piernas.",
+   "Baja con el torso erguido; rodillas hacia afuera."
+  ]
+ },
+ {
+  "id": "peso_muerto_sumo",
+  "nombre": "Peso muerto sumo",
+  "grupo": "gluteos",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "espalda_baja",
+   "cadera"
+  ],
+  "img": "Sumo_Deadlift",
+  "tecnica": [
+   "Postura amplia, manos por dentro de las piernas.",
+   "Empuja el piso abriendo las rodillas, espalda neutra.",
+   "Termina de pie apretando glúteos."
+  ]
+ },
+ {
+  "id": "step_up",
+  "nombre": "Subidas al cajón (step-up)",
+  "grupo": "gluteos",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "rodilla"
+  ],
+  "img": "Dumbbell_Step_Ups",
+  "tecnica": [
+   "Pie completo sobre el cajón.",
+   "Sube empujando con la pierna de arriba, sin impulso de la de abajo.",
+   "Baja controlado."
+  ]
+ },
+ {
+  "id": "zancada_reversa",
+  "nombre": "Zancada reversa",
+  "grupo": "gluteos",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "rodilla"
+  ],
+  "img": "Dumbbell_Rear_Lunge",
+  "tecnica": [
+   "Da el paso hacia atrás.",
+   "Baja hasta que la rodilla de atrás casi toque el piso.",
+   "Empuja con el pie de adelante para volver."
+  ]
+ },
+ {
+  "id": "pull_through",
+  "nombre": "Pull-through en polea",
+  "grupo": "gluteos",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "img": "Pull_Through",
+  "tecnica": [
+   "De espaldas a la polea baja, cuerda entre las piernas.",
+   "Bisagra de cadera llevando la cadera atrás.",
+   "Extiende la cadera apretando glúteos; los brazos solo sostienen."
+  ]
+ },
+ {
+  "id": "hiperextension_gluteo",
+  "nombre": "Hiperextensión enfocada en glúteo",
+  "grupo": "gluteos",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "img": "Hyperextensions_Back_Extensions",
+  "tecnica": [
+   "Almohadilla bajo la cadera, espalda alta un poco redondeada.",
+   "Sube usando glúteos, no la zona lumbar.",
+   "No pases de la línea recta del cuerpo."
+  ]
+ },
+ {
+  "id": "patada_cuadrupedia",
+  "nombre": "Patada de glúteo en cuadrupedia",
+  "grupo": "gluteos",
+  "tipo": "aislamiento",
+  "carga": "inferior",
+  "contra": [],
+  "img": "Glute_Kickback",
+  "tecnica": [
+   "En cuatro apoyos, abdomen apretado.",
+   "Lleva una pierna atrás y arriba con la rodilla flexionada.",
+   "Aprieta el glúteo sin arquear la espalda."
+  ]
+ },
+ {
+  "id": "crunch",
+  "nombre": "Crunch abdominal",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "cuello"
+  ],
+  "img": "Crunches",
+  "tecnica": [
+   "Acostado, rodillas flexionadas, manos junto a la cabeza.",
+   "Despega solo los hombros del piso apretando el abdomen.",
+   "No jales el cuello; baja lento."
+  ]
+ },
+ {
+  "id": "crunch_maquina",
+  "nombre": "Crunch en máquina",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Ab_Crunch_Machine",
+  "tecnica": [
+   "Ajusta el asiento y sujeta los agarres.",
+   "Flexiona el tronco con el abdomen.",
+   "Regresa lento sin soltar la tensión."
+  ]
+ },
+ {
+  "id": "crunch_inverso",
+  "nombre": "Crunch inverso",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "img": "Reverse_Crunch",
+  "tecnica": [
+   "Acostado, rodillas flexionadas a 90°.",
+   "Lleva las rodillas al pecho despegando la cadera.",
+   "Baja lento sin dejar caer las piernas."
+  ]
+ },
+ {
+  "id": "crunch_bicicleta",
+  "nombre": "Crunch bicicleta",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "cuello"
+  ],
+  "img": "Air_Bike",
+  "tecnica": [
+   "Acostado, manos junto a la cabeza.",
+   "Lleva el codo hacia la rodilla contraria mientras estiras la otra pierna.",
+   "Alterna lento y controlado."
+  ]
+ },
+ {
+  "id": "plancha_lateral",
+  "nombre": "Plancha lateral",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Side_Bridge",
+  "tecnica": [
+   "Antebrazo bajo el hombro, cuerpo de lado en línea recta.",
+   "Sube la cadera y mantenla alta.",
+   "Aprieta oblicuos y glúteos."
+  ]
+ },
+ {
+  "id": "elevacion_piernas_suelo",
+  "nombre": "Elevación de piernas acostado",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "img": "Flat_Bench_Lying_Leg_Raise",
+  "tecnica": [
+   "Acostado, manos bajo la cadera o sujetas al banco.",
+   "Sube las piernas rectas hasta la vertical.",
+   "Baja lento sin que la zona lumbar se despegue."
+  ]
+ },
+ {
+  "id": "elevacion_rodillas_colgado",
+  "nombre": "Elevación de rodillas colgado",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Hanging_Leg_Raise",
+  "tecnica": [
+   "Colgado de la barra, sin balancearte.",
+   "Lleva las rodillas al pecho redondeando la pelvis.",
+   "Baja controlado."
+  ]
+ },
+ {
+  "id": "elevacion_rodillas_paralelas",
+  "nombre": "Elevación de rodillas en paralelas (silla romana)",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Knee_Hip_Raise_On_Parallel_Bars",
+  "tecnica": [
+   "Antebrazos apoyados, espalda contra el respaldo.",
+   "Sube las rodillas al pecho.",
+   "Baja lento sin balancear las piernas."
+  ]
+ },
+ {
+  "id": "russian_twist",
+  "nombre": "Giros rusos (russian twist)",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "img": "Russian_Twist",
+  "tecnica": [
+   "Sentado, torso inclinado atrás y pies apoyados o elevados.",
+   "Gira el torso de lado a lado.",
+   "Mueve el torso, no solo los brazos."
+  ]
+ },
+ {
+  "id": "dead_bug",
+  "nombre": "Dead bug",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Dead_Bug",
+  "tecnica": [
+   "Boca arriba, brazos al techo y rodillas a 90°.",
+   "Estira brazo y pierna contrarios sin despegar la zona lumbar.",
+   "Regresa y alterna lento."
+  ]
+ },
+ {
+  "id": "bird_dog",
+  "nombre": "Bird dog",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "tecnica": [
+   "En cuatro apoyos, espalda neutra.",
+   "Estira brazo y pierna contrarios en línea con el cuerpo.",
+   "Mantén 1-2 segundos sin girar la cadera y alterna."
+  ]
+ },
+ {
+  "id": "mountain_climbers",
+  "nombre": "Escaladores (mountain climbers)",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "muneca",
+   "hombro"
+  ],
+  "img": "Mountain_Climbers",
+  "tecnica": [
+   "Posición de plancha alta, manos bajo los hombros.",
+   "Lleva las rodillas al pecho alternando.",
+   "Cadera baja y abdomen apretado."
+  ]
+ },
+ {
+  "id": "hollow_hold",
+  "nombre": "Hollow hold",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "tecnica": [
+   "Boca arriba, zona lumbar pegada al piso.",
+   "Despega hombros y piernas estiradas del piso.",
+   "Mantén la posición sin arquear la espalda."
+  ]
+ },
+ {
+  "id": "lenador_polea",
+  "nombre": "Leñador en polea (woodchopper)",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "img": "Standing_Cable_Wood_Chop",
+  "tecnica": [
+   "De lado a la polea, brazos estirados.",
+   "Gira el torso llevando el agarre en diagonal.",
+   "Pivota el pie de atrás; regresa controlado."
+  ]
+ },
+ {
+  "id": "v_ups",
+  "nombre": "V-ups / abdominales en V",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "img": "Jackknife_Sit-Up",
+  "tecnica": [
+   "Boca arriba, brazos y piernas estirados.",
+   "Sube brazos y piernas a la vez formando una V.",
+   "Baja lento."
+  ]
+ },
+ {
+  "id": "toques_talon",
+  "nombre": "Toques de talón (oblicuos)",
+  "grupo": "core",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "cuello"
+  ],
+  "img": "Alternate_Heel_Touchers",
+  "tecnica": [
+   "Boca arriba, rodillas flexionadas, hombros despegados.",
+   "Inclínate de lado tocando un talón y luego el otro.",
+   "Mantén la tensión en los oblicuos."
+  ]
+ },
+ {
+  "id": "press_arnold",
+  "nombre": "Press Arnold",
+  "grupo": "hombros",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Arnold_Dumbbell_Press",
+  "tecnica": [
+   "Inicia con las mancuernas frente a la cara, palmas hacia ti.",
+   "Gira las palmas hacia afuera mientras subes.",
+   "Invierte el giro al bajar."
+  ]
+ },
+ {
+  "id": "press_landmine",
+  "nombre": "Press landmine",
+  "grupo": "hombros",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [],
+  "img": "Single-Arm_Linear_Jammer",
+  "tecnica": [
+   "Extremo de la barra a la altura del hombro.",
+   "Empuja hacia arriba y al frente.",
+   "Torso firme; no arquees la espalda."
+  ]
+ },
+ {
+  "id": "press_hombro_smith",
+  "nombre": "Press de hombro en máquina Smith",
+  "grupo": "hombros",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Smith_Machine_Overhead_Shoulder_Press",
+  "tecnica": [
+   "Banco vertical bajo la barra.",
+   "Baja la barra frente a la cara hasta la barbilla.",
+   "Empuja sin bloquear los codos."
+  ]
+ },
+ {
+  "id": "elevaciones_frontales",
+  "nombre": "Elevaciones frontales con mancuernas",
+  "grupo": "hombros",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Front_Dumbbell_Raise",
+  "tecnica": [
+   "Mancuernas frente a los muslos.",
+   "Sube al frente hasta la altura de los hombros.",
+   "Baja lento sin balancearte."
+  ]
+ },
+ {
+  "id": "elevaciones_frontales_polea",
+  "nombre": "Elevaciones frontales en polea",
+  "grupo": "hombros",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Front_Cable_Raise",
+  "tecnica": [
+   "De espaldas a la polea baja, cable entre las piernas.",
+   "Sube al frente con el brazo casi recto.",
+   "Baja controlado."
+  ]
+ },
+ {
+  "id": "elevaciones_laterales_maquina",
+  "nombre": "Elevaciones laterales en máquina",
+  "grupo": "hombros",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "tecnica": [
+   "Ajusta el asiento: hombros alineados con el eje.",
+   "Sube los brazos a los lados hasta la altura de los hombros.",
+   "Baja lento."
+  ]
+ },
+ {
+  "id": "elevaciones_laterales_inclinado",
+  "nombre": "Elevaciones laterales inclinado (lean-away)",
+  "grupo": "hombros",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "tecnica": [
+   "Sujétate de un soporte e inclínate hacia el lado contrario.",
+   "Sube el brazo libre de lado hasta la altura del hombro.",
+   "Baja lento; más recorrido para el deltoide."
+  ]
+ },
+ {
+  "id": "remo_al_menton",
+  "nombre": "Remo al mentón con agarre ancho",
+  "grupo": "hombros",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro",
+   "muneca"
+  ],
+  "img": "Upright_Barbell_Row",
+  "tecnica": [
+   "Agarre más ancho que los hombros.",
+   "Sube la barra pegada al cuerpo hasta el pecho, codos arriba.",
+   "No subas más allá del pecho si molesta el hombro."
+  ]
+ },
+ {
+  "id": "reverse_pec_deck",
+  "nombre": "Pec deck inverso (deltoide posterior)",
+  "grupo": "hombros",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Reverse_Machine_Flyes",
+  "tecnica": [
+   "Pecho contra el respaldo, agarres a la altura de los hombros.",
+   "Abre los brazos hacia atrás con codos levemente flexionados.",
+   "Aprieta la parte de atrás del hombro y regresa lento."
+  ]
+ },
+ {
+  "id": "pajaros_polea",
+  "nombre": "Pájaros en polea cruzada",
+  "grupo": "hombros",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Cable_Rear_Delt_Fly",
+  "tecnica": [
+   "Poleas a la altura de los hombros, cables cruzados.",
+   "Abre los brazos hacia atrás.",
+   "Sin encoger los hombros; regresa controlado."
+  ]
+ },
+ {
+  "id": "y_raise",
+  "nombre": "Elevaciones en Y (Y-raise)",
+  "grupo": "hombros",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "tecnica": [
+   "Pecho apoyado en un banco inclinado o de pie inclinado.",
+   "Sube los brazos formando una Y, pulgares arriba.",
+   "Peso ligero; baja lento."
+  ]
+ },
+ {
+  "id": "press_banca_mancuernas",
+  "nombre": "Press de banca con mancuernas",
+  "grupo": "pecho",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Dumbbell_Bench_Press",
+  "tecnica": [
+   "Escápulas juntas, mancuernas a los lados del pecho.",
+   "Empuja hacia arriba juntándolas un poco.",
+   "Baja controlado sintiendo el estiramiento."
+  ]
+ },
+ {
+  "id": "press_inclinado_barra",
+  "nombre": "Press inclinado con barra",
+  "grupo": "pecho",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+  "tecnica": [
+   "Banco a 30-45°.",
+   "Baja la barra a la parte alta del pecho.",
+   "Empuja sin despegar la espalda del banco."
+  ]
+ },
+ {
+  "id": "press_declinado",
+  "nombre": "Press declinado",
+  "grupo": "pecho",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Decline_Barbell_Bench_Press",
+  "tecnica": [
+   "Piernas aseguradas en el banco declinado.",
+   "Baja la barra a la parte baja del pecho.",
+   "Empuja controlado."
+  ]
+ },
+ {
+  "id": "press_inclinado_maquina",
+  "nombre": "Press inclinado en máquina",
+  "grupo": "pecho",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [],
+  "img": "Leverage_Incline_Chest_Press",
+  "tecnica": [
+   "Ajusta el asiento: agarres a la altura del pecho alto.",
+   "Escápulas juntas.",
+   "Empuja y regresa lento."
+  ]
+ },
+ {
+  "id": "press_smith_inclinado",
+  "nombre": "Press inclinado en máquina Smith",
+  "grupo": "pecho",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Smith_Machine_Incline_Bench_Press",
+  "tecnica": [
+   "Banco inclinado bajo la barra.",
+   "Baja a la parte alta del pecho.",
+   "Empuja sin bloquear los codos."
+  ]
+ },
+ {
+  "id": "aperturas_mancuernas",
+  "nombre": "Aperturas con mancuernas",
+  "grupo": "pecho",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Dumbbell_Flyes",
+  "tecnica": [
+   "Acostado, codos levemente flexionados.",
+   "Abre los brazos en arco hasta sentir el estiramiento del pecho.",
+   "Cierra apretando el pecho, sin chocar las mancuernas."
+  ]
+ },
+ {
+  "id": "aperturas_inclinadas",
+  "nombre": "Aperturas inclinadas con mancuernas",
+  "grupo": "pecho",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Incline_Dumbbell_Flyes",
+  "tecnica": [
+   "Banco a 30°, codos levemente flexionados.",
+   "Abre en arco hasta la línea del pecho.",
+   "Cierra apretando la parte alta del pecho."
+  ]
+ },
+ {
+  "id": "cruce_poleas_bajo",
+  "nombre": "Cruce de poleas de abajo hacia arriba",
+  "grupo": "pecho",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Low_Cable_Crossover",
+  "tecnica": [
+   "Poleas bajas, un paso adelante.",
+   "Sube los brazos en arco hasta la altura del pecho.",
+   "Aprieta arriba y baja controlado."
+  ]
+ },
+ {
+  "id": "fondos_pecho",
+  "nombre": "Fondos para pecho (inclinado al frente)",
+  "grupo": "pecho",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro",
+   "codo"
+  ],
+  "img": "Dips_-_Chest_Version",
+  "tecnica": [
+   "Torso inclinado al frente, codos un poco abiertos.",
+   "Baja hasta sentir estiramiento en el pecho.",
+   "Empuja sin encoger los hombros."
+  ]
+ },
+ {
+  "id": "flexiones_inclinadas",
+  "nombre": "Flexiones inclinadas (manos elevadas)",
+  "grupo": "pecho",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "muneca"
+  ],
+  "img": "Incline_Push-Up",
+  "tecnica": [
+   "Manos sobre un banco o superficie elevada.",
+   "Cuerpo en línea recta.",
+   "Baja el pecho al borde y empuja."
+  ]
+ },
+ {
+  "id": "press_svend",
+  "nombre": "Press Svend con disco",
+  "grupo": "pecho",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [],
+  "img": "Svend_Press",
+  "tecnica": [
+   "Disco entre las palmas a la altura del pecho.",
+   "Aprieta el disco y extiende los brazos al frente.",
+   "Regresa sin dejar de apretar."
+  ]
+ },
+ {
+  "id": "jalon_agarre_cerrado",
+  "nombre": "Jalón con agarre cerrado (triángulo)",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [],
+  "img": "V-Bar_Pulldown",
+  "tecnica": [
+   "Agarre en V (triángulo), torso levemente atrás.",
+   "Lleva el agarre al pecho bajando los codos.",
+   "Sube lento estirando la espalda."
+  ]
+ },
+ {
+  "id": "jalon_supino",
+  "nombre": "Jalón al pecho con agarre supino",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "codo"
+  ],
+  "img": "Underhand_Cable_Pulldowns",
+  "tecnica": [
+   "Agarre supino al ancho de los hombros.",
+   "Lleva la barra al pecho alto.",
+   "Sube controlado."
+  ]
+ },
+ {
+  "id": "jalon_unilateral",
+  "nombre": "Jalón a una mano en polea",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [],
+  "img": "One_Arm_Lat_Pulldown",
+  "tecnica": [
+   "Un brazo, agarre en la polea alta.",
+   "Lleva el codo hacia la cadera.",
+   "Estira completamente al subir."
+  ]
+ },
+ {
+  "id": "dominadas_asistidas",
+  "nombre": "Dominadas asistidas (máquina o banda)",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Band_Assisted_Pull-Up",
+  "tecnica": [
+   "Rodilla o pie sobre la banda o la plataforma de asistencia.",
+   "Sube llevando el pecho a la barra.",
+   "Baja controlado; reduce la ayuda con el tiempo."
+  ]
+ },
+ {
+  "id": "remo_t",
+  "nombre": "Remo en T",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "img": "T-Bar_Row_with_Handle",
+  "tecnica": [
+   "Bisagra de cadera, espalda neutra.",
+   "Lleva el agarre al pecho bajo.",
+   "Baja sin redondear la espalda."
+  ]
+ },
+ {
+  "id": "remo_maquina",
+  "nombre": "Remo en máquina (agarre neutro)",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [],
+  "img": "Leverage_High_Row",
+  "tecnica": [
+   "Pecho contra el soporte.",
+   "Tira llevando los codos atrás.",
+   "Aprieta las escápulas y regresa lento."
+  ]
+ },
+ {
+  "id": "remo_pendlay",
+  "nombre": "Remo Pendlay",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "img": "Bent_Over_Barbell_Row",
+  "tecnica": [
+   "Torso casi paralelo al piso, barra en el piso.",
+   "Tira explosivo hacia la parte baja del pecho.",
+   "Regresa la barra al piso en cada repetición."
+  ]
+ },
+ {
+  "id": "remo_invertido",
+  "nombre": "Remo invertido (australiano)",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [],
+  "img": "Inverted_Row",
+  "tecnica": [
+   "Bajo una barra fija, cuerpo recto.",
+   "Lleva el pecho a la barra.",
+   "Baja controlado."
+  ]
+ },
+ {
+  "id": "remo_polea_unilateral",
+  "nombre": "Remo en polea a una mano",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [],
+  "img": "Seated_One-arm_Cable_Pulley_Rows",
+  "tecnica": [
+   "Un brazo, torso firme.",
+   "Tira llevando el codo atrás.",
+   "Estira completamente sin girar el torso."
+  ]
+ },
+ {
+  "id": "remo_seal",
+  "nombre": "Remo Seal / remo en banco inclinado",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "superior",
+  "contra": [],
+  "img": "Dumbbell_Incline_Row",
+  "tecnica": [
+   "Pecho apoyado en un banco inclinado o alto.",
+   "Tira las mancuernas hacia la cadera.",
+   "Sin impulso: la espalda baja no trabaja."
+  ]
+ },
+ {
+  "id": "pullover_mancuerna",
+  "nombre": "Pullover con mancuerna",
+  "grupo": "espalda",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "hombro"
+  ],
+  "img": "Bent-Arm_Dumbbell_Pullover",
+  "tecnica": [
+   "Acostado, una mancuerna sobre el pecho con ambas manos.",
+   "Baja detrás de la cabeza con codos levemente flexionados.",
+   "Regresa en arco usando dorsales y pecho."
+  ]
+ },
+ {
+  "id": "encogimientos",
+  "nombre": "Encogimientos de hombros (trapecio)",
+  "grupo": "espalda",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "cuello"
+  ],
+  "img": "Dumbbell_Shrug",
+  "tecnica": [
+   "De pie, mancuernas a los lados.",
+   "Sube los hombros hacia las orejas.",
+   "Sin girar los hombros; baja lento."
+  ]
+ },
+ {
+  "id": "hiperextensiones",
+  "nombre": "Hiperextensiones lumbares",
+  "grupo": "espalda",
+  "tipo": "aislamiento",
+  "carga": "superior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "img": "Hyperextensions_Back_Extensions",
+  "tecnica": [
+   "Almohadilla bajo la cadera, espalda neutra.",
+   "Baja el torso y sube hasta la línea del cuerpo.",
+   "No hiperextiendas la zona lumbar."
+  ]
+ },
+ {
+  "id": "rack_pull",
+  "nombre": "Rack pull (peso muerto parcial)",
+  "grupo": "espalda",
+  "tipo": "compuesto",
+  "carga": "inferior",
+  "contra": [
+   "espalda_baja"
+  ],
+  "img": "Rack_Pulls",
+  "tecnica": [
+   "Barra en soportes a la altura de las rodillas.",
+   "Espalda neutra, empuja con la cadera.",
+   "Termina de pie apretando glúteos."
   ]
  }
 ]

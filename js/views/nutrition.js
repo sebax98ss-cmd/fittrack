@@ -1,4 +1,5 @@
 // Registro nutricional y alimentos personalizados.
+import { normalize } from '../core/autocomplete.js';
 import { db, newId } from '../core/db.js';
 import { $, $$, busy, esc, flash, FormError, isIsoDate, n, nowIso, num, r1, showError, text, today } from '../core/ui.js';
 import { allFoods, compliance, DEFAULT_MEALS, dayTotals, MEAL_TYPES, mealsByDate, menuOptions, nutritionHistory, planFor, PREF_CATEGORIES } from '../logic/analytics.js';
@@ -135,7 +136,7 @@ export const nutritionView = {
     $('#fecha-sel').addEventListener('change', e => ctx.go(`/nutricion?fecha=${e.target.value}`));
 
     // --- buscador con vista previa ---
-    const byName = Object.fromEntries(foods.map(f => [f.nombre.toLowerCase(), f]));
+    const byName = Object.fromEntries(foods.map(f => [normalize(f.nombre), f]));
     const search = $('#food-search'), grams = $('#gramos'), btnP = $('#btn-porcion'), prev = $('#food-preview');
     let current = null;
     const preview = () => {
@@ -145,7 +146,7 @@ export const nutritionView = {
         `C ${(current.carbos * k).toFixed(1)} g · G ${(current.grasa * k).toFixed(1)} g<br><span class="text-secondary">Por 100 g: ${current.kcal} kcal</span>`;
     };
     search.addEventListener('input', () => {
-      current = byName[search.value.trim().toLowerCase()] || null;
+      current = byName[normalize(search.value)] || null;
       btnP.disabled = !current;
       btnP.textContent = current ? `${current.porcion_desc || 'Porción'} (${current.porcion_g} g)` : 'Porción';
       if (current && !grams.value) grams.value = current.porcion_g;
@@ -269,8 +270,8 @@ export const foodsView = {
   mount(ctx) {
     const uid = ctx.user.id;
     $('#filter').addEventListener('input', e => {
-      const q = e.target.value.toLowerCase();
-      $$('#base-table tbody tr').forEach(tr => { tr.style.display = tr.textContent.toLowerCase().includes(q) ? '' : 'none'; });
+      const words = normalize(e.target.value).split(/\s+/).filter(Boolean);
+      $$('#base-table tbody tr').forEach(tr => { const t = normalize(tr.textContent); tr.style.display = words.every(w => t.includes(w)) ? '' : 'none'; });
     });
     $('#food-form').addEventListener('submit', e => {
       e.preventDefault();
