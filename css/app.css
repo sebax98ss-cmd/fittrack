@@ -373,7 +373,7 @@ body:not(.with-bottom-nav) .wt-dock { bottom: calc(env(safe-area-inset-bottom) +
 .ch-meta-pick { display: flex; gap: 6px; }
 .ch-meta-pick .btn { flex: 1; font-weight: 700; padding-left: 0; padding-right: 0; }
 .ch-preview { font-size: .9rem; padding: .7rem .85rem; border-radius: .6rem; background: rgba(255, 193, 7, .08); border: 1px dashed rgba(255, 193, 7, .35); }
-#reto-modal .modal-content { background: #1a1d21; }
+#reto-modal .modal-content { background: #1d1a21; }
 /* El <form> envuelve header/body/footer: debe ser columna flexible para que solo el body haga scroll */
 #reto-form { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; max-height: 100%; overflow: hidden; }
 #reto-form .modal-body { overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; min-height: 0; }
@@ -405,7 +405,7 @@ body:not(.with-bottom-nav) .wt-dock { bottom: calc(env(safe-area-inset-bottom) +
 .h2h-item.tie { border-left-color: #ffcc4d; }
 .h2h-debt { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-top: .45rem; padding: .4rem .55rem; border-radius: .4rem; background: rgba(255, 193, 7, .08); font-size: .9rem; }
 .h2h-debt.paid { background: rgba(47, 211, 138, .08); }
-#h2h-modal .modal-content { background: #1a1d21; }
+#h2h-modal .modal-content { background: #1d1d21; }
 #h2h-modal .modal-header { padding-top: calc(1rem + env(safe-area-inset-top)); }
 #h2h-modal .modal-body { padding-bottom: calc(1rem + env(safe-area-inset-bottom)); }
 @media (min-width: 576px) { #h2h-modal .modal-header { padding-top: 1rem; } }
@@ -427,3 +427,30 @@ body:not(.with-bottom-nav) .wt-dock { bottom: calc(env(safe-area-inset-bottom) +
 .bottom-nav .retos-badge { top: 5px; left: calc(50% + 4px); }
 .app-nav .retos-badge { top: 2px; right: -6px; }
 @media (prefers-reduced-motion: reduce) { .retos-badge, .retos-badge::after { animation: none !important; } }
+
+/* ---------- Modales iPhone: scroll solo interno ---------- */
+@media (max-width: 991.98px) {
+  body.modal-open { overflow: hidden !important; }
+  body.modal-open .bottom-nav,
+  body.modal-open #wt-dock { z-index: 1020 !important; }
+  .modal { position: fixed; -webkit-overflow-scrolling: touch; }
+  .modal-dialog-scrollable,
+  #reto-modal .modal-dialog,
+  #h2h-modal .modal-dialog,
+  #nweek-modal .modal-dialog,
+  #insights-modal .modal-dialog {
+    max-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  }
+  .modal-dialog-scrollable .modal-body,
+  #reto-modal .modal-body,
+  #h2h-modal .modal-body,
+  #nweek-modal .modal-body,
+  #insights-modal .modal-body {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+  }
+}
+
+html { height: 100%; }
+@supports (height: 100dvh) { body { min-height: 100dvh; } }

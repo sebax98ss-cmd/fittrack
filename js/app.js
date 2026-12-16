@@ -123,6 +123,62 @@ async function render() {
   }
 }
 
+function initModalScrollLock() {
+  if (window.matchMedia('(max-width: 991.98px)').matches !== true) return;
+  let saved = null;
+
+  const lock = () => {
+    if (saved) return;
+    saved = {
+      y: window.scrollY,
+      position: document.body.style.position,
+      top: document.body.style.top,
+      left: document.body.style.left,
+      right: document.body.style.right,
+      width: document.body.style.width,
+      overflow: document.body.style.overflow,
+    };
+    document.body.style.position = 'fixed';
+    document.body.style.top = `-${saved.y}px`;
+    document.body.style.left = '0';
+    document.body.style.right = '0';
+    document.body.style.width = '100%';
+    document.body.style.overflow = 'hidden';
+  };
+
+  const unlock = () => {
+    if (!saved) return;
+    document.body.style.position = saved.position;
+    document.body.style.top = saved.top;
+    document.body.style.left = saved.left;
+    document.body.style.right = saved.right;
+    document.body.style.width = saved.width;
+    document.body.style.overflow = saved.overflow;
+    const y = saved.y;
+    saved = null;
+    window.scrollTo(0, y);
+  };
+
+  document.addEventListener('shown.bs.modal', lock);
+  document.addEventListener('hidden.bs.modal', () => {
+    setTimeout(() => {
+      if (!document.querySelector('.modal.show')) unlock();
+    }, 50);
+  });
+  document.addEventListener('shown.bs.modal', () => {
+    const dock = $('#wt-dock');
+    if (dock) dock.style.visibility = 'hidden';
+  });
+  document.addEventListener('hidden.bs.modal', () => {
+    setTimeout(() => {
+      if (!document.querySelector('.modal.show')) {
+        const dock = $('#wt-dock');
+        if (dock) dock.style.visibility = '';
+      }
+    }, 50);
+  });
+}
+
 async function boot() {
   if (isConfigured()) db.init();
   initAutocomplete();
@@ -133,6 +189,7 @@ async function boot() {
   $('#btn-logout').addEventListener('click', () => { logout(); flash('Sesión cerrada.', 'info'); go('/login'); });
   $('#btn-sync').addEventListener('click', () => { db.refresh(); flash('Datos sincronizados.', 'info'); render(); });
   window.addEventListener('hashchange', render);
+  initModalScrollLock();
   render();
 }
 
