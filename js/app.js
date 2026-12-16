@@ -112,7 +112,7 @@ async function render() {
     if (ticket !== rendering) return;
     app.innerHTML = html;
     renderFlashes();
-    window.scrollTo(0, 0);
+    resetScroll();
     await view.mount?.(ctx);
   } catch (e) {
     if (ticket !== rendering) return;
@@ -123,48 +123,30 @@ async function render() {
   }
 }
 
+// ---------- scroll (app shell) ----------
+// El contenido se desplaza dentro de #scroller; la página (window) debe quedarse siempre en 0.
+const scroller = () => document.getElementById('scroller');
+function resetScroll() {
+  const s = scroller();
+  if (s) s.scrollTop = 0;
+  if (window.scrollY || window.scrollX) window.scrollTo(0, 0);
+}
+
+/** iOS a veces deja la página corrida al cerrar el teclado: se devuelve a 0 cuando ya no hay campo activo. */
+function initIosViewportFix() {
+  const isField = el => el && (el.matches?.('input, textarea, select, [contenteditable="true"]'));
+  const fix = () => { if ((window.scrollY || window.scrollX) && !isField(document.activeElement)) window.scrollTo(0, 0); };
+  document.addEventListener('focusout', () => setTimeout(fix, 120));
+  const vv = window.visualViewport;
+  // Teclado cerrado = el viewport visual vuelve a ocupar casi toda la pantalla.
+  vv?.addEventListener('resize', () => { if (vv.height > window.innerHeight - 80) setTimeout(fix, 60); });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') fix(); });
+  window.addEventListener('orientationchange', () => setTimeout(fix, 300));
+}
+
 function initModalScrollLock() {
-  if (window.matchMedia('(max-width: 991.98px)').matches !== true) return;
-  let saved = null;
-
-  const lock = () => {
-    if (saved) return;
-    saved = {
-      y: window.scrollY,
-      position: document.body.style.position,
-      top: document.body.style.top,
-      left: document.body.style.left,
-      right: document.body.style.right,
-      width: document.body.style.width,
-      overflow: document.body.style.overflow,
-    };
-    document.body.style.position = 'fixed';
-    document.body.style.top = `-${saved.y}px`;
-    document.body.style.left = '0';
-    document.body.style.right = '0';
-    document.body.style.width = '100%';
-    document.body.style.overflow = 'hidden';
-  };
-
-  const unlock = () => {
-    if (!saved) return;
-    document.body.style.position = saved.position;
-    document.body.style.top = saved.top;
-    document.body.style.left = saved.left;
-    document.body.style.right = saved.right;
-    document.body.style.width = saved.width;
-    document.body.style.overflow = saved.overflow;
-    const y = saved.y;
-    saved = null;
-    window.scrollTo(0, y);
-  };
-
-  document.addEventListener('shown.bs.modal', lock);
-  document.addEventListener('hidden.bs.modal', () => {
-    setTimeout(() => {
-      if (!document.querySelector('.modal.show')) unlock();
-    }, 50);
-  });
+  // Ya no se fija el body con position:fixed (descuadraba iOS): la página no se desplaza nunca y
+  // Bootstrap ya bloquea el fondo. Solo se oculta el panel del cronómetro mientras hay un modal abierto.
   document.addEventListener('shown.bs.modal', () => {
     const dock = $('#wt-dock');
     if (dock) dock.style.visibility = 'hidden';
@@ -190,6 +172,7 @@ async function boot() {
   $('#btn-sync').addEventListener('click', () => { db.refresh(); flash('Datos sincronizados.', 'info'); render(); });
   window.addEventListener('hashchange', render);
   initModalScrollLock();
+  initIosViewportFix();
   render();
 }
 

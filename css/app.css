@@ -454,3 +454,14 @@ body:not(.with-bottom-nav) .wt-dock { bottom: calc(env(safe-area-inset-bottom) +
 
 html { height: 100%; }
 @supports (height: 100dvh) { body { min-height: 100dvh; } }
+
+/* ---------- App shell (iOS): solo #scroller se desplaza, nunca la página ----------
+   En apps web de pantalla de inicio, iOS desplaza la página al abrir el teclado y a veces la deja
+   corrida al cerrarlo: los elementos fixed (barra inferior, modales, cronómetro) quedan descuadrados.
+   Con la página quieta y un contenedor con scroll propio, lo fijo queda fijo de verdad. */
+html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+.app-scroller {
+  position: fixed; inset: 0;
+  overflow-x: hidden; overflow-y: auto;
+  overscroll-behavior-y: contain;
+}

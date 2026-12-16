@@ -198,6 +198,8 @@ export function initAutocomplete() {
   });
   window.addEventListener('resize', place);
   window.addEventListener('scroll', place, { passive: true });
+  // El contenido se desplaza dentro de #scroller (no la ventana): en captura se oyen todos los scrolls.
+  document.addEventListener('scroll', () => { if (box && !box.hidden) place(); }, { capture: true, passive: true });
   window.visualViewport?.addEventListener('resize', place);
   window.visualViewport?.addEventListener('scroll', place);
   window.addEventListener('hashchange', close);
