@@ -124,8 +124,57 @@ class Database {
     return (data || []).map(d => ({ id: d.id, username: d.username, created_at: d.created_at, profile: d.profile || {} }));
   }
 
+  // ---------- retos ----------
+  // Todo pasa por funciones de supabase/challenges.sql que validan quién puede hacer qué.
+  async rpc(fn, args) {
+    const { data, error } = await supabase.rpc(fn, args);
+    if (error) throw challengeError(error);
+    return data;
+  }
+
+  async listChallenges() {
+    const { data, error } = await supabase.from('challenges').select('*').order('created_at', { ascending: false });
+    if (error) throw challengeError(error);
+    return data || [];
+  }
+
+  async findChallengeUser(username) {
+    const rows = await this.rpc('find_challenge_user', { uname: username });
+    return rows?.[0] || null;
+  }
+
+  createChallenge({ username, periodo, meta, premio, inicio, mensaje }) {
+    return this.rpc('create_challenge', { uname: username, p_periodo: periodo, p_meta: meta, p_premio: premio, p_inicio: inicio, p_mensaje: mensaje || null });
+  }
+  respondChallenge(id, aceptar) { this.invites = null; return this.rpc('respond_challenge', { cid: id, aceptar }); }
+  cancelChallenge(id) { return this.rpc('cancel_challenge', { cid: id }); }
+  markChallengePaid(id, deudor, pagado) { return this.rpc('mark_challenge_paid', { cid: id, deudor, pagado }); }
+  async challengeProgress(id) { return (await this.rpc('challenge_progress', { cid: id })) || []; }
+
+  /** Invitaciones recibidas sin responder (para el globito del menú). Caché de 60 s; 0 si falla. */
+  async pendingInvites(uid) {
+    if (this.invites && this.invites.uid === uid && Date.now() - this.invites.at < 60000) return this.invites.n;
+    const { count, error } = await supabase.from('challenges').select('id', { count: 'exact', head: true })
+      .eq('opponent_id', uid).eq('estado', 'pendiente');
+    const n = error ? 0 : count || 0;
+    this.invites = { uid, n, at: Date.now() };
+    return n;
+  }
+
   async getSessionUser() { return this.backend.getSessionUser(); }
-  async signOut() { this.adminCache?.clear(); this.cache.clear(); return this.backend.signOut(); }
+  async signOut() { this.adminCache?.clear(); this.cache.clear(); this.invites = null; return this.backend.signOut(); }
+}
+
+/** Traduce errores de Supabase a mensajes claros (p. ej. si aún no se ejecutó challenges.sql). */
+function challengeError(error) {
+  const msg = error?.message || String(error);
+  if (/mark_challenge_paid|_pagado/.test(msg) && /does not exist|not find|schema cache/i.test(msg)) {
+    return new Error('Falta activar el registro de pagos: ejecuta supabase/challenges_pagos.sql en el SQL Editor de Supabase.');
+  }
+  if (/challenges|challenge_|find_challenge_user/.test(msg) && /does not exist|not find|schema cache/i.test(msg)) {
+    return new Error('Los retos aún no están activados: ejecuta supabase/challenges.sql en el SQL Editor de Supabase.');
+  }
+  return new Error(msg);
 }
 
 export const db = new Database();

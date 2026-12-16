@@ -247,3 +247,183 @@ body:not(.with-bottom-nav) main { padding-top: calc(1rem + env(safe-area-inset-t
 .tech-label { position: absolute; left: .5rem; top: .5rem; background: rgba(0,0,0,.65); color: #fff; font-size: .75rem; padding: .15rem .5rem; border-radius: 1rem; }
 .tech-pause { position: absolute; right: .5rem; bottom: .5rem; opacity: .85; }
 @media (prefers-reduced-motion: reduce) { .tech-frames img { transition: none; } }
+
+/* ---------- Ejercicios no realizados / reemplazados ---------- */
+.exercise-card.ex-skipped { opacity: .6; border-style: dashed; }
+.exercise-card.ex-skipped .ex-title { text-decoration: line-through; }
+.exercise-card.ex-replaced { border-color: rgba(77, 171, 247, .6); }
+.swap-panel { background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .08); }
+.omitted-list { border-top: 1px dashed rgba(255, 255, 255, .12); padding-top: .4rem; }
+
+/* ---------- Cronómetro de entreno y descanso ---------- */
+.wt-elapsed { font-size: 2rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; color: var(--accent); }
+.wt-dock {
+  position: fixed; z-index: 1040; left: .5rem; right: .5rem;
+  bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + .5rem);
+}
+body:not(.with-bottom-nav) .wt-dock { bottom: calc(env(safe-area-inset-bottom) + .75rem); }
+@media (min-width: 992px) { .wt-dock { left: auto; right: 1rem; bottom: 1rem; width: 400px; } }
+.wt-dock.wt-chip-mode { left: auto; }
+.wt-rest {
+  background: #1d2127; border: 1px solid rgba(47, 211, 138, .5); border-radius: .75rem;
+  padding: .6rem .75rem; box-shadow: 0 8px 24px rgba(0, 0, 0, .55);
+}
+.wt-rest-time { font-size: 2.1rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; }
+.wt-bar { height: 4px; background: rgba(255, 255, 255, .1); border-radius: 2px; margin-top: .45rem; overflow: hidden; }
+.wt-bar > div { height: 100%; background: var(--accent); transition: width .5s linear; }
+.wt-rest.wt-done { background: var(--accent); color: #0d1a13; border-color: var(--accent); animation: wt-pulse 1s ease-in-out 3; }
+@keyframes wt-pulse { 50% { transform: scale(1.03); } }
+.wt-chip {
+  display: inline-block; background: #1d2127; color: #fff; text-decoration: none; font-size: .85rem;
+  border: 1px solid rgba(47, 211, 138, .5); border-radius: 999px; padding: .4rem .8rem; box-shadow: 0 4px 16px rgba(0, 0, 0, .5);
+}
+.wt-chip strong { color: var(--accent); font-variant-numeric: tabular-nums; }
+/* Con el panel de descanso visible, el botón "Guardar sesión" sube para no quedar tapado */
+@media (max-width: 991.98px) {
+  body.wt-dock-rest .sticky-save { bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 7rem); }
+}
+
+/* ---------- Análisis por sesión (historial) ---------- */
+.insights-btn { color: inherit; background: rgba(47, 211, 138, .06); border: 1px solid rgba(47, 211, 138, .25); }
+.insights-btn:hover, .insights-btn:active { color: inherit; background: rgba(47, 211, 138, .14); border-color: rgba(47, 211, 138, .45); }
+.insight-stat { background: rgba(255, 255, 255, .04); border-radius: .5rem; padding: .45rem .2rem; }
+.insight-ex { padding: .55rem 0; border-bottom: 1px solid rgba(255, 255, 255, .07); }
+.insight-ex:last-of-type { border-bottom: 0; }
+#insights-modal .modal-content, #nweek-modal .modal-content { background: #1a1d21; }
+#nweek-modal .modal-body, #insights-modal .modal-body { padding-bottom: calc(1rem + env(safe-area-inset-bottom)); }
+#nweek-modal .modal-header, #insights-modal .modal-header { padding-top: calc(1rem + env(safe-area-inset-top)); }
+@media (min-width: 576px) { #insights-modal .modal-header, #nweek-modal .modal-header { padding-top: 1rem; } }
+.insight-tip { background: rgba(255, 193, 7, .08); border-left: 3px solid #ffc107; padding: .4rem .6rem; border-radius: .25rem; }
+.insight-head { font-size: .7rem; letter-spacing: .05em; margin-bottom: .25rem; }
+.insight-row { display: flex; gap: .45rem; align-items: flex-start; padding: .2rem 0; }
+.insight-row > i { margin-top: .1rem; }
+
+/* ---------- Historial por semana y resumen semanal ---------- */
+.week-picker .form-select { font-weight: 600; }
+.week-verdict { display: flex; gap: .85rem; align-items: center; background: rgba(255, 255, 255, .04); border-radius: .6rem; padding: .7rem .85rem; }
+.week-score { font-size: 2.2rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.week-score .small { font-size: .8rem; font-weight: 400; color: var(--bs-secondary-color); }
+.musc-row { margin-bottom: .55rem; }
+.musc-bar { position: relative; height: 8px; background: rgba(255, 255, 255, .08); border-radius: 4px; margin-top: .2rem; }
+.musc-bar > div { height: 100%; border-radius: 4px; }
+.musc-goal { position: absolute; top: -3px; width: 2px; height: 14px; background: #fff; transform: translateX(-1px); border-radius: 1px; }
+
+/* ---------- Retos ---------- */
+.ch-hero {
+  display: flex; align-items: center; gap: 1rem; padding: 1.1rem 1.2rem; border-radius: 1rem; color: #fff;
+  background: linear-gradient(135deg, #2fd38a 0%, #1aa3b8 45%, #7b4dff 100%); box-shadow: 0 8px 24px rgba(123, 77, 255, .25);
+}
+.ch-hero h2 { font-weight: 800; }
+.ch-section { margin: 1.2rem 0 .6rem; font-weight: 700; }
+.ch-card, .ch-result, .ch-invite { position: relative; overflow: hidden; }
+.ch-card { border: 1px solid rgba(255, 255, 255, .1); }
+.ch-card.win { border-color: rgba(47, 211, 138, .55); }
+.ch-card.lose { border-color: rgba(255, 99, 99, .45); }
+.ch-prize {
+  background: linear-gradient(90deg, rgba(255, 193, 7, .2), rgba(255, 193, 7, .05)); color: #ffd666;
+  padding: .55rem 1rem; font-size: .9rem; border-bottom: 1px dashed rgba(255, 193, 7, .35);
+}
+.ch-prize-icon { display: inline-block; animation: ch-bob 2s ease-in-out infinite; }
+@keyframes ch-bob { 50% { transform: translateY(-3px) rotate(-8deg); } }
+.ch-versus { display: flex; justify-content: center; align-items: center; gap: 1.2rem; margin-bottom: .75rem; }
+.ch-avatar {
+  width: 58px; height: 58px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 1.25rem; color: #0d1a13;
+}
+.ch-avatar.me { background: linear-gradient(135deg, #2fd38a, #9af5c8); box-shadow: 0 0 0 3px rgba(47, 211, 138, .3); }
+.ch-avatar.rival { background: linear-gradient(135deg, #7b4dff, #c3a6ff); color: #fff; box-shadow: 0 0 0 3px rgba(123, 77, 255, .3); }
+.ch-vs { font-weight: 900; font-size: 1.5rem; font-style: italic; color: #ffcc4d; text-shadow: 0 0 12px rgba(255, 204, 77, .55); animation: ch-pulse 1.8s ease-in-out infinite; }
+@keyframes ch-pulse { 50% { transform: scale(1.18); } }
+.ch-status { text-align: center; font-weight: 700; padding: .5rem .75rem; border-radius: .6rem; margin-bottom: .8rem; background: rgba(255, 255, 255, .05); }
+.ch-status.win { color: var(--accent); background: rgba(47, 211, 138, .1); }
+.ch-status.lose { color: #ff8080; background: rgba(255, 99, 99, .1); }
+.ch-status.tie { color: #ffcc4d; background: rgba(255, 204, 77, .1); }
+.ch-status-icon { display: inline-block; animation: ch-bob 1.6s ease-in-out infinite; }
+.ch-lane { margin-bottom: .9rem; }
+.ch-track { position: relative; height: 14px; border-radius: 7px; background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .07) 0 10px, rgba(255, 255, 255, .03) 10px 20px); margin: .9rem 1.2rem .35rem 0; }
+.ch-fill { height: 100%; border-radius: 7px; transition: width 1s cubic-bezier(.2, .8, .2, 1); }
+.ch-lane.me .ch-fill { background: linear-gradient(90deg, #22a86c, #2fd38a); }
+.ch-lane.rival .ch-fill { background: linear-gradient(90deg, #5a35d6, #9b7bff); }
+.ch-runner { position: absolute; top: 50%; transform: translate(-50%, -62%) scaleX(-1); font-size: 1.45rem; transition: left 1s cubic-bezier(.2, .8, .2, 1); animation: ch-run .5s ease-in-out infinite alternate; }
+.ch-runner.done { transform: translate(-50%, -62%); animation: ch-pulse 1.2s ease-in-out infinite; }
+@keyframes ch-run { to { margin-top: -3px; } }
+.ch-flag { position: absolute; right: -1.3rem; top: 50%; transform: translateY(-60%); font-size: 1.1rem; }
+.ch-days { display: flex; gap: 4px; }
+.ch-day { flex: 1; text-align: center; font-size: .72rem; padding: .2rem 0; border-radius: .35rem; background: rgba(255, 255, 255, .05); color: #8b949e; }
+.ch-day.done { background: rgba(47, 211, 138, .18); color: #fff; }
+.ch-lane.rival .ch-day.done { background: rgba(123, 77, 255, .25); }
+.ch-day.today { outline: 1px solid rgba(255, 255, 255, .5); }
+.ch-day.future { opacity: .45; }
+.ch-weeks { display: flex; gap: 6px; justify-content: center; margin-top: .4rem; text-align: center; }
+.ch-week { padding: .3rem .45rem; border-radius: .4rem; background: rgba(255, 255, 255, .04); line-height: 1.5; min-width: 2.4rem; }
+.ch-week.current { outline: 1px solid var(--accent); }
+.ch-week.legend { background: none; text-align: left; max-width: 5rem; }
+.ch-quote { font-style: italic; font-size: .9rem; margin-top: .6rem; padding: .45rem .7rem; border-left: 3px solid #7b4dff; background: rgba(123, 77, 255, .08); border-radius: .3rem; }
+.ch-invite { border: 2px solid transparent; background: linear-gradient(#1d2127, #1d2127) padding-box, linear-gradient(135deg, #2fd38a, #7b4dff, #ffcc4d) border-box; animation: ch-glow 2.4s ease-in-out infinite; }
+@keyframes ch-glow { 50% { box-shadow: 0 0 22px rgba(123, 77, 255, .35); } }
+.ch-rules { list-style: none; padding: 0; margin: 0 0 .6rem; }
+.ch-rules li { padding: .25rem 0; }
+.ch-wait { font-size: 1.6rem; animation: ch-spin 3s linear infinite; }
+@keyframes ch-spin { 50% { transform: rotate(180deg); } 100% { transform: rotate(360deg); } }
+.ch-result.win { border-color: rgba(47, 211, 138, .5); }
+.ch-result.lose { border-color: rgba(255, 99, 99, .4); }
+.ch-result-icon { font-size: 2.3rem; }
+.ch-empty { font-size: 2.4rem; }
+.ch-empty span { font-weight: 900; font-style: italic; color: #ffcc4d; font-size: 1.4rem; vertical-align: middle; margin: 0 .4rem; }
+.ch-meta-pick { display: flex; gap: 6px; }
+.ch-meta-pick .btn { flex: 1; font-weight: 700; padding-left: 0; padding-right: 0; }
+.ch-preview { font-size: .9rem; padding: .7rem .85rem; border-radius: .6rem; background: rgba(255, 193, 7, .08); border: 1px dashed rgba(255, 193, 7, .35); }
+#reto-modal .modal-content { background: #1a1d21; }
+/* El <form> envuelve header/body/footer: debe ser columna flexible para que solo el body haga scroll */
+#reto-form { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; max-height: 100%; overflow: hidden; }
+#reto-form .modal-body { overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; min-height: 0; }
+#reto-form .modal-header, #reto-form .modal-footer { flex-shrink: 0; }
+#reto-modal .modal-header { padding-top: calc(1rem + env(safe-area-inset-top)); }
+#reto-modal .modal-footer { padding-bottom: calc(.75rem + env(safe-area-inset-bottom)); }
+@media (min-width: 576px) { #reto-modal .modal-header { padding-top: 1rem; } }
+.ch-confetti { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+.ch-confetti span { position: absolute; top: -10%; left: calc(6% + var(--i) * 12%); font-size: 1.2rem; animation: ch-fall 2.6s ease-in calc(var(--i) * .18s) 2 both; }
+@keyframes ch-fall { 0% { transform: translateY(0) rotate(0); opacity: 1; } 100% { transform: translateY(420px) rotate(360deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .ch-vs, .ch-runner, .ch-prize-icon, .ch-status-icon, .ch-invite, .ch-wait, .nav-dot, .ch-confetti span { animation: none !important; }
+  .ch-confetti { display: none; }
+}
+
+/* ---------- Retos: historial cara a cara ---------- */
+.ch-rival { color: inherit; border: 1px solid rgba(123, 77, 255, .3); background: var(--bs-card-bg, #1d2127); padding: 0; transition: transform .15s, border-color .15s; }
+.ch-rival:hover, .ch-rival:active { border-color: rgba(123, 77, 255, .65); transform: translateY(-1px); }
+.ch-record { display: flex; gap: .75rem; font-weight: 700; margin: .1rem 0; }
+.ch-record .w { color: var(--accent); }
+.ch-record .l { color: #ff8080; }
+.ch-record .t { color: #ffcc4d; }
+.h2h-score { display: flex; justify-content: center; align-items: center; gap: 1.1rem; margin-bottom: .6rem; }
+.h2h-num { font-size: 2.6rem; font-weight: 900; font-variant-numeric: tabular-nums; line-height: 1; }
+.h2h-sep { color: #8b949e; margin: 0 .35rem; }
+.h2h-item { border-left: 3px solid rgba(255, 255, 255, .15); padding: .55rem .75rem; margin-bottom: .6rem; border-radius: .35rem; background: rgba(255, 255, 255, .03); }
+.h2h-item.win { border-left-color: var(--accent); }
+.h2h-item.lose { border-left-color: #ff6363; }
+.h2h-item.tie { border-left-color: #ffcc4d; }
+.h2h-debt { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-top: .45rem; padding: .4rem .55rem; border-radius: .4rem; background: rgba(255, 193, 7, .08); font-size: .9rem; }
+.h2h-debt.paid { background: rgba(47, 211, 138, .08); }
+#h2h-modal .modal-content { background: #1a1d21; }
+#h2h-modal .modal-header { padding-top: calc(1rem + env(safe-area-inset-top)); }
+#h2h-modal .modal-body { padding-bottom: calc(1rem + env(safe-area-inset-bottom)); }
+@media (min-width: 576px) { #h2h-modal .modal-header { padding-top: 1rem; } }
+
+/* ---------- Globito de retos pendientes (número + latido) ---------- */
+.retos-badge {
+  position: absolute; display: inline-flex; align-items: center; justify-content: center;
+  min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px;
+  background: #ff3b3f; color: #fff; font-size: .68rem; font-weight: 800; line-height: 1;
+  box-shadow: 0 0 0 2px #181b1f; z-index: 1;
+}
+.retos-badge::after { /* onda que se expande */
+  content: ''; position: absolute; inset: 0; border-radius: inherit; background: #ff3b3f; z-index: -1;
+  animation: retos-wave 1.6s ease-out infinite;
+}
+.retos-badge:not(.d-none) { animation: retos-beat 1.6s ease-in-out infinite; }
+@keyframes retos-beat { 0%, 40%, 100% { transform: scale(1); } 20% { transform: scale(1.18); } }
+@keyframes retos-wave { 0% { transform: scale(1); opacity: .65; } 100% { transform: scale(2.1); opacity: 0; } }
+.bottom-nav .retos-badge { top: 5px; left: calc(50% + 4px); }
+.app-nav .retos-badge { top: 2px; right: -6px; }
+@media (prefers-reduced-motion: reduce) { .retos-badge, .retos-badge::after { animation: none !important; } }

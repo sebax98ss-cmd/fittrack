@@ -176,7 +176,7 @@ function trainingTab(ws, acts) {
     ${ws.length ? `<div class="table-responsive"><table class="table table-sm mb-3">
       <thead><tr><th>Fecha</th><th>Día</th><th class="text-end">Ejercicios</th><th class="text-end">Series</th><th class="text-end">Duración</th></tr></thead>
       <tbody>${ws.slice(-15).reverse().map(w => `<tr><td>${esc(w.fecha)}</td><td>${esc(w.dia_nombre || '')}</td>
-        <td class="text-end">${(w.ejercicios || []).length}</td>
+        <td class="text-end">${(w.ejercicios || []).length}${w.omitidos?.length ? ` <span class="text-warning small" title="${esc(w.omitidos.map(o => o.nombre).join(', '))}">(${w.omitidos.length} sin hacer)</span>` : ''}</td>
         <td class="text-end">${(w.ejercicios || []).reduce((a, e) => a + (e.series?.length || 0), 0)}</td>
         <td class="text-end">${w.duracion_min ? `${w.duracion_min} min` : '—'}</td></tr>`).join('')}</tbody>
     </table></div>` : '<p class="text-secondary">Sin entrenamientos registrados.</p>'}

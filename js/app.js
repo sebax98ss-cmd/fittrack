@@ -13,8 +13,11 @@ import * as auth from './views/auth.js';
 import * as connect from './views/connect.js';
 import * as dashboard from './views/dashboard.js';
 import * as nutrition from './views/nutrition.js';
+import { nutritionHistoryView } from './views/nutritionHistory.js';
+import { challengesView } from './views/challenges.js';
 import * as profile from './views/profile.js';
 import { initTechnique } from './views/technique.js';
+import { initWorkoutTimer, setTimerUser } from './core/workoutTimer.js';
 import * as progress from './views/progress.js';
 import * as workouts from './views/workouts.js';
 
@@ -26,6 +29,8 @@ const ROUTES = {
   '/inicio': [dashboard.dashboardView, true, 'inicio'],
   '/nutricion': [nutrition.nutritionView, true, 'nutricion'],
   '/alimentos': [nutrition.foodsView, true, 'nutricion'],
+  '/nutricion/historial': [nutritionHistoryView, true, 'nutricion'],
+  '/retos': [challengesView, true, 'retos'],
   '/gustos': [nutrition.prefsView, true, 'nutricion'],
   '/rutina': [workouts.routineView, true, 'entreno'],
   '/rutina/editar': [workouts.editRoutineView, true, 'entreno'],
@@ -50,6 +55,24 @@ function parseHash() {
   return { path, params: Object.fromEntries(new URLSearchParams(qs || '')) };
 }
 
+/** Globito rojo en "Retos" con las invitaciones sin responder (no bloquea el render). */
+let badgeUid = null;
+function updateInvitesBadge(uid) {
+  badgeUid = uid;
+  db.pendingInvites(uid).then(nInv => {
+    $$('[data-retos-badge]').forEach(b => {
+      b.classList.toggle('d-none', !nInv);
+      b.textContent = nInv > 9 ? '9+' : nInv || '';
+      b.setAttribute('aria-label', nInv ? `${nInv} ${nInv === 1 ? 'reto pendiente' : 'retos pendientes'} por aceptar` : '');
+    });
+  }).catch(() => {});
+}
+// Revisa nuevas invitaciones cada minuto y al volver a la app (la consulta se cachea 60 s).
+setInterval(() => { if (badgeUid && document.visibilityState === 'visible') updateInvitesBadge(badgeUid); }, 60000);
+document.addEventListener('visibilitychange', () => {
+  if (badgeUid && document.visibilityState === 'visible') { db.invites = null; updateInvitesBadge(badgeUid); }
+});
+
 let rendering = 0;
 async function render() {
   const ticket = ++rendering; // si el usuario navega rápido, solo se pinta la última ruta
@@ -71,6 +94,7 @@ async function render() {
       return go('/perfil');
     }
 
+    setTimerUser(user?.id);
     if (user) user.isAdmin = await db.isAdmin(user.id);
     if (adminOnly && !user?.isAdmin) { flash('No tienes acceso al módulo de administración.', 'danger'); return go('/inicio'); }
 
@@ -81,6 +105,7 @@ async function render() {
     if (user) $('#nav-name').textContent = ' ' + (user.profile?.nombre || user.username || 'Usuario').split(' ')[0];
     $$('[data-admin-link]').forEach(a => a.classList.toggle('d-none', !user?.isAdmin));
     $$('[data-sec]').forEach(a => a.classList.toggle('active', a.dataset.sec === section));
+    if (user) updateInvitesBadge(user.id); else badgeUid = null;
 
     const ctx = { user, params, go, rerender: render };
     const html = await view.render(ctx);
@@ -102,6 +127,7 @@ async function boot() {
   if (isConfigured()) db.init();
   initAutocomplete();
   initTechnique();
+  initWorkoutTimer();
   await Promise.all([loadLibrary(), loadFoods()]);
 
   $('#btn-logout').addEventListener('click', () => { logout(); flash('Sesión cerrada.', 'info'); go('/login'); });

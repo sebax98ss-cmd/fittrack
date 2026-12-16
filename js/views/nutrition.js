@@ -30,6 +30,7 @@ export const nutritionView = {
       <h2 class="mb-0"><i class="bi bi-egg-fried"></i> Nutrición</h2>
       <div class="d-flex gap-2 flex-grow-1 flex-md-grow-0">
         <input type="date" id="fecha-sel" value="${fecha}" class="form-control">
+        <a class="btn btn-outline-secondary text-nowrap" href="#/nutricion/historial" title="Historial semanal"><i class="bi bi-calendar-week"></i><span class="d-none d-sm-inline"> Historial</span></a>
         <a class="btn btn-outline-secondary text-nowrap" href="#/gustos" title="Mis gustos"><i class="bi bi-heart"></i><span class="d-none d-sm-inline"> Mis gustos</span></a>
         <a class="btn btn-outline-secondary text-nowrap" href="#/alimentos"><i class="bi bi-journal-plus"></i><span class="d-none d-sm-inline"> Alimentos</span></a>
       </div>
@@ -117,7 +118,10 @@ export const nutritionView = {
     </div></div>
 
     <div class="card mt-3"><div class="card-body">
-      <h5 class="mb-3">Últimos 14 días</h5>
+      <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+        <h5 class="mb-0">Últimos 14 días</h5>
+        <a href="#/nutricion/historial" class="btn btn-sm btn-accent text-nowrap"><i class="bi bi-calendar-week"></i> Resumen semanal</a>
+      </div>
       <div class="table-responsive"><table class="table table-sm align-middle mb-2">
         <thead><tr><th>Fecha</th><th class="text-end">Kcal</th><th class="text-end">Prot.</th>
           <th class="text-end d-none d-sm-table-cell">Carbos</th><th class="text-end d-none d-sm-table-cell">Grasa</th><th class="text-center">✓</th></tr></thead>
